@@ -6,10 +6,6 @@ slug: 'UCIproject'
 categories: [Project]
 tags: [eqtransformer, deep-learning, machine-learning, python, big-data-science]
 ---
-
-# Facial Emotion Detection (Based on HD Computing)
-
-- 최초 작성일: 2021년 11월 9일(월)
 - 주소: <https://github.com/harley-hwan/UCIproject>
 - 프로젝트명: Global Research Experience in Artificial inTelligence(GREAT) 
 
