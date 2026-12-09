@@ -1,0 +1,64 @@
+<svg width="2580" height="1152" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 384" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="ar-mute" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ar-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ar-axis" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x="1.0" y="1.0" width="858.0" height="382.0" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="430.0" y="34.0" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="700">2소켓 서버의 GPU 연결과 두 가지 배치</text>
+<text x="220.0" y="66.0" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="700">TP=4: 모델 하나를 네 장에 나눈다</text>
+<rect x="50.0" y="88.0" width="150.0" height="40.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="125.0" y="112.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">CPU 0</text>
+<rect x="240.0" y="88.0" width="150.0" height="40.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="315.0" y="112.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">CPU 1</text>
+<line x1="200.0" y1="108.0" x2="240.0" y2="108.0" stroke="#94a3b8" stroke-width="4"/>
+<text x="220.0" y="100.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="400">UPI</text>
+<line x1="83.0" y1="196.0" x2="83.0" y2="128.0" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="167.0" y1="196.0" x2="167.0" y2="128.0" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="273.0" y1="196.0" x2="273.0" y2="128.0" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="357.0" y1="196.0" x2="357.0" y2="128.0" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="40.0" y="182.0" width="360.0" height="102.0" rx="10" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="220.0" y="302.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="700">인스턴스 1개</text>
+<polyline points="190.0,196.0 190.0,150.0 250.0,150.0 250.0,196.0" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#ar-red)"/>
+<text x="220.0" y="166.0" font-size="10.5" fill="#dc2626" text-anchor="middle" font-weight="600">합산</text>
+<rect x="50.0" y="196.0" width="66.0" height="44.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="83.0" y="222.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">GPU 0</text>
+<rect x="134.0" y="196.0" width="66.0" height="44.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="167.0" y="222.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">GPU 1</text>
+<rect x="240.0" y="196.0" width="66.0" height="44.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="273.0" y="222.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">GPU 2</text>
+<rect x="324.0" y="196.0" width="66.0" height="44.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="357.0" y="222.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">GPU 3</text>
+<polyline points="83.0,240.0 83.0,254.0 167.0,254.0 167.0,240.0" fill="none" stroke="#7c3aed" stroke-width="3.2" stroke-linejoin="round"/>
+<text x="125.0" y="272.0" font-size="10.5" fill="#7c3aed" text-anchor="middle" font-weight="600">NVLink</text>
+<polyline points="273.0,240.0 273.0,254.0 357.0,254.0 357.0,240.0" fill="none" stroke="#7c3aed" stroke-width="3.2" stroke-linejoin="round"/>
+<text x="315.0" y="272.0" font-size="10.5" fill="#7c3aed" text-anchor="middle" font-weight="600">NVLink</text>
+<text x="640.0" y="66.0" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="700">DP=2 × TP=2: 모델 두 벌을 두 장씩</text>
+<rect x="470.0" y="88.0" width="150.0" height="40.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="545.0" y="112.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">CPU 0</text>
+<rect x="660.0" y="88.0" width="150.0" height="40.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="735.0" y="112.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">CPU 1</text>
+<line x1="620.0" y1="108.0" x2="660.0" y2="108.0" stroke="#94a3b8" stroke-width="4"/>
+<text x="640.0" y="100.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="400">UPI</text>
+<line x1="503.0" y1="196.0" x2="503.0" y2="128.0" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="587.0" y1="196.0" x2="587.0" y2="128.0" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="693.0" y1="196.0" x2="693.0" y2="128.0" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="777.0" y1="196.0" x2="777.0" y2="128.0" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="460.0" y="182.0" width="170.0" height="102.0" rx="10" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="650.0" y="182.0" width="170.0" height="102.0" rx="10" fill="none" stroke="#16a34a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="545.0" y="302.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="700">인스턴스 1</text>
+<text x="735.0" y="302.0" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="700">인스턴스 2</text>
+<rect x="470.0" y="196.0" width="66.0" height="44.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="503.0" y="222.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">GPU 0</text>
+<rect x="554.0" y="196.0" width="66.0" height="44.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="587.0" y="222.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">GPU 1</text>
+<rect x="660.0" y="196.0" width="66.0" height="44.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="693.0" y="222.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">GPU 2</text>
+<rect x="744.0" y="196.0" width="66.0" height="44.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="777.0" y="222.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">GPU 3</text>
+<polyline points="503.0,240.0 503.0,254.0 587.0,254.0 587.0,240.0" fill="none" stroke="#7c3aed" stroke-width="3.2" stroke-linejoin="round"/>
+<text x="545.0" y="272.0" font-size="10.5" fill="#7c3aed" text-anchor="middle" font-weight="600">NVLink</text>
+<polyline points="693.0,240.0 693.0,254.0 777.0,254.0 777.0,240.0" fill="none" stroke="#7c3aed" stroke-width="3.2" stroke-linejoin="round"/>
+<text x="735.0" y="272.0" font-size="10.5" fill="#7c3aed" text-anchor="middle" font-weight="600">NVLink</text>
+<line x1="430.0" y1="58.0" x2="430.0" y2="362.0" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="220.0" y="334.0" font-size="11.5" fill="#1e293b" text-anchor="middle" font-weight="400">층마다 네 장의 결과를 합치고, 그 일부가 소켓 사이를 지난다</text>
+<text x="220.0" y="352.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">요청 하나의 응답은 빠르다</text>
+<text x="640.0" y="334.0" font-size="11.5" fill="#1e293b" text-anchor="middle" font-weight="400">결과를 쌍 안에서만 합쳐 소켓을 넘지 않는다</text>
+<text x="640.0" y="352.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">동시 요청이 많을 때 전체 처리량이 높다</text>
+</svg>

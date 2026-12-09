@@ -1,0 +1,88 @@
+<svg width="2580" height="1020" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="ar-mute" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ar-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ar-axis" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x="1.0" y="1.0" width="858.0" height="338.0" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="430.0" y="34.0" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="700">Qwen3.8-27B 의 층 구성</text>
+<text x="56.0" y="70.0" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="400">입력 쪽</text>
+<text x="804.0" y="70.0" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="400">출력 쪽</text>
+<rect x="56.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="67.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="78.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="89.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="103.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="114.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="125.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="136.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="150.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="161.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="172.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="183.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="197.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="208.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="219.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="230.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="244.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="255.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="266.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="277.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="291.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="302.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="313.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="324.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="338.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="349.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="360.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="371.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="385.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="396.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="407.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="418.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="432.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="443.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="454.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="465.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="479.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="490.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="501.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="512.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="526.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="537.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="548.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="559.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="573.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="584.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="595.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="606.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="620.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="631.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="642.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="653.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="667.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="678.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="689.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="700.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="714.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="725.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="736.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="747.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="761.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="772.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="783.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<rect x="794.0" y="80.0" width="10.0" height="40.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<rect x="56.0" y="140.0" width="14.0" height="14.0" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.0"/>
+<text x="78.0" y="152.0" font-size="12" fill="#1e293b" text-anchor="start" font-weight="400">Gated DeltaNet 층: 길이와 상관없이 크기가 고정된 상태를 들고 간다</text>
+<rect x="56.0" y="164.0" width="14.0" height="14.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<text x="78.0" y="176.0" font-size="12" fill="#1e293b" text-anchor="start" font-weight="400">어텐션 층: 토큰마다 KV 캐시가 쌓인다 (네 층마다 하나)</text>
+<line x1="90.0" y1="310.0" x2="400.0" y2="310.0" stroke="#94a3b8" stroke-width="1.4" marker-end="url(#ar-axis)"/>
+<line x1="90.0" y1="310.0" x2="90.0" y2="200.0" stroke="#94a3b8" stroke-width="1.4" marker-end="url(#ar-axis)"/>
+<text x="240.0" y="330.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">대화 길이 (토큰 수)</text>
+<text x="82.0" y="260.0" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="400">메모리</text>
+<line x1="90.0" y1="302.0" x2="390.0" y2="214.0" stroke="#ea580c" stroke-width="2.4"/>
+<line x1="90.0" y1="292.0" x2="390.0" y2="292.0" stroke="#16a34a" stroke-width="2.4"/>
+<text x="386.0" y="210.0" font-size="11.5" fill="#ea580c" text-anchor="end" font-weight="600">KV 캐시</text>
+<text x="386.0" y="284.0" font-size="11.5" fill="#16a34a" text-anchor="end" font-weight="600">고정 상태</text>
+<text x="470.0" y="222.0" font-size="12.5" fill="#1e293b" text-anchor="start" font-weight="700">토큰 하나가 차지하는 KV 캐시</text>
+<text x="470.0" y="248.0" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="400">모든 층이 어텐션인 같은 크기 구조</text>
+<rect x="470.0" y="254.0" width="300.0" height="16.0" rx="3" fill="#ffedd5" stroke="#ea580c" stroke-width="1.2"/>
+<text x="470.0" y="292.0" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="400">Qwen3.8-27B</text>
+<rect x="470.0" y="298.0" width="75.0" height="16.0" rx="3" fill="#ffedd5" stroke="#ea580c" stroke-width="1.2"/>
+</svg>
