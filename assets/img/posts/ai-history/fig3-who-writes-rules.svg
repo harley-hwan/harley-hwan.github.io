@@ -1,0 +1,57 @@
+<svg width="2580" height="1212" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 404" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="ar-mute" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ar-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ar-axis" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x="1.0" y="1.0" width="858.0" height="402.0" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="430.0" y="34.0" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="700">규칙을 누가 만드는가</text>
+<text x="28.0" y="84.0" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="700">규칙 기반 AI</text>
+<text x="28.0" y="102.0" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="400">사람이 규칙을 쓴다</text>
+<rect x="214.0" y="66.0" width="70.0" height="46.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="249.0" y="93.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">입력</text>
+<line x1="286.0" y1="89.0" x2="307.0" y2="89.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar-mute)"/>
+<rect x="310.0" y="66.0" width="426.0" height="46.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="523.0" y="93.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">사람이 쓴 if-then 규칙</text>
+<line x1="738.0" y1="89.0" x2="759.0" y2="89.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar-mute)"/>
+<rect x="762.0" y="66.0" width="70.0" height="46.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="797.0" y="93.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">출력</text>
+<line x1="28.0" y1="128.0" x2="832.0" y2="128.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="28.0" y="158.0" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="700">통계적 학습</text>
+<text x="28.0" y="176.0" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="400">특징은 사람, 가중치는 기계</text>
+<rect x="214.0" y="140.0" width="70.0" height="46.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="249.0" y="167.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">입력</text>
+<line x1="286.0" y1="163.0" x2="307.0" y2="163.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar-mute)"/>
+<rect x="310.0" y="140.0" width="200.0" height="46.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="410.0" y="167.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">사람이 고른 특징</text>
+<line x1="512.0" y1="163.0" x2="533.0" y2="163.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar-mute)"/>
+<rect x="536.0" y="140.0" width="200.0" height="46.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="636.0" y="167.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">기계가 맞춘 가중치</text>
+<line x1="738.0" y1="163.0" x2="759.0" y2="163.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar-mute)"/>
+<rect x="762.0" y="140.0" width="70.0" height="46.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="797.0" y="167.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">출력</text>
+<line x1="28.0" y1="202.0" x2="832.0" y2="202.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="28.0" y="232.0" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="700">딥러닝</text>
+<text x="28.0" y="250.0" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="400">특징까지 기계가 배운다</text>
+<rect x="214.0" y="214.0" width="70.0" height="46.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="249.0" y="241.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">입력</text>
+<line x1="286.0" y1="237.0" x2="307.0" y2="237.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar-mute)"/>
+<rect x="310.0" y="214.0" width="426.0" height="46.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="523.0" y="241.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">여러 층이 배운 특징과 가중치</text>
+<line x1="738.0" y1="237.0" x2="759.0" y2="237.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar-mute)"/>
+<rect x="762.0" y="214.0" width="70.0" height="46.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="797.0" y="241.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">출력</text>
+<line x1="28.0" y1="276.0" x2="832.0" y2="276.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="28.0" y="306.0" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="700">사전학습 모델</text>
+<text x="28.0" y="324.0" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="400">지시문으로 일을 바꾼다</text>
+<rect x="214.0" y="288.0" width="110.0" height="46.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="269.0" y="307.2" font-size="12" fill="#1e293b" text-anchor="middle" font-weight="600">지시문</text>
+<text x="269.0" y="323.2" font-size="12" fill="#1e293b" text-anchor="middle" font-weight="600">+ 입력</text>
+<line x1="326.0" y1="311.0" x2="347.0" y2="311.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar-mute)"/>
+<rect x="350.0" y="288.0" width="386.0" height="46.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="543.0" y="315.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">사전학습한 모델 하나</text>
+<line x1="738.0" y1="311.0" x2="759.0" y2="311.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar-mute)"/>
+<rect x="762.0" y="288.0" width="70.0" height="46.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="797.0" y="315.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">출력</text>
+<rect x="214.0" y="368.0" width="14.0" height="14.0" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.0"/>
+<text x="236.0" y="380.0" font-size="12" fill="#1e293b" text-anchor="start" font-weight="400">사람이 만든다</text>
+<rect x="370.0" y="368.0" width="14.0" height="14.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.0"/>
+<text x="392.0" y="380.0" font-size="12" fill="#1e293b" text-anchor="start" font-weight="400">기계가 데이터에서 배운다</text>
+<text x="832.0" y="380.0" font-size="11.5" fill="#64748b" text-anchor="end" font-weight="400">아래로 갈수록 사람이 만드는 부분이 줄어든다</text>
+</svg>

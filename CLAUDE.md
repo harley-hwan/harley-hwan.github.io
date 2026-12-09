@@ -76,6 +76,7 @@ math: true
 - `series: <키>` 와 `series_order: <번호>` 가 함께 있으면 이전 장·다음 장 링크가 자동 생성된다
 - 현재 키: `radar`, `csharp`, `opencv`, `wpf`, `cnn`, `docker`, `ai`
 - 허브(목차) 글은 `series_hub: true`, `series_order: -1`, `pin: true`, `toc: false` 를 쓴다. 이전/다음 체인에서 제외된다
+- `ai` 시리즈는 허브 글 없이 운영한다. 장을 끼워 넣으면 뒤 장들의 `series_order`, 제목의 번호, 다른 장에서 거는 `[N장](/posts/<slug>/)` 링크의 번호를 함께 고친다
 - **새 장을 추가하면 허브 글의 목차 목록도 같이 갱신한다.** 목차 본문은 자동 생성이 아니다
 - 아직 쓰지 않은 장은 허브에 `N. 제목 — 작성 예정` 으로 자리를 남긴다
 
