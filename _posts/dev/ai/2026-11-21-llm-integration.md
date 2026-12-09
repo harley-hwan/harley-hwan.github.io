@@ -1,11 +1,11 @@
 ---
-title: "(AI) 2. LLM 을 업무에 붙이는 방식 — 프롬프트, RAG, 파인튜닝, 도구 호출, 에이전트"
+title: "(AI) 5. LLM 을 업무에 붙이는 방식 — 프롬프트, RAG, 파인튜닝, 도구 호출, 에이전트"
 description: "모델을 업무에 연결하는 방법을 손이 덜 가는 것부터 정리한다 — 역할·자료·예시·출력 형식으로 짜는 프롬프트, 문서를 잘라 찾아 넣는 RAG 의 청크·임베딩·하이브리드 검색·재순위, 가중치를 고치는 파인튜닝과 LoRA 가 학습하는 파라미터 수, 모델이 함수를 부르게 하는 도구 호출, 관찰과 행동을 되풀이하는 에이전트와 단계가 길어질 때의 성공률, 기존 시스템을 잇는 MCP, 그리고 문제마다 어떤 방식을 먼저 고를지까지."
 date: 2026-11-21 10:00:00 +0900
 slug: 'llm-integration'
 categories: [Dev, AI]
 series: ai
-series_order: 2
+series_order: 5
 tags: [ai, ax, llm, prompt, rag, fine-tuning, lora, tool-calling, agent, mcp]
 math: true
 ---

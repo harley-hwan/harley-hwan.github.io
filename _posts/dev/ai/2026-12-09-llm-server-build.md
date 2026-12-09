@@ -1,11 +1,11 @@
 ---
-title: "(AI) 6. Local LLM 서버 구축 — 모델 선정, 서빙 엔진, GPU 배치, RHEL 설치, 운영"
+title: "(AI) 11. Local LLM 서버 구축 — 모델 선정, 서빙 엔진, GPU 배치, RHEL 설치, 운영"
 description: "RTX A6000 4장을 꽂은 RHEL 서버에 Local LLM 서비스를 올리는 과정을 정리한다 — Ampere 세대에서 쓸 수 있는 정밀도와 생성 속도의 상한, 하이브리드 구조인 Qwen3.8-27B 를 고른 이유와 KV 캐시 크기, vLLM·SGLang·Strata 의 차이, 2소켓 서버에서 텐서 병렬과 데이터 병렬을 나누는 기준, 드라이버·Podman·Quadlet 설치와 서비스 등록, 벤치마크로 엔진과 배치를 정하는 방법, 그리고 운영에서 챙길 항목까지."
 date: 2026-12-09 10:00:00 +0900
 slug: 'llm-server-build'
 categories: [Dev, AI]
 series: ai
-series_order: 6
+series_order: 11
 tags: [ai, ax, llm, on-premise, vllm, sglang, qwen, gpu, rhel, podman, rag]
 math: true
 ---
@@ -83,7 +83,7 @@ Ampere 세대의 텐서 코어는 BF16, FP16, INT8 연산을 하드웨어로 지
 
 ### 생성 속도의 상한
 
-답을 한 토큰씩 만드는 단계에서는 토큰마다 GPU 가 맡은 가중치를 메모리에서 한 번씩 읽는다. 텐서 병렬(tensor parallel)로 모델을 여러 장에 나누면 GPU 한 장이 읽을 몫이 줄어들어 상한이 올라간다. 메모리 대역폭으로 생성 속도의 상한을 구하는 식의 유도는 [3장](/posts/ax-air-gapped/) 4절에 있다. 여러 장으로 나눌 때는 GPU 한 장 기준으로 쓴다.
+답을 한 토큰씩 만드는 단계에서는 토큰마다 GPU 가 맡은 가중치를 메모리에서 한 번씩 읽는다. 텐서 병렬(tensor parallel)로 모델을 여러 장에 나누면 GPU 한 장이 읽을 몫이 줄어들어 상한이 올라간다. 메모리 대역폭으로 생성 속도의 상한을 구하는 식의 유도는 [8장](/posts/ax-air-gapped/) 4절에 있다. 여러 장으로 나눌 때는 GPU 한 장 기준으로 쓴다.
 
 $$
 \text{초당 토큰 수 상한} \approx \frac{\text{GPU 한 장의 메모리 대역폭}}{\text{GPU 한 장이 맡은 가중치 바이트 수}}
@@ -149,7 +149,7 @@ Qwen3.8 은 답하기 전에 추론 과정을 길게 생성하는 생각(thinkin
 > 생각 모드는 요청마다 `chat_template_kwargs` 의 `enable_thinking` 으로 켜고 끌 수 있다. 서버 기본값은 vLLM 의 `--default-chat-template-kwargs` 로 정한다.
 {: .prompt-tip }
 
-한국어 답변 품질은 모델 카드의 벤치마크로는 알 수 없다. 영어나 한자가 섞이는 경우가 있어 시스템 프롬프트로 답변 언어를 고정하고, 실제 업무 질문으로 만든 평가 세트로 확인한다. 평가 세트를 만드는 방법은 [5장](/posts/ax-pilot-evaluation/)에 있다.
+한국어 답변 품질은 모델 카드의 벤치마크로는 알 수 없다. 영어나 한자가 섞이는 경우가 있어 시스템 프롬프트로 답변 언어를 고정하고, 실제 업무 질문으로 만든 평가 세트로 확인한다. 평가 세트를 만드는 방법은 [10장](/posts/ax-pilot-evaluation/)에 있다.
 
 * * *
 
@@ -354,7 +354,7 @@ sudo podman run --rm --device nvidia.com/gpu=all --security-opt=label=disable \
 
 ### 모델과 이미지 반입
 
-모델과 이미지는 인터넷이 되는 PC 에서 받아 해시를 기록하고 분리망 서버로 옮긴다. 반입 절차와 공급망 점검 항목은 [3장](/posts/ax-air-gapped/) 5절에 있다.
+모델과 이미지는 인터넷이 되는 PC 에서 받아 해시를 기록하고 분리망 서버로 옮긴다. 반입 절차와 공급망 점검 항목은 [8장](/posts/ax-air-gapped/) 5절에 있다.
 
 ```bash
 # 인터넷 쪽 PC
@@ -590,7 +590,7 @@ SGLang 에서 어텐션 커널 오류가 나면 `--attention-backend triton` 으
 - Open WebUI 는 기존 SSO(OIDC)에 붙여 계정을 따로 만들지 않게 한다
 - 개발자용 API 는 LiteLLM 에서 팀별 키를 발급하고 사용량을 본다. 키를 회수할 수 있어야 한다
 
-데이터 등급, 검색 단계의 권한 필터, 로그 보관 범위는 [3장](/posts/ax-air-gapped/) 7절과 8절의 기준을 그대로 따른다.
+데이터 등급, 검색 단계의 권한 필터, 로그 보관 범위는 [8장](/posts/ax-air-gapped/) 7절과 8절의 기준을 그대로 따른다.
 
 ### 모니터링과 백업
 

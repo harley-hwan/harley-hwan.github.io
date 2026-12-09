@@ -1,11 +1,11 @@
 ---
-title: "(AI) 1. LLM 의 동작 — 토큰, 어텐션, 샘플링, 컨텍스트 창, 환각"
+title: "(AI) 4. LLM 의 동작 — 토큰, 어텐션, 샘플링, 컨텍스트 창, 환각"
 description: "LLM 이 문장을 만드는 과정을 단계별로 따라간다 — 글을 토큰으로 자르는 BPE, 토큰을 벡터로 바꾸는 임베딩, 앞 문맥을 섞는 어텐션과 파라미터가 실제로 놓인 자리, 다음 토큰 확률에서 하나를 고르는 온도와 top-p, 사전학습·지시 튜닝·선호 학습의 차이, 컨텍스트 창과 KV 캐시가 차지하는 메모리, 그리고 그럴듯하지만 틀린 답이 나오는 이유까지."
 date: 2026-11-20 10:00:00 +0900
 slug: 'llm-basics'
 categories: [Dev, AI]
 series: ai
-series_order: 1
+series_order: 4
 tags: [ai, ax, llm, tokenizer, bpe, transformer, attention, sampling, kv-cache, hallucination]
 math: true
 ---

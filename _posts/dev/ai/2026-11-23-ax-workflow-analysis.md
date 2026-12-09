@@ -1,11 +1,11 @@
 ---
-title: "(AI) 4. 업무 흐름 분석 — 코드, 문서, 시험 데이터, 자료 검색에서 적용할 곳 고르기"
+title: "(AI) 9. 업무 흐름 분석 — 코드, 문서, 시험 데이터, 자료 검색에서 적용할 곳 고르기"
 description: "내 업무에서 AI 를 어디에 먼저 붙일지 고르는 과정을 정리한다 — 업무를 단위 작업으로 쪼개 기록하는 양식, 생성보다 확인 시간이 손익을 가르는 이유와 손익분기 실패 확률, 총량·형식·확인·오류 비용으로 매긴 후보 점수, 그리고 C/C++ 코드 작성과 리뷰, 설계·시험 문서, 시험 데이터 분석, 자료 검색 네 영역에서 맡길 일과 맡기지 않을 일까지."
 date: 2026-11-23 10:00:00 +0900
 slug: 'ax-workflow-analysis'
 categories: [Dev, AI]
 series: ai
-series_order: 4
+series_order: 9
 tags: [ai, ax, llm, workflow, productivity, code-review, unit-test, test-data-analysis, knowledge-search]
 math: true
 ---

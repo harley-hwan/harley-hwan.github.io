@@ -1,0 +1,98 @@
+<svg width="2580" height="990" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="ar-mute" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ar-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ar-axis" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x="1.0" y="1.0" width="858.0" height="328.0" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="430.0" y="34.0" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="700">2023~2026 가중치 공개 모델과 로컬 실행 도구</text>
+<rect x="40.0" y="60.0" width="199.0" height="236.0" rx="0" fill="#f1f5f9" stroke="#f1f5f9" stroke-width="0.5"/>
+<text x="139.5" y="183.0" font-size="13" fill="#64748b" text-anchor="middle" font-weight="700">2023년</text>
+<text x="338.5" y="183.0" font-size="13" fill="#64748b" text-anchor="middle" font-weight="700">2024년</text>
+<rect x="438.0" y="60.0" width="199.0" height="236.0" rx="0" fill="#f1f5f9" stroke="#f1f5f9" stroke-width="0.5"/>
+<text x="537.5" y="183.0" font-size="13" fill="#64748b" text-anchor="middle" font-weight="700">2025년</text>
+<text x="736.5" y="183.0" font-size="13" fill="#64748b" text-anchor="middle" font-weight="700">2026년</text>
+<line x1="40.0" y1="146.0" x2="836.0" y2="146.0" stroke="#2563eb" stroke-width="2.0"/>
+<line x1="40.0" y1="210.0" x2="836.0" y2="210.0" stroke="#16a34a" stroke-width="2.0"/>
+<line x1="69.4" y1="146.0" x2="69.4" y2="135.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="78.7" y1="146.0" x2="78.7" y2="135.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="148.0" y1="146.0" x2="148.0" y2="119.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="156.7" y1="146.0" x2="156.7" y2="103.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="186.7" y1="146.0" x2="186.7" y2="103.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="227.6" y1="146.0" x2="227.6" y2="119.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="297.9" y1="146.0" x2="297.9" y2="135.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="381.8" y1="146.0" x2="381.8" y2="135.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="435.3" y1="146.0" x2="435.3" y2="119.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="448.4" y1="146.0" x2="448.4" y2="103.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="489.2" y1="146.0" x2="489.2" y2="119.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="502.3" y1="146.0" x2="502.3" y2="135.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="555.8" y1="146.0" x2="555.8" y2="135.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="662.1" y1="146.0" x2="662.1" y2="135.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="686.6" y1="146.0" x2="686.6" y2="119.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="698.6" y1="146.0" x2="698.6" y2="119.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="759.7" y1="146.0" x2="759.7" y2="135.0" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="820.7" y1="146.0" x2="820.7" y2="103.0" stroke="#94a3b8" stroke-width="1.0"/>
+<circle cx="69.4" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="69.4" y="132.0" font-size="11.5" fill="#1e293b" text-anchor="end" font-weight="400">LLaMA</text>
+<circle cx="78.7" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="78.7" y="132.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">Alpaca</text>
+<circle cx="148.0" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="148.0" y="116.0" font-size="11.5" fill="#1e293b" text-anchor="end" font-weight="400">Llama 2</text>
+<circle cx="156.7" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="156.7" y="100.0" font-size="11.5" fill="#1e293b" text-anchor="end" font-weight="400">Qwen-7B</text>
+<circle cx="186.7" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="186.7" y="100.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">Mistral 7B</text>
+<circle cx="227.6" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="227.6" y="116.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">Mixtral 8x7B</text>
+<circle cx="297.9" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="297.9" y="132.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">Llama 3</text>
+<circle cx="381.8" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="381.8" y="132.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">Qwen2.5</text>
+<circle cx="435.3" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="435.3" y="116.0" font-size="11.5" fill="#1e293b" text-anchor="end" font-weight="400">DeepSeek-V3</text>
+<circle cx="448.4" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="448.4" y="100.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">DeepSeek-R1</text>
+<circle cx="489.2" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="489.2" y="116.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">Llama 4</text>
+<circle cx="502.3" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="502.3" y="132.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">Qwen3</text>
+<circle cx="555.8" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="555.8" y="132.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">gpt-oss</text>
+<circle cx="662.1" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="662.1" y="132.0" font-size="11.5" fill="#1e293b" text-anchor="end" font-weight="400">Qwen3.5</text>
+<circle cx="686.6" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="686.6" y="116.0" font-size="11.5" fill="#1e293b" text-anchor="end" font-weight="400">Gemma 4</text>
+<circle cx="698.6" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="698.6" y="116.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">DeepSeek-V4</text>
+<circle cx="759.7" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="759.7" y="132.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">Qwen3.8</text>
+<circle cx="820.7" cy="146.0" r="3.6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="820.7" y="100.0" font-size="11.5" fill="#1e293b" text-anchor="end" font-weight="400">Qwen4-35B-A3B</text>
+<line x1="77.1" y1="210.0" x2="77.1" y2="221.6" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="117.4" y1="210.0" x2="117.4" y2="237.6" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="132.7" y1="210.0" x2="132.7" y2="253.6" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="142.0" y1="210.0" x2="142.0" y2="237.6" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="166.5" y1="210.0" x2="166.5" y2="221.6" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="247.7" y1="210.0" x2="247.7" y2="221.6" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="452.2" y1="210.0" x2="452.2" y2="221.6" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="664.3" y1="210.0" x2="664.3" y2="221.6" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="813.1" y1="210.0" x2="813.1" y2="237.6" stroke="#94a3b8" stroke-width="1.0"/>
+<circle cx="77.1" cy="210.0" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="77.1" y="232.0" font-size="11.5" fill="#1e293b" text-anchor="end" font-weight="400">llama.cpp</text>
+<circle cx="117.4" cy="210.0" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="117.4" y="248.0" font-size="11.5" fill="#1e293b" text-anchor="end" font-weight="400">QLoRA</text>
+<circle cx="132.7" cy="210.0" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="132.7" y="264.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">vLLM</text>
+<circle cx="142.0" cy="210.0" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="142.0" y="248.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">Ollama</text>
+<circle cx="166.5" cy="210.0" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="166.5" y="232.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">GGUF</text>
+<circle cx="247.7" cy="210.0" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="247.7" y="232.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">SGLang</text>
+<circle cx="452.2" cy="210.0" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="452.2" y="232.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">vLLM V1</text>
+<circle cx="664.3" cy="210.0" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="664.3" y="232.0" font-size="11.5" fill="#1e293b" text-anchor="start" font-weight="400">ggml, Hugging Face 합류</text>
+<circle cx="813.1" cy="210.0" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="813.1" y="248.0" font-size="11.5" fill="#1e293b" text-anchor="end" font-weight="400">llama.cpp 1.0</text>
+<line x1="40.0" y1="304.0" x2="66.0" y2="304.0" stroke="#2563eb" stroke-width="2.0"/>
+<text x="74.0" y="308.0" font-size="12" fill="#1e293b" text-anchor="start" font-weight="400">가중치 공개 모델 (공개일)</text>
+<line x1="290.0" y1="304.0" x2="316.0" y2="304.0" stroke="#16a34a" stroke-width="2.0"/>
+<text x="324.0" y="308.0" font-size="12" fill="#1e293b" text-anchor="start" font-weight="400">로컬 실행 도구와 학습 기법 (첫 공개일)</text>
+</svg>

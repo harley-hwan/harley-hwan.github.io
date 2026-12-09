@@ -1,0 +1,104 @@
+<svg width="2580" height="1410" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="ar-mute" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ar-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ar-axis" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x="1.0" y="1.0" width="858.0" height="468.0" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="430.0" y="34.0" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="700">INT4 로 줄였다가 되돌린 가중치</text>
+<text x="24.0" y="62.0" font-size="13" fill="#1e293b" text-anchor="start" font-weight="700">보통 묶음</text>
+<text x="24.0" y="80.0" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="400">격자가 촘촘하다</text>
+<line x1="169.1" y1="62.0" x2="169.1" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="208.6" y1="62.0" x2="208.6" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="248.1" y1="62.0" x2="248.1" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="287.6" y1="62.0" x2="287.6" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="327.1" y1="62.0" x2="327.1" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="366.6" y1="62.0" x2="366.6" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="406.0" y1="62.0" x2="406.0" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="445.5" y1="62.0" x2="445.5" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="485.0" y1="62.0" x2="485.0" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="524.5" y1="62.0" x2="524.5" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="564.0" y1="62.0" x2="564.0" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="603.4" y1="62.0" x2="603.4" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="642.9" y1="62.0" x2="642.9" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="682.4" y1="62.0" x2="682.4" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="721.9" y1="62.0" x2="721.9" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="761.4" y1="62.0" x2="761.4" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="800.9" y1="62.0" x2="800.9" y2="180.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="150.0" y1="192.0" x2="820.0" y2="192.0" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="150.0" y1="192.0" x2="150.0" y2="196.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="150.0" y="210.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">-0.04</text>
+<line x1="317.5" y1="192.0" x2="317.5" y2="196.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="317.5" y="210.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">-0.02</text>
+<line x1="485.0" y1="192.0" x2="485.0" y2="196.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="485.0" y="210.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">0</text>
+<line x1="652.5" y1="192.0" x2="652.5" y2="196.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="652.5" y="210.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">+0.02</text>
+<line x1="820.0" y1="192.0" x2="820.0" y2="196.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="820.0" y="210.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">+0.04</text>
+<line x1="351.0" y1="72.0" x2="366.6" y2="72.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="366.6" cy="72.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="351.0" cy="72.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<line x1="526.9" y1="86.0" x2="524.5" y2="86.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="524.5" cy="86.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="526.9" cy="86.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<line x1="208.6" y1="100.0" x2="208.6" y2="100.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="208.6" cy="100.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="208.6" cy="100.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<line x1="593.9" y1="114.0" x2="603.4" y2="114.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="603.4" cy="114.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="593.9" cy="114.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<line x1="677.6" y1="128.0" x2="682.4" y2="128.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="682.4" cy="128.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="677.6" cy="128.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<line x1="409.6" y1="142.0" x2="406.0" y2="142.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="406.0" cy="142.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="409.6" cy="142.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<line x1="560.4" y1="156.0" x2="564.0" y2="156.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="564.0" cy="156.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="560.4" cy="156.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<line x1="526.9" y1="170.0" x2="524.5" y2="170.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="524.5" cy="170.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="526.9" cy="170.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<text x="24.0" y="248.0" font-size="13" fill="#1e293b" text-anchor="start" font-weight="700">큰 값이 섞인 묶음</text>
+<text x="24.0" y="266.0" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="400">격자가 성기다</text>
+<line x1="185.9" y1="248.0" x2="185.9" y2="366.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="485.0" y1="248.0" x2="485.0" y2="366.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="784.1" y1="248.0" x2="784.1" y2="366.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="150.0" y1="378.0" x2="820.0" y2="378.0" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="150.0" y1="378.0" x2="150.0" y2="382.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="150.0" y="396.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">-0.04</text>
+<line x1="317.5" y1="378.0" x2="317.5" y2="382.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="317.5" y="396.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">-0.02</text>
+<line x1="485.0" y1="378.0" x2="485.0" y2="382.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="485.0" y="396.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">0</text>
+<line x1="652.5" y1="378.0" x2="652.5" y2="382.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="652.5" y="396.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">+0.02</text>
+<line x1="820.0" y1="378.0" x2="820.0" y2="382.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="820.0" y="396.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">+0.04</text>
+<line x1="351.0" y1="258.0" x2="485.0" y2="258.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="485.0" cy="258.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="351.0" cy="258.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<line x1="526.9" y1="272.0" x2="485.0" y2="272.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="485.0" cy="272.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="526.9" cy="272.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<line x1="208.6" y1="286.0" x2="185.9" y2="286.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="185.9" cy="286.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="208.6" cy="286.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<line x1="593.9" y1="300.0" x2="485.0" y2="300.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="485.0" cy="300.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="593.9" cy="300.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<text x="495.0" y="318.0" font-size="11.5" fill="#dc2626" text-anchor="start" font-weight="600">큰 값 하나는 눈금 밖 오른쪽에 있다</text>
+<line x1="678.6" y1="314.0" x2="818.0" y2="314.0" stroke="#dc2626" stroke-width="1.6" marker-end="url(#ar-red)"/>
+<line x1="409.6" y1="328.0" x2="485.0" y2="328.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="485.0" cy="328.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="409.6" cy="328.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<line x1="560.4" y1="342.0" x2="485.0" y2="342.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="485.0" cy="342.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="560.4" cy="342.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<line x1="526.9" y1="356.0" x2="485.0" y2="356.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="485.0" cy="356.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<circle cx="526.9" cy="356.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<circle cx="160.0" cy="426.0" r="3.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.4"/>
+<text x="172.0" y="430.0" font-size="12" fill="#1e293b" text-anchor="start" font-weight="400">원래 가중치</text>
+<circle cx="290.0" cy="426.0" r="4.2" fill="#ffffff" stroke="#ea580c" stroke-width="2.0"/>
+<text x="302.0" y="430.0" font-size="12" fill="#1e293b" text-anchor="start" font-weight="400">INT4 로 줄였다가 되돌린 값</text>
+<line x1="490.0" y1="419.0" x2="490.0" y2="433.0" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="500.0" y="430.0" font-size="12" fill="#1e293b" text-anchor="start" font-weight="400">INT4 로 표현할 수 있는 값 (스케일 × 정수)</text>
+</svg>

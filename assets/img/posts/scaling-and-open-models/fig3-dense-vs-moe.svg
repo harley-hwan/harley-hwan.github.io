@@ -1,0 +1,59 @@
+<svg width="2580" height="1512" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 504" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="ar-mute" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ar-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ar-axis" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x="1.0" y="1.0" width="858.0" height="502.0" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="430.0" y="34.0" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="700">Dense 층과 MoE 층에서 토큰 하나가 지나는 길</text>
+<line x1="430.0" y1="56.0" x2="430.0" y2="478.0" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="215.0" y="72.0" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="700">Dense</text>
+<text x="645.0" y="72.0" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="700">MoE</text>
+<rect x="145.0" y="90.0" width="140.0" height="34.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="215.0" y="111.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">토큰의 벡터</text>
+<rect x="145.0" y="148.0" width="140.0" height="38.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="215.0" y="171.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">어텐션</text>
+<rect x="80.0" y="214.0" width="270.0" height="130.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="215.0" y="273.7" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="700">FFN 하나</text>
+<text x="215.0" y="293.7" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">모든 가중치를 곱한다</text>
+<rect x="145.0" y="374.0" width="140.0" height="34.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="215.0" y="395.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">다음 층으로</text>
+<line x1="215.0" y1="124.0" x2="215.0" y2="145.0" stroke="#64748b" stroke-width="1.6" marker-end="url(#ar-mute)"/>
+<line x1="215.0" y1="186.0" x2="215.0" y2="211.0" stroke="#64748b" stroke-width="1.6" marker-end="url(#ar-mute)"/>
+<line x1="215.0" y1="344.0" x2="215.0" y2="371.0" stroke="#64748b" stroke-width="1.6" marker-end="url(#ar-mute)"/>
+<rect x="575.0" y="90.0" width="140.0" height="34.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="645.0" y="111.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">토큰의 벡터</text>
+<rect x="575.0" y="148.0" width="140.0" height="38.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="645.0" y="171.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">어텐션</text>
+<rect x="560.0" y="206.0" width="170.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="645.0" y="227.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">라우터: 상위 k 개 선택</text>
+<line x1="645.0" y1="124.0" x2="645.0" y2="145.0" stroke="#64748b" stroke-width="1.6" marker-end="url(#ar-mute)"/>
+<line x1="645.0" y1="186.0" x2="645.0" y2="203.0" stroke="#64748b" stroke-width="1.6" marker-end="url(#ar-mute)"/>
+<rect x="448.0" y="268.0" width="42.0" height="46.0" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="469.0" y="296.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">E1</text>
+<rect x="498.0" y="268.0" width="42.0" height="46.0" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="519.0" y="296.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">E2</text>
+<rect x="548.0" y="268.0" width="42.0" height="46.0" rx="5" fill="#ffedd5" stroke="#ea580c" stroke-width="1.8"/>
+<text x="569.0" y="296.0" font-size="11.5" fill="#1e293b" text-anchor="middle" font-weight="600">E3</text>
+<line x1="645.0" y1="240.0" x2="569.0" y2="265.0" stroke="#ea580c" stroke-width="1.6" marker-end="url(#ar-orange)"/>
+<line x1="569.0" y1="314.0" x2="607.0" y2="330.0" stroke="#ea580c" stroke-width="1.6"/>
+<rect x="598.0" y="268.0" width="42.0" height="46.0" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="619.0" y="296.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">E4</text>
+<rect x="648.0" y="268.0" width="42.0" height="46.0" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="669.0" y="296.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">E5</text>
+<rect x="698.0" y="268.0" width="42.0" height="46.0" rx="5" fill="#ffedd5" stroke="#ea580c" stroke-width="1.8"/>
+<text x="719.0" y="296.0" font-size="11.5" fill="#1e293b" text-anchor="middle" font-weight="600">E6</text>
+<line x1="645.0" y1="240.0" x2="719.0" y2="265.0" stroke="#ea580c" stroke-width="1.6" marker-end="url(#ar-orange)"/>
+<line x1="719.0" y1="314.0" x2="683.0" y2="330.0" stroke="#ea580c" stroke-width="1.6"/>
+<rect x="748.0" y="268.0" width="42.0" height="46.0" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="769.0" y="296.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">E7</text>
+<rect x="798.0" y="268.0" width="42.0" height="46.0" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="819.0" y="296.0" font-size="11.5" fill="#64748b" text-anchor="middle" font-weight="400">E8</text>
+<rect x="595.0" y="330.0" width="100.0" height="28.0" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.4"/>
+<text x="645.0" y="348.2" font-size="12" fill="#1e293b" text-anchor="middle" font-weight="600">가중합</text>
+<line x1="645.0" y1="358.0" x2="645.0" y2="371.0" stroke="#ea580c" stroke-width="1.6" marker-end="url(#ar-orange)"/>
+<rect x="575.0" y="374.0" width="140.0" height="34.0" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="645.0" y="395.4" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">다음 층으로</text>
+<rect x="30.0" y="424.0" width="370.0" height="58.0" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="215.0" y="448.0" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">메모리: FFN 전체</text>
+<text x="215.0" y="470.0" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">토큰당 계산과 읽기: FFN 전체</text>
+<rect x="460.0" y="424.0" width="370.0" height="58.0" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="645.0" y="448.0" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="600">메모리: 전문가 전부 (회색 포함)</text>
+<text x="645.0" y="470.0" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">토큰당 계산과 읽기: 고른 전문가만</text>
+</svg>
