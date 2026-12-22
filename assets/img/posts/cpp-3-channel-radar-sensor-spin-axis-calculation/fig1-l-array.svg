@@ -1,0 +1,50 @@
+<svg width="2580" height="1038" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 346" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="344.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="28" y="52" width="252" height="266" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="154" y="36" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">배열 (레이다 뒤에서 본 모습)</text>
+<rect x="304" y="52" width="252" height="266" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="430" y="36" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">수평 기선 (위에서 본 모습)</text>
+<rect x="580" y="52" width="252" height="266" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="706" y="36" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">두 위상차가 가리키는 곳</text>
+<line x1="104" y1="232" x2="226" y2="232" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="104" y1="232" x2="104" y2="110" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="89" y="217" width="30" height="30" rx="5" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<rect x="211" y="217" width="30" height="30" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<rect x="89" y="95" width="30" height="30" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="104" y="292" font-size="13" fill="#64748b" text-anchor="middle" font-weight="600">기준</text>
+<text x="226" y="292" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">오른쪽</text>
+<text x="128" y="115" font-size="13" fill="#16a34a" font-weight="600">위</text>
+<line x1="104" y1="264" x2="226" y2="264" stroke="#7c3aed" stroke-width="1.5"/>
+<line x1="104" y1="269" x2="104" y2="259" stroke="#7c3aed" stroke-width="1.5"/>
+<line x1="226" y1="269" x2="226" y2="259" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="165" y="257" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="600">d</text>
+<line x1="72" y1="232" x2="72" y2="110" stroke="#16a34a" stroke-width="1.5"/>
+<line x1="77" y1="232" x2="67" y2="232" stroke="#16a34a" stroke-width="1.5"/>
+<line x1="77" y1="110" x2="67" y2="110" stroke="#16a34a" stroke-width="1.5"/>
+<text x="62" y="176" font-size="14" fill="#16a34a" text-anchor="end" font-weight="600">d</text>
+<line x1="344.37" y1="208.21" x2="494.81" y2="278.37" stroke="#ea580c" stroke-width="2.2"/>
+<line x1="357.89" y1="179.21" x2="508.34" y2="249.37" stroke="#ea580c" stroke-width="2.2" stroke-opacity="0.6"/>
+<line x1="371.41" y1="150.21" x2="521.86" y2="220.37" stroke="#ea580c" stroke-width="2.2" stroke-opacity="0.35"/>
+<line x1="342" y1="264" x2="363.79" y2="217.27" stroke="#dc2626" stroke-width="3.6"/>
+<rect x="331" y="253" width="22" height="22" rx="5" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<rect x="453" y="253" width="22" height="22" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="342" y="296" font-size="13" fill="#64748b" text-anchor="middle" font-weight="600">기준</text>
+<text x="464" y="296" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">오른쪽</text>
+<text x="362" y="256" font-size="12.5" fill="#dc2626" font-weight="600">경로차</text>
+<circle cx="543.45" cy="93.61" r="7" fill="#ea580c" stroke="#ea580c" stroke-width="1.5"/>
+<text x="530.45" y="98.61" font-size="13" fill="#ea580c" text-anchor="end" font-weight="600">표적 쪽</text>
+<line x1="536.69" y1="108.12" x2="498.65" y2="189.68" stroke="#ea580c" stroke-width="2.2" marker-end="url(#aea580c)"/>
+<text x="365.41" y="142.21" font-size="13" fill="#ea580c" font-weight="600">파면</text>
+<line x1="604" y1="246" x2="816" y2="246" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#a7c3aed)"/>
+<line x1="652" y1="300" x2="652" y2="76" stroke="#16a34a" stroke-width="1.8" marker-end="url(#a16a34a)"/>
+<text x="812" y="268" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="600">수평 위상차</text>
+<text x="664" y="84" font-size="13" fill="#16a34a" font-weight="600">수직 위상차</text>
+<line x1="744" y1="142" x2="744" y2="246" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="744" y1="142" x2="652" y2="142" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="652" y1="246" x2="737" y2="150" stroke="#ea580c" stroke-width="2.2" marker-end="url(#aea580c)"/>
+<circle cx="744" cy="142" r="7" fill="#ea580c" stroke="#ea580c" stroke-width="1.5"/>
+<text x="758" y="146" font-size="13" fill="#ea580c" font-weight="600">표적</text>
+<circle cx="652" cy="246" r="4" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+<text x="644" y="266" font-size="13" fill="#0f172a" text-anchor="end" font-weight="600">정면</text>
+</svg>

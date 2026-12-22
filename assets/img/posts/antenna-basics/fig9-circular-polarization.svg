@@ -1,0 +1,42 @@
+<svg width="2580" height="948" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 316" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="314.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">원형 편파의 회전 방향과 반사 횟수</text>
+<rect x="20" y="54" width="400" height="242" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="440" y="54" width="400" height="242" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="220" y="80" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">빗방울, 한 번 반사</text>
+<text x="640" y="80" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">모서리, 두 번 반사</text>
+<rect x="59" y="118" width="10" height="116" rx="3" fill="#64748b" stroke="#64748b" stroke-width="1"/>
+<text x="64" y="256" font-size="13" fill="#64748b" text-anchor="middle" font-weight="600">레이다</text>
+<line x1="78" y1="154" x2="311.87" y2="154" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<line x1="313.87" y1="198" x2="82" y2="198" stroke="#ea580c" stroke-width="2.2" marker-end="url(#aea580c)"/>
+<ellipse cx="352" cy="176" rx="44" ry="41" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<circle cx="170" cy="154" r="19" fill="#f8fafc" stroke="none" stroke-width="0"/>
+<path d="M163.75,143.17 L164.84,142.61 L165.98,142.16 L167.16,141.83 L168.37,141.61 L169.59,141.51 L170.82,141.53 L172.04,141.67 L173.24,141.93 L174.4,142.3 L175.53,142.79 L176.6,143.38 L177.61,144.08 L178.54,144.88 L179.4,145.76 L180.16,146.72 L180.83,147.75 L181.39,148.84 L181.84,149.98 L182.17,151.16 L182.39,152.37 L182.49,153.59 L182.47,154.82 L182.33,156.04 L182.07,157.24 L181.7,158.4 L181.21,159.53 L180.62,160.6 L179.92,161.61 L179.12,162.54 L178.24,163.4 L177.28,164.16 L176.25,164.83 L175.16,165.39 L174.02,165.84 L172.84,166.17 L171.63,166.39 L170.41,166.49 L169.18,166.47 L167.96,166.33 L166.76,166.07 L165.6,165.7 L164.47,165.21 L163.4,164.62 L162.39,163.92 L161.46,163.12 L160.6,162.24 L159.84,161.28 L159.17,160.25" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M154.67,152.46 L163.68,157.65 L154.67,162.85 Z" fill="#2563eb" stroke="#2563eb" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="170" y="127" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">우회전으로 송신</text>
+<circle cx="226" cy="198" r="19" fill="#f8fafc" stroke="none" stroke-width="0"/>
+<path d="M232.25,187.17 L231.16,186.61 L230.02,186.16 L228.84,185.83 L227.63,185.61 L226.41,185.51 L225.18,185.53 L223.96,185.67 L222.76,185.93 L221.6,186.3 L220.47,186.79 L219.4,187.38 L218.39,188.08 L217.46,188.88 L216.6,189.76 L215.84,190.72 L215.17,191.75 L214.61,192.84 L214.16,193.98 L213.83,195.16 L213.61,196.37 L213.51,197.59 L213.53,198.82 L213.67,200.04 L213.93,201.24 L214.3,202.4 L214.79,203.53 L215.38,204.6 L216.08,205.61 L216.88,206.54 L217.76,207.4 L218.72,208.16 L219.75,208.83 L220.84,209.39 L221.98,209.84 L223.16,210.17 L224.37,210.39 L225.59,210.49 L226.82,210.47 L228.04,210.33 L229.24,210.07 L230.4,209.7 L231.53,209.21 L232.6,208.62 L233.61,207.92 L234.54,207.12 L235.4,206.24 L236.16,205.28 L236.83,204.25" fill="none" stroke="#ea580c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M241.33,196.46 L241.33,206.85 L232.32,201.65 Z" fill="#ea580c" stroke="#ea580c" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232" y="234" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="600">좌회전으로 뒤집힘</text>
+<text x="84" y="222" font-size="13" fill="#dc2626" font-weight="600">받지 않는다</text>
+<rect x="479" y="118" width="10" height="116" rx="3" fill="#64748b" stroke="#64748b" stroke-width="1"/>
+<text x="484" y="256" font-size="13" fill="#64748b" text-anchor="middle" font-weight="600">레이다</text>
+<line x1="498" y1="136" x2="760" y2="136" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<line x1="764" y1="139" x2="764" y2="211" stroke="#ea580c" stroke-width="2.2" marker-end="url(#aea580c)"/>
+<line x1="760" y1="216" x2="502" y2="216" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<path d="M738,110 L804,176 L738,242" fill="none" stroke="#0f172a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="626" cy="136" r="19" fill="#f8fafc" stroke="none" stroke-width="0"/>
+<path d="M619.75,125.17 L620.84,124.61 L621.98,124.16 L623.16,123.83 L624.37,123.61 L625.59,123.51 L626.82,123.53 L628.04,123.67 L629.24,123.93 L630.4,124.3 L631.53,124.79 L632.6,125.38 L633.61,126.08 L634.54,126.88 L635.4,127.76 L636.16,128.72 L636.83,129.75 L637.39,130.84 L637.84,131.98 L638.17,133.16 L638.39,134.37 L638.49,135.59 L638.47,136.82 L638.33,138.04 L638.07,139.24 L637.7,140.4 L637.21,141.53 L636.62,142.6 L635.92,143.61 L635.12,144.54 L634.24,145.4 L633.28,146.16 L632.25,146.83 L631.16,147.39 L630.02,147.84 L628.84,148.17 L627.63,148.39 L626.41,148.49 L625.18,148.47 L623.96,148.33 L622.76,148.07 L621.6,147.7 L620.47,147.21 L619.4,146.62 L618.39,145.92 L617.46,145.12 L616.6,144.24 L615.84,143.28 L615.17,142.25" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M610.67,134.46 L619.68,139.65 L610.67,144.85 Z" fill="#2563eb" stroke="#2563eb" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="626" y="109" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">우회전으로 송신</text>
+<circle cx="764" cy="174" r="19" fill="#f8fafc" stroke="none" stroke-width="0"/>
+<path d="M770.25,163.17 L769.16,162.61 L768.02,162.16 L766.84,161.83 L765.63,161.61 L764.41,161.51 L763.18,161.53 L761.96,161.67 L760.76,161.93 L759.6,162.3 L758.47,162.79 L757.4,163.38 L756.39,164.08 L755.46,164.88 L754.6,165.76 L753.84,166.72 L753.17,167.75 L752.61,168.84 L752.16,169.98 L751.83,171.16 L751.61,172.37 L751.51,173.59 L751.53,174.82 L751.67,176.04 L751.93,177.24 L752.3,178.4 L752.79,179.53 L753.38,180.6 L754.08,181.61 L754.88,182.54 L755.76,183.4 L756.72,184.16 L757.75,184.83 L758.84,185.39 L759.98,185.84 L761.16,186.17 L762.37,186.39 L763.59,186.49 L764.82,186.47 L766.04,186.33 L767.24,186.07 L768.4,185.7 L769.53,185.21 L770.6,184.62 L771.61,183.92 L772.54,183.12 L773.4,182.24 L774.16,181.28 L774.83,180.25" fill="none" stroke="#ea580c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M779.33,172.46 L779.33,182.85 L770.32,177.65 Z" fill="#ea580c" stroke="#ea580c" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="740" y="179" font-size="13" fill="#ea580c" text-anchor="end" font-weight="600">좌회전</text>
+<circle cx="646" cy="216" r="19" fill="#f8fafc" stroke="none" stroke-width="0"/>
+<path d="M639.75,205.17 L640.84,204.61 L641.98,204.16 L643.16,203.83 L644.37,203.61 L645.59,203.51 L646.82,203.53 L648.04,203.67 L649.24,203.93 L650.4,204.3 L651.53,204.79 L652.6,205.38 L653.61,206.08 L654.54,206.88 L655.4,207.76 L656.16,208.72 L656.83,209.75 L657.39,210.84 L657.84,211.98 L658.17,213.16 L658.39,214.37 L658.49,215.59 L658.47,216.82 L658.33,218.04 L658.07,219.24 L657.7,220.4 L657.21,221.53 L656.62,222.6 L655.92,223.61 L655.12,224.54 L654.24,225.4 L653.28,226.16 L652.25,226.83 L651.16,227.39 L650.02,227.84 L648.84,228.17 L647.63,228.39 L646.41,228.49 L645.18,228.47 L643.96,228.33 L642.76,228.07 L641.6,227.7 L640.47,227.21 L639.4,226.62 L638.39,225.92 L637.46,225.12 L636.6,224.24 L635.84,223.28 L635.17,222.25" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M630.67,214.46 L639.68,219.65 L630.67,224.85 Z" fill="#2563eb" stroke="#2563eb" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="646" y="252" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">우회전으로 돌아옴</text>
+<text x="504" y="240" font-size="13" fill="#16a34a" font-weight="600">받는다</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg width="2580" height="1044" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 348" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="adc2626" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="346.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">위상차는 빼지 말고 켤레곱으로 구한다</text>
+<rect x="40" y="84" width="232" height="232" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="156" y="73" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">두 채널의 위상</text>
+<line x1="68" y1="200" x2="244" y2="200" stroke="#cbd5e1" stroke-width="1.1"/>
+<line x1="156" y1="112" x2="156" y2="288" stroke="#cbd5e1" stroke-width="1.1"/>
+<circle cx="156" cy="200" r="74" fill="none" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="314" y="84" width="232" height="232" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="430" y="73" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">arg(a) − arg(b)</text>
+<line x1="342" y1="200" x2="518" y2="200" stroke="#cbd5e1" stroke-width="1.1"/>
+<line x1="430" y1="112" x2="430" y2="288" stroke="#cbd5e1" stroke-width="1.1"/>
+<circle cx="430" cy="200" r="74" fill="none" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="588" y="84" width="232" height="232" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="704" y="73" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">arg(a · conj(b))</text>
+<line x1="616" y1="200" x2="792" y2="200" stroke="#cbd5e1" stroke-width="1.1"/>
+<line x1="704" y1="112" x2="704" y2="288" stroke="#cbd5e1" stroke-width="1.1"/>
+<circle cx="704" cy="200" r="74" fill="none" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="156" y1="200" x2="83.12" y2="187.15" stroke="#2563eb" stroke-width="2.8"/>
+<circle cx="83.12" cy="187.15" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="156" y1="200" x2="83.12" y2="212.85" stroke="#ea580c" stroke-width="2.8"/>
+<circle cx="83.12" cy="212.85" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.4"/>
+<text x="67" y="186" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">a</text>
+<text x="67" y="224" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="600">b</text>
+<line x1="430" y1="200" x2="357.12" y2="187.15" stroke="#2563eb" stroke-width="2.8"/>
+<circle cx="357.12" cy="187.15" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1.4"/>
+<line x1="430" y1="200" x2="357.12" y2="212.85" stroke="#ea580c" stroke-width="2.8"/>
+<circle cx="357.12" cy="212.85" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.4"/>
+<text x="341" y="186" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">a</text>
+<text x="341" y="224" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="600">b</text>
+<text x="104" y="304" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">a = +170°</text>
+<text x="208" y="304" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="600">b = −170°</text>
+<path d="M388.92,208.73 L390.29,213.67 L392.25,218.41 L394.78,222.87 L397.83,227 L401.36,230.72 L405.31,233.98 L409.64,236.73 L414.27,238.94 L419.13,240.57 L424.15,241.59 L429.27,241.99 L434.39,241.77 L439.45,240.92 L444.36,239.47 L449.07,237.42 L453.49,234.82 L457.55,231.7 L461.21,228.1 L464.4,224.09 L467.08,219.72 L469.21,215.05 L470.75,210.16 L471.69,205.12 L472,200 L471.69,194.88 L470.75,189.84 L469.21,184.95 L467.08,180.28 L464.4,175.91 L461.21,171.9 L457.55,168.3 L453.49,165.18 L449.07,162.58 L444.36,160.53 L439.45,159.08 L434.39,158.23 L429.27,158.01 L424.15,158.41 L419.13,159.43 L414.27,161.06 L409.64,163.27 L405.31,166.02 L401.36,169.28 L397.83,173 L394.78,177.13 L392.25,181.59 L390.29,186.33 L388.92,191.27" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" marker-end="url(#adc2626)"/>
+<text x="434" y="304" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="600">+340°</text>
+<line x1="704" y1="200" x2="773.54" y2="225.31" stroke="#16a34a" stroke-width="2.8"/>
+<circle cx="773.54" cy="225.31" r="5" fill="#16a34a" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M754,200 L754,200.36 L753.99,200.73 L753.99,201.09 L753.98,201.45 L753.97,201.82 L753.95,202.18 L753.94,202.54 L753.92,202.91 L753.89,203.27 L753.87,203.63 L753.84,204 L753.81,204.36 L753.78,204.72 L753.74,205.08 L753.7,205.44 L753.66,205.8 L753.62,206.17 L753.57,206.53 L753.52,206.89 L753.47,207.25 L753.42,207.61 L753.36,207.97 L753.3,208.32 L753.24,208.68 L753.18,209.04 L753.11,209.4 L753.04,209.75 L752.97,210.11 L752.89,210.47 L752.81,210.82 L752.73,211.18 L752.65,211.53 L752.57,211.88 L752.48,212.24 L752.39,212.59 L752.3,212.94 L752.2,213.29 L752.1,213.64 L752,213.99 L751.9,214.34 L751.79,214.69 L751.69,215.04 L751.58,215.38 L751.46,215.73 L751.35,216.07 L751.23,216.42 L751.11,216.76 L750.98,217.1" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="708" y="304" font-size="15" fill="#16a34a" text-anchor="middle" font-weight="600">−20°</text>
+</svg>

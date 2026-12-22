@@ -1,0 +1,50 @@
+<svg width="2580" height="1170" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="388.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">PRF 를 바꾸면 달라지는 겉보기 거리</text>
+<line x1="208" y1="62" x2="230" y2="62" stroke="#2563eb" stroke-width="3"/>
+<text x="236" y="66" font-size="12.5" fill="#334155">송신 펄스</text>
+<line x1="320.5" y1="62" x2="342.5" y2="62" stroke="#ea580c" stroke-width="3"/>
+<text x="348.5" y="66" font-size="12.5" fill="#334155">가까운 표적 A</text>
+<line x1="458.25" y1="62" x2="480.25" y2="62" stroke="#7c3aed" stroke-width="3"/>
+<text x="486.25" y="66" font-size="12.5" fill="#334155">먼 표적 B</text>
+<text x="24" y="144" font-size="14" fill="#0f172a" font-weight="600">낮은 PRF</text>
+<line x1="122" y1="158" x2="782" y2="158" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#a94a3b8)"/>
+<rect x="130" y="104" width="13" height="54" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="136.5" y="97" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="600">펄스 1</text>
+<rect x="460.81" y="104" width="13" height="54" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="467.31" y="97" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="600">펄스 2</text>
+<rect x="262.41" y="132" width="13" height="26" rx="0" fill="#fdba74" stroke="#ea580c" stroke-width="1.5"/>
+<text x="268.91" y="126" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="600">A</text>
+<line x1="262.41" y1="158" x2="262.41" y2="186" stroke="#ea580c" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="130" y1="158" x2="130" y2="186" stroke="#ea580c" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="131" y1="180" x2="261.41" y2="180" stroke="#ea580c" stroke-width="2" marker-end="url(#aea580c)" marker-start="url(#aea580c)"/>
+<text x="196.21" y="198" font-size="12.5" fill="#ea580c" text-anchor="middle" font-weight="600">겉보기 거리</text>
+<rect x="593.45" y="132" width="13" height="26" rx="0" fill="#c4b5fd" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="599.95" y="126" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="600">B</text>
+<line x1="593.45" y1="158" x2="593.45" y2="186" stroke="#7c3aed" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="460.81" y1="158" x2="460.81" y2="186" stroke="#7c3aed" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="461.81" y1="180" x2="592.45" y2="180" stroke="#7c3aed" stroke-width="2" marker-end="url(#a7c3aed)" marker-start="url(#a7c3aed)"/>
+<text x="527.13" y="198" font-size="12.5" fill="#7c3aed" text-anchor="middle" font-weight="600">겉보기 거리</text>
+<text x="24" y="290" font-size="14" fill="#0f172a" font-weight="600">높은 PRF</text>
+<line x1="122" y1="304" x2="782" y2="304" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#a94a3b8)"/>
+<rect x="130" y="250" width="13" height="54" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="136.5" y="243" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="600">펄스 1</text>
+<rect x="405.67" y="250" width="13" height="54" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="412.17" y="243" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="600">펄스 2</text>
+<rect x="681.34" y="250" width="13" height="54" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="687.84" y="243" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="600">펄스 3</text>
+<rect x="262.41" y="278" width="13" height="26" rx="0" fill="#fdba74" stroke="#ea580c" stroke-width="1.5"/>
+<text x="268.91" y="272" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="600">A</text>
+<line x1="262.41" y1="304" x2="262.41" y2="332" stroke="#ea580c" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="130" y1="304" x2="130" y2="332" stroke="#ea580c" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="131" y1="326" x2="261.41" y2="326" stroke="#ea580c" stroke-width="2" marker-end="url(#aea580c)" marker-start="url(#aea580c)"/>
+<text x="196.21" y="344" font-size="12.5" fill="#ea580c" text-anchor="middle" font-weight="600">겉보기 거리</text>
+<rect x="593.45" y="278" width="13" height="26" rx="0" fill="#c4b5fd" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="599.95" y="272" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="600">B</text>
+<line x1="593.45" y1="304" x2="593.45" y2="332" stroke="#7c3aed" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="405.67" y1="304" x2="405.67" y2="332" stroke="#7c3aed" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="406.67" y1="326" x2="592.45" y2="326" stroke="#7c3aed" stroke-width="2" marker-end="url(#a7c3aed)" marker-start="url(#a7c3aed)"/>
+<text x="499.56" y="344" font-size="12.5" fill="#7c3aed" text-anchor="middle" font-weight="600">겉보기 거리</text>
+<text x="782" y="372" font-size="12.5" fill="#64748b" text-anchor="end">펄스 1 을 쏜 뒤 지난 시간</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg width="2580" height="1116" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 372" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="370.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">거리와 도플러의 결합</text>
+<line x1="170" y1="64" x2="192" y2="64" stroke="#2563eb" stroke-width="3"/>
+<text x="198" y="68" font-size="12.5" fill="#334155">송신</text>
+<line x1="251" y1="64" x2="273" y2="64" stroke="#64748b" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="279" y="68" font-size="12.5" fill="#334155">정지한 표적의 에코</text>
+<line x1="416" y1="64" x2="438" y2="64" stroke="#ea580c" stroke-width="3"/>
+<text x="444" y="68" font-size="12.5" fill="#334155">접근하는 표적의 에코</text>
+<rect x="84" y="92" width="712" height="238" rx="0" fill="#f8fafc" stroke="none" stroke-width="0"/>
+<line x1="84" y1="330" x2="804" y2="330" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#a94a3b8)"/>
+<line x1="84" y1="330" x2="84" y2="88" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#a94a3b8)"/>
+<text x="800" y="348" font-size="12.5" fill="#64748b" text-anchor="end">시간</text>
+<text x="72" y="212" font-size="12.5" fill="#64748b" text-anchor="middle" transform="rotate(-90 72 212)">주파수</text>
+<path d="M110,312 L420,122 L730,312" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M194,312 L504,122 L786,294.84" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M194,292 L504,102 L786,274.84" fill="none" stroke="#ea580c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="300" y1="197.55" x2="300" y2="225.03" stroke="#dc2626" stroke-width="2" marker-end="url(#adc2626)" marker-start="url(#adc2626)"/>
+<line x1="640" y1="254.84" x2="640" y2="187.35" stroke="#dc2626" stroke-width="2" marker-end="url(#adc2626)" marker-start="url(#adc2626)"/>
+<text x="294" y="185.55" font-size="14" fill="#dc2626" text-anchor="end" font-weight="600">f<tspan dy="3.5" font-size="10.08">b</tspan><tspan dy="-3.5"> 작아짐</tspan></text>
+<text x="652" y="175.35" font-size="14" fill="#dc2626" font-weight="600">f<tspan dy="3.5" font-size="10.08">b</tspan><tspan dy="-3.5"> 커짐</tspan></text>
+<text x="172" y="262" font-size="14" fill="#0f172a" text-anchor="end" font-weight="600">상향 램프</text>
+<text x="676" y="316" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">하향 램프</text>
+<line x1="222" y1="293.84" x2="222" y2="275.84" stroke="#16a34a" stroke-width="1.8" marker-end="url(#a16a34a)"/>
+<text x="226" y="312.84" font-size="14" fill="#16a34a" font-weight="600">f<tspan dy="3.5" font-size="10.08">d</tspan></text>
+</svg>

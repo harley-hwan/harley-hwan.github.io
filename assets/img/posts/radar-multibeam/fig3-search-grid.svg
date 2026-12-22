@@ -1,85 +1,67 @@
-<svg width="2580" height="1584" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 528" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
-<defs><marker id="ar-mute" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ar-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ar-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="ar-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ar-axis" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="ar-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker></defs>
-<rect x="1" y="1" width="858" height="526" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
-<text x="430.0" y="34.0" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="700">탐색 격자 — 빔 열넷을 u–v 평면에 놓는다</text>
-<rect x="116.0" y="92.0" width="628.0" height="172.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
-<line x1="119.0" y1="178.0" x2="741.0" y2="178.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<line x1="430.0" y1="95.0" x2="430.0" y2="261.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<line x1="176.8" y1="174.0" x2="176.8" y2="182.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<line x1="303.4" y1="174.0" x2="303.4" y2="182.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<line x1="556.6" y1="174.0" x2="556.6" y2="182.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<line x1="683.2" y1="174.0" x2="683.2" y2="182.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<text x="739.0" y="171.0" font-size="11" fill="#64748b" text-anchor="end" font-weight="700">u</text>
-<text x="437.0" y="105.0" font-size="11" fill="#64748b" text-anchor="start" font-weight="700">v</text>
-<ellipse cx="176.8" cy="147.1" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="176.8" y="150.1" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">1</text>
-<ellipse cx="176.8" cy="208.9" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="176.8" y="211.9" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">8</text>
-<ellipse cx="261.2" cy="147.1" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="261.2" y="150.1" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">2</text>
-<ellipse cx="261.2" cy="208.9" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="261.2" y="211.9" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">9</text>
-<ellipse cx="345.6" cy="147.1" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="345.6" y="150.1" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">3</text>
-<ellipse cx="345.6" cy="208.9" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="345.6" y="211.9" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">10</text>
-<ellipse cx="430.0" cy="147.1" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="430.0" y="150.1" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">4</text>
-<ellipse cx="430.0" cy="208.9" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="430.0" y="211.9" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">11</text>
-<ellipse cx="514.4" cy="147.1" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="514.4" y="150.1" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">5</text>
-<ellipse cx="514.4" cy="208.9" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="514.4" y="211.9" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">12</text>
-<ellipse cx="598.8" cy="147.1" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="598.8" y="150.1" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">6</text>
-<ellipse cx="598.8" cy="208.9" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="598.8" y="211.9" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">13</text>
-<ellipse cx="683.2" cy="147.1" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="683.2" y="150.1" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">7</text>
-<ellipse cx="683.2" cy="208.9" rx="35.49" ry="35.49" fill="#2563eb" fill-opacity="0.24" stroke="#2563eb" stroke-width="1.2"/>
-<text x="683.2" y="211.9" font-size="8.5" fill="#2563eb" text-anchor="middle" font-weight="700">14</text>
-<line x1="176.8" y1="264.0" x2="176.8" y2="270.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<text x="176.8" y="282.0" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="400">−30°</text>
-<line x1="261.2" y1="264.0" x2="261.2" y2="270.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<text x="261.2" y="282.0" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="400">−19.5°</text>
-<line x1="345.6" y1="264.0" x2="345.6" y2="270.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<text x="345.6" y="282.0" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="400">−9.6°</text>
-<line x1="430.0" y1="264.0" x2="430.0" y2="270.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<text x="430.0" y="282.0" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="400">0°</text>
-<line x1="514.4" y1="264.0" x2="514.4" y2="270.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<text x="514.4" y="282.0" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="400">9.6°</text>
-<line x1="598.8" y1="264.0" x2="598.8" y2="270.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<text x="598.8" y="282.0" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="400">19.5°</text>
-<line x1="683.2" y1="264.0" x2="683.2" y2="270.0" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="butt"/>
-<text x="683.2" y="282.0" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="400">30°</text>
-<text x="430.0" y="300.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="700">빔 가운데가 향하는 각도</text>
-<rect x="62.0" y="318.0" width="160.0" height="46.0" rx="6" fill="#2563eb" fill-opacity="0.08"/>
-<rect x="62.0" y="318.0" width="160.0" height="46.0" rx="6" fill="none" stroke="#2563eb" stroke-width="1.2"/>
-<text x="142.0" y="338.0" font-size="11" fill="#2563eb" text-anchor="middle" font-weight="700">u 방향 7 개</text>
-<text x="142.0" y="355.0" font-size="10" fill="#64748b" text-anchor="middle" font-weight="400">간격 1/6 = 0.1667</text>
-<rect x="238.0" y="318.0" width="160.0" height="46.0" rx="6" fill="#2563eb" fill-opacity="0.08"/>
-<rect x="238.0" y="318.0" width="160.0" height="46.0" rx="6" fill="none" stroke="#2563eb" stroke-width="1.2"/>
-<text x="318.0" y="338.0" font-size="11" fill="#2563eb" text-anchor="middle" font-weight="700">v 방향 2 개</text>
-<text x="318.0" y="355.0" font-size="10" fill="#64748b" text-anchor="middle" font-weight="400">간격 0.1222</text>
-<rect x="414.0" y="318.0" width="160.0" height="46.0" rx="6" fill="#7c3aed" fill-opacity="0.08"/>
-<rect x="414.0" y="318.0" width="160.0" height="46.0" rx="6" fill="none" stroke="#7c3aed" stroke-width="1.2"/>
-<text x="494.0" y="338.0" font-size="11" fill="#7c3aed" text-anchor="middle" font-weight="700">합해서 14 개</text>
-<text x="494.0" y="355.0" font-size="10" fill="#64748b" text-anchor="middle" font-weight="400">7 × 2</text>
-<rect x="590.0" y="318.0" width="208.0" height="46.0" rx="6" fill="#16a34a" fill-opacity="0.08"/>
-<rect x="590.0" y="318.0" width="208.0" height="46.0" rx="6" fill="none" stroke="#16a34a" stroke-width="1.2"/>
-<text x="694.0" y="338.0" font-size="11" fill="#16a34a" text-anchor="middle" font-weight="700">가로로 넓고 세로로 얇다</text>
-<text x="694.0" y="355.0" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="400">위성이 지나갈 띠를 가로지른다</text>
-<rect x="40.0" y="380.0" width="780.0" height="84.0" rx="8" fill="#ea580c" fill-opacity="0.06"/>
-<rect x="40.0" y="380.0" width="780.0" height="84.0" rx="8" fill="none" stroke="#ea580c" stroke-width="1.3"/>
-<text x="220.0" y="402.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="700">u 범위  −0.50 ~ +0.50</text>
-<text x="600.0" y="402.0" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="400">각도로 −30° ~ +30°</text>
-<text x="220.0" y="419.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="700">v 범위  ±0.061</text>
-<text x="600.0" y="419.0" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="400">각도로 ±3.5°</text>
-<text x="220.0" y="436.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="700">빔 가장자리까지</text>
-<text x="600.0" y="436.0" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="400">u ±34.8°   v ±7.5°</text>
-<text x="220.0" y="453.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="700">교차점 손실</text>
-<text x="600.0" y="453.0" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="400">u −4.3 dB   v −2.3 dB</text>
-<rect x="40.0" y="476.0" width="780.0" height="40.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
-<text x="430.0" y="500.0" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="700">격자를 u–v 로 적어 두면 어디로 조향하든 표를 고칠 일이 없다. 빔이 그 자리에서 같은 크기로 서기 때문이다.</text>
+<svg width="2580" height="990" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="328.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">탐색 격자</text>
+<rect x="92" y="62" width="708" height="176" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="92" y1="150" x2="816" y2="150" stroke="#94a3b8" stroke-width="1.3" marker-end="url(#a94a3b8)"/>
+<line x1="446" y1="238" x2="446" y2="54" stroke="#94a3b8" stroke-width="1.3" marker-end="url(#a94a3b8)"/>
+<text x="822" y="155" font-size="15" fill="#0f172a" font-weight="600">u</text>
+<text x="455" y="60" font-size="15" fill="#0f172a" font-weight="600">v</text>
+<path d="M149.08,155.25 L156.61,154.94 L163.59,153.48 L169.58,151.19 L174.88,148.17 L179.36,144.63 L183.45,140.24 L186.69,135.48 L189.38,129.88 L191.34,123.39 L192.3,115.87 L191.99,108.35 L190.53,101.36 L188.24,95.37 L185.22,90.07 L181.68,85.59 L177.29,81.5 L172.53,78.26 L166.93,75.57 L160.44,73.62 L152.92,72.65 L145.39,72.96 L138.41,74.42 L132.42,76.71 L127.12,79.73 L122.64,83.27 L118.55,87.66 L115.31,92.42 L112.62,98.02 L110.66,104.51 L109.7,112.03 L110.01,119.56 L111.47,126.54 L113.76,132.54 L116.78,137.83 L120.32,142.31 L124.71,146.4 L129.47,149.65 L135.07,152.34 L141.56,154.29 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M149.08,227.35 L156.61,227.04 L163.59,225.58 L169.58,223.29 L174.88,220.27 L179.36,216.73 L183.45,212.34 L186.69,207.58 L189.38,201.98 L191.34,195.49 L192.3,187.97 L191.99,180.44 L190.53,173.46 L188.24,167.46 L185.22,162.17 L181.68,157.69 L177.29,153.6 L172.53,150.35 L166.93,147.66 L160.44,145.71 L152.92,144.75 L145.39,145.06 L138.41,146.52 L132.42,148.81 L127.12,151.83 L122.64,155.37 L118.55,159.76 L115.31,164.52 L112.62,170.12 L110.66,176.61 L109.7,184.13 L110.01,191.65 L111.47,198.64 L113.76,204.63 L116.78,209.93 L120.32,214.41 L124.71,218.5 L129.47,221.74 L135.07,224.43 L141.56,226.38 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M247.43,155.25 L254.96,154.94 L261.94,153.48 L267.94,151.19 L273.24,148.17 L277.72,144.63 L281.8,140.24 L285.05,135.48 L287.74,129.88 L289.69,123.39 L290.65,115.87 L290.34,108.35 L288.88,101.36 L286.59,95.37 L283.57,90.07 L280.03,85.59 L275.65,81.5 L270.88,78.26 L265.28,75.57 L258.79,73.62 L251.27,72.65 L243.75,72.96 L236.77,74.42 L230.77,76.71 L225.47,79.73 L220.99,83.27 L216.9,87.66 L213.66,92.42 L210.97,98.02 L209.02,104.51 L208.05,112.03 L208.36,119.56 L209.82,126.54 L212.11,132.54 L215.13,137.83 L218.67,142.31 L223.06,146.4 L227.82,149.65 L233.42,152.34 L239.91,154.29 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M247.43,227.35 L254.96,227.04 L261.94,225.58 L267.94,223.29 L273.24,220.27 L277.72,216.73 L281.8,212.34 L285.05,207.58 L287.74,201.98 L289.69,195.49 L290.65,187.97 L290.34,180.44 L288.88,173.46 L286.59,167.46 L283.57,162.17 L280.03,157.69 L275.65,153.6 L270.88,150.35 L265.28,147.66 L258.79,145.71 L251.27,144.75 L243.75,145.06 L236.77,146.52 L230.77,148.81 L225.47,151.83 L220.99,155.37 L216.9,159.76 L213.66,164.52 L210.97,170.12 L209.02,176.61 L208.05,184.13 L208.36,191.65 L209.82,198.64 L212.11,204.63 L215.13,209.93 L218.67,214.41 L223.06,218.5 L227.82,221.74 L233.42,224.43 L239.91,226.38 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M345.73,155.25 L353.25,154.94 L360.23,153.48 L366.23,151.19 L371.53,148.17 L376.01,144.63 L380.1,140.24 L383.34,135.48 L386.03,129.88 L387.98,123.39 L388.95,115.87 L388.64,108.35 L387.18,101.36 L384.89,95.37 L381.87,90.07 L378.33,85.59 L373.94,81.5 L369.18,78.26 L363.58,75.57 L357.09,73.62 L349.57,72.65 L342.04,72.96 L335.06,74.42 L329.06,76.71 L323.76,79.73 L319.28,83.27 L315.2,87.66 L311.95,92.42 L309.26,98.02 L307.31,104.51 L306.35,112.03 L306.66,119.56 L308.12,126.54 L310.41,132.54 L313.43,137.83 L316.97,142.31 L321.35,146.4 L326.12,149.65 L331.72,152.34 L338.21,154.29 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M345.73,227.35 L353.25,227.04 L360.23,225.58 L366.23,223.29 L371.53,220.27 L376.01,216.73 L380.1,212.34 L383.34,207.58 L386.03,201.98 L387.98,195.49 L388.95,187.97 L388.64,180.44 L387.18,173.46 L384.89,167.46 L381.87,162.17 L378.33,157.69 L373.94,153.6 L369.18,150.35 L363.58,147.66 L357.09,145.71 L349.57,144.75 L342.04,145.06 L335.06,146.52 L329.06,148.81 L323.76,151.83 L319.28,155.37 L315.2,159.76 L311.95,164.52 L309.26,170.12 L307.31,176.61 L306.35,184.13 L306.66,191.65 L308.12,198.64 L310.41,204.63 L313.43,209.93 L316.97,214.41 L321.35,218.5 L326.12,221.74 L331.72,224.43 L338.21,226.38 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M444.08,155.25 L451.61,154.94 L458.59,153.48 L464.58,151.19 L469.88,148.17 L474.36,144.63 L478.45,140.24 L481.69,135.48 L484.38,129.88 L486.34,123.39 L487.3,115.87 L486.99,108.35 L485.53,101.36 L483.24,95.37 L480.22,90.07 L476.68,85.59 L472.29,81.5 L467.53,78.26 L461.93,75.57 L455.44,73.62 L447.92,72.65 L440.39,72.96 L433.41,74.42 L427.42,76.71 L422.12,79.73 L417.64,83.27 L413.55,87.66 L410.31,92.42 L407.62,98.02 L405.66,104.51 L404.7,112.03 L405.01,119.56 L406.47,126.54 L408.76,132.54 L411.78,137.83 L415.32,142.31 L419.71,146.4 L424.47,149.65 L430.07,152.34 L436.56,154.29 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M444.08,227.35 L451.61,227.04 L458.59,225.58 L464.58,223.29 L469.88,220.27 L474.36,216.73 L478.45,212.34 L481.69,207.58 L484.38,201.98 L486.34,195.49 L487.3,187.97 L486.99,180.44 L485.53,173.46 L483.24,167.46 L480.22,162.17 L476.68,157.69 L472.29,153.6 L467.53,150.35 L461.93,147.66 L455.44,145.71 L447.92,144.75 L440.39,145.06 L433.41,146.52 L427.42,148.81 L422.12,151.83 L417.64,155.37 L413.55,159.76 L410.31,164.52 L407.62,170.12 L405.66,176.61 L404.7,184.13 L405.01,191.65 L406.47,198.64 L408.76,204.63 L411.78,209.93 L415.32,214.41 L419.71,218.5 L424.47,221.74 L430.07,224.43 L436.56,226.38 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M542.43,155.25 L549.96,154.94 L556.94,153.48 L562.94,151.19 L568.24,148.17 L572.72,144.63 L576.8,140.24 L580.05,135.48 L582.74,129.88 L584.69,123.39 L585.65,115.87 L585.34,108.35 L583.88,101.36 L581.59,95.37 L578.57,90.07 L575.03,85.59 L570.65,81.5 L565.88,78.26 L560.28,75.57 L553.79,73.62 L546.27,72.65 L538.75,72.96 L531.77,74.42 L525.77,76.71 L520.47,79.73 L515.99,83.27 L511.9,87.66 L508.66,92.42 L505.97,98.02 L504.02,104.51 L503.05,112.03 L503.36,119.56 L504.82,126.54 L507.11,132.54 L510.13,137.83 L513.67,142.31 L518.06,146.4 L522.82,149.65 L528.42,152.34 L534.91,154.29 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M542.43,227.35 L549.96,227.04 L556.94,225.58 L562.94,223.29 L568.24,220.27 L572.72,216.73 L576.8,212.34 L580.05,207.58 L582.74,201.98 L584.69,195.49 L585.65,187.97 L585.34,180.44 L583.88,173.46 L581.59,167.46 L578.57,162.17 L575.03,157.69 L570.65,153.6 L565.88,150.35 L560.28,147.66 L553.79,145.71 L546.27,144.75 L538.75,145.06 L531.77,146.52 L525.77,148.81 L520.47,151.83 L515.99,155.37 L511.9,159.76 L508.66,164.52 L505.97,170.12 L504.02,176.61 L503.05,184.13 L503.36,191.65 L504.82,198.64 L507.11,204.63 L510.13,209.93 L513.67,214.41 L518.06,218.5 L522.82,221.74 L528.42,224.43 L534.91,226.38 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M640.73,155.25 L648.25,154.94 L655.23,153.48 L661.23,151.19 L666.53,148.17 L671.01,144.63 L675.1,140.24 L678.34,135.48 L681.03,129.88 L682.98,123.39 L683.95,115.87 L683.64,108.35 L682.18,101.36 L679.89,95.37 L676.87,90.07 L673.33,85.59 L668.94,81.5 L664.18,78.26 L658.58,75.57 L652.09,73.62 L644.57,72.65 L637.04,72.96 L630.06,74.42 L624.06,76.71 L618.76,79.73 L614.28,83.27 L610.2,87.66 L606.95,92.42 L604.26,98.02 L602.31,104.51 L601.35,112.03 L601.66,119.56 L603.12,126.54 L605.41,132.54 L608.43,137.83 L611.97,142.31 L616.35,146.4 L621.12,149.65 L626.72,152.34 L633.21,154.29 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M640.73,227.35 L648.25,227.04 L655.23,225.58 L661.23,223.29 L666.53,220.27 L671.01,216.73 L675.1,212.34 L678.34,207.58 L681.03,201.98 L682.98,195.49 L683.95,187.97 L683.64,180.44 L682.18,173.46 L679.89,167.46 L676.87,162.17 L673.33,157.69 L668.94,153.6 L664.18,150.35 L658.58,147.66 L652.09,145.71 L644.57,144.75 L637.04,145.06 L630.06,146.52 L624.06,148.81 L618.76,151.83 L614.28,155.37 L610.2,159.76 L606.95,164.52 L604.26,170.12 L602.31,176.61 L601.35,184.13 L601.66,191.65 L603.12,198.64 L605.41,204.63 L608.43,209.93 L611.97,214.41 L616.35,218.5 L621.12,221.74 L626.72,224.43 L633.21,226.38 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M739.08,155.25 L746.61,154.94 L753.59,153.48 L759.59,151.19 L764.88,148.17 L769.36,144.63 L773.45,140.24 L776.69,135.48 L779.38,129.88 L781.34,123.39 L782.3,115.87 L781.99,108.35 L780.53,101.36 L778.24,95.37 L775.22,90.07 L771.68,85.59 L767.29,81.5 L762.53,78.26 L756.93,75.57 L750.44,73.62 L742.92,72.65 L735.39,72.96 L728.41,74.42 L722.41,76.71 L717.12,79.73 L712.64,83.27 L708.55,87.66 L705.31,92.42 L702.62,98.02 L700.66,104.51 L699.7,112.03 L700.01,119.56 L701.47,126.54 L703.76,132.54 L706.78,137.83 L710.32,142.31 L714.71,146.4 L719.47,149.65 L725.07,152.34 L731.56,154.29 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<path d="M739.08,227.35 L746.61,227.04 L753.59,225.58 L759.59,223.29 L764.88,220.27 L769.36,216.73 L773.45,212.34 L776.69,207.58 L779.38,201.98 L781.34,195.49 L782.3,187.97 L781.99,180.44 L780.53,173.46 L778.24,167.46 L775.22,162.17 L771.68,157.69 L767.29,153.6 L762.53,150.35 L756.93,147.66 L750.44,145.71 L742.92,144.75 L735.39,145.06 L728.41,146.52 L722.41,148.81 L717.12,151.83 L712.64,155.37 L708.55,159.76 L705.31,164.52 L702.62,170.12 L700.66,176.61 L699.7,184.13 L700.01,191.65 L701.47,198.64 L703.76,204.63 L706.78,209.93 L710.32,214.41 L714.71,218.5 L719.47,221.74 L725.07,224.43 L731.56,226.38 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.65"/>
+<circle cx="151" cy="113.95" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="151" cy="186.05" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="249.35" cy="113.95" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="249.35" cy="186.05" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="347.65" cy="113.95" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="347.65" cy="186.05" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="446" cy="113.95" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="446" cy="186.05" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="544.35" cy="113.95" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="544.35" cy="186.05" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="642.65" cy="113.95" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="642.65" cy="186.05" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="741" cy="113.95" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="741" cy="186.05" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<line x1="92" y1="238" x2="800" y2="238" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="82" y="260" font-size="13" fill="#64748b" text-anchor="end" font-weight="600">u</text>
+<text x="82" y="284" font-size="13" fill="#64748b" text-anchor="end" font-weight="600">각도</text>
+<line x1="151" y1="238" x2="151" y2="243" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="151" y="260" font-size="12.5" fill="#334155" text-anchor="middle">−0.50</text>
+<text x="151" y="284" font-size="12.5" fill="#334155" text-anchor="middle">−30°</text>
+<line x1="249.35" y1="238" x2="249.35" y2="243" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="249.35" y="260" font-size="12.5" fill="#334155" text-anchor="middle">−0.33</text>
+<text x="249.35" y="284" font-size="12.5" fill="#334155" text-anchor="middle">−19.5°</text>
+<line x1="347.65" y1="238" x2="347.65" y2="243" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="347.65" y="260" font-size="12.5" fill="#334155" text-anchor="middle">−0.17</text>
+<text x="347.65" y="284" font-size="12.5" fill="#334155" text-anchor="middle">−9.6°</text>
+<line x1="446" y1="238" x2="446" y2="243" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="446" y="260" font-size="12.5" fill="#334155" text-anchor="middle">0.00</text>
+<text x="446" y="284" font-size="12.5" fill="#334155" text-anchor="middle">0°</text>
+<line x1="544.35" y1="238" x2="544.35" y2="243" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="544.35" y="260" font-size="12.5" fill="#334155" text-anchor="middle">0.17</text>
+<text x="544.35" y="284" font-size="12.5" fill="#334155" text-anchor="middle">9.6°</text>
+<line x1="642.65" y1="238" x2="642.65" y2="243" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="642.65" y="260" font-size="12.5" fill="#334155" text-anchor="middle">0.33</text>
+<text x="642.65" y="284" font-size="12.5" fill="#334155" text-anchor="middle">19.5°</text>
+<line x1="741" y1="238" x2="741" y2="243" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="741" y="260" font-size="12.5" fill="#334155" text-anchor="middle">0.50</text>
+<text x="741" y="284" font-size="12.5" fill="#334155" text-anchor="middle">30°</text>
+<text x="446" y="312" font-size="13" fill="#334155" text-anchor="middle">빔 중심의 위치</text>
+<line x1="87" y1="113.95" x2="92" y2="113.95" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="83" y="117.95" font-size="12.5" fill="#334155" text-anchor="end">+0.061</text>
+<line x1="87" y1="186.05" x2="92" y2="186.05" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="83" y="190.05" font-size="12.5" fill="#334155" text-anchor="end">−0.061</text>
 </svg>

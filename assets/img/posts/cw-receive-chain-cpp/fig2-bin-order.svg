@@ -1,0 +1,30 @@
+<svg width="2580" height="936" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 312" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="310.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">FFT 출력의 뒤쪽 절반은 음의 주파수다</text>
+<path d="M130,138 L465,138 L800,220 L465,220 Z" fill="#dbeafe" stroke="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.45"/>
+<path d="M465,138 L800,138 L465,220 L130,220 Z" fill="#ede9fe" stroke="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.6"/>
+<rect x="130" y="98" width="335" height="40" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="465" y="98" width="335" height="40" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="130" y="220" width="335" height="40" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="465" y="220" width="335" height="40" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="297.5" y="123" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="600">다가오는 쪽 (+)</text>
+<text x="632.5" y="123" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="600">멀어지는 쪽 (−)</text>
+<text x="265.5" y="245" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="600">멀어지는 쪽 (−)</text>
+<text x="632.5" y="245" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="600">다가오는 쪽 (+)</text>
+<text x="28" y="123" font-size="13.5" fill="#0f172a" font-weight="600">배열 순서</text>
+<text x="28" y="245" font-size="13.5" fill="#0f172a" font-weight="600">속도 순서</text>
+<text x="138" y="123" font-size="12.5" fill="#64748b">0번</text>
+<text x="457" y="123" font-size="12.5" fill="#64748b" text-anchor="end">255번</text>
+<text x="473" y="123" font-size="12.5" fill="#64748b">256번</text>
+<text x="792" y="123" font-size="12.5" fill="#64748b" text-anchor="end">511번</text>
+<text x="130" y="280" font-size="12.5" fill="#64748b">음의 최고 속도</text>
+<text x="465" y="280" font-size="12.5" fill="#64748b" text-anchor="middle">정지 (0 Hz)</text>
+<text x="800" y="280" font-size="12.5" fill="#64748b" text-anchor="end">양의 최고 속도</text>
+<line x1="656.05" y1="138" x2="321.05" y2="220" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5 4"/>
+<circle cx="656.05" cy="138" r="5.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="321.05" cy="220" r="5.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<text x="668.05" y="158" font-size="12.5" fill="#dc2626" font-weight="600">멀어지는 표적</text>
+<path d="M786,94 C786,64 144,64 144,92" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#a64748b)"/>
+<text x="465" y="66" font-size="12.5" fill="#64748b" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">511번 다음은 다시 0번</text>
+</svg>

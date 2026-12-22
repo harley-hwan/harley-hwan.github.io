@@ -1,0 +1,36 @@
+<svg width="2580" height="1188" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 396" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="a0f172a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="394.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">핵심기술과 무기체계 연구개발의 단계</text>
+<rect x="28" y="66" width="600" height="130" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="44" y="91" font-size="13.5" fill="#2563eb" font-weight="600">핵심기술 연구개발</text>
+<rect x="232" y="232" width="600" height="130" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="248" y="257" font-size="13.5" fill="#ea580c" font-weight="600">무기체계 연구개발</text>
+<rect x="44" y="106" width="160" height="74" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="124" y="139.18" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="600">기초연구</text>
+<text x="124" y="159.25" font-size="12.5" fill="#334155" text-anchor="middle">원리를 확인</text>
+<rect x="248" y="106" width="160" height="74" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="328" y="139.18" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="600">응용연구</text>
+<text x="328" y="159.25" font-size="12.5" fill="#334155" text-anchor="middle">실험으로 입증</text>
+<rect x="452" y="106" width="160" height="74" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="532" y="139.18" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="600">시험개발</text>
+<text x="532" y="159.25" font-size="12.5" fill="#334155" text-anchor="middle">시제품으로 입증</text>
+<rect x="248" y="272" width="160" height="74" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+<text x="328" y="305.18" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="600">탐색개발</text>
+<text x="328" y="325.25" font-size="12.5" fill="#334155" text-anchor="middle">핵심 부분의 기술 확인</text>
+<rect x="452" y="272" width="160" height="74" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+<text x="532" y="305.18" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="600">체계개발</text>
+<text x="532" y="325.25" font-size="12.5" fill="#334155" text-anchor="middle">시제품 시험, 규격 완성</text>
+<rect x="656" y="272" width="160" height="74" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+<text x="736" y="305.18" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="600">양산</text>
+<text x="736" y="325.25" font-size="12.5" fill="#334155" text-anchor="middle">규격대로 생산</text>
+<line x1="208" y1="143" x2="243" y2="143" stroke="#2563eb" stroke-width="2" marker-end="url(#a2563eb)"/>
+<line x1="412" y1="143" x2="447" y2="143" stroke="#2563eb" stroke-width="2" marker-end="url(#a2563eb)"/>
+<line x1="412" y1="309" x2="447" y2="309" stroke="#ea580c" stroke-width="2" marker-end="url(#aea580c)"/>
+<line x1="616" y1="309" x2="651" y2="309" stroke="#ea580c" stroke-width="2" marker-end="url(#aea580c)"/>
+<line x1="532" y1="183" x2="532" y2="267" stroke="#0f172a" stroke-width="3" marker-end="url(#a0f172a)"/>
+<text x="544" y="216" font-size="13" fill="#0f172a" font-weight="600">기술 적용</text>
+<rect x="28" y="258" width="176" height="90" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="116" y="293" font-size="13.5" fill="#64748b" text-anchor="middle" font-weight="600">미래도전국방기술</text>
+<text x="116" y="315" font-size="12.5" fill="#334155" text-anchor="middle">소요가 정해지기 전</text>
+</svg>

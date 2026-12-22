@@ -1,0 +1,75 @@
+<svg width="2580" height="1410" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><clipPath id="c1"><rect x="530" y="86" width="262" height="300"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="468.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">기준 표적의 치수와 RCS</text>
+<text x="232" y="76" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">모양과 치수</text>
+<circle cx="120" cy="160" r="48" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8"/>
+<ellipse cx="120" cy="160" rx="48" ry="14" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<circle cx="120" cy="160" r="2.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="120" y1="160" x2="155.12" y2="127.28" stroke="#2563eb" stroke-width="2"/>
+<text x="128" y="138" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="600" font-style="italic">a</text>
+<text x="120" y="240" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">금속구</text>
+<path d="M299.44,201.42 L390.56,217.25 L390.56,118.58 L299.44,102.75 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="345" y="165" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="600" font-style="italic">A</text>
+<text x="345" y="240" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">평판</text>
+<path d="M120,372 L76.76,391.37 L76.76,317.83 L120,298.45 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120,372 L180.05,385.95 L180.05,312.4 L120,298.45 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="120" y1="372" x2="180.05" y2="385.95" stroke="#2563eb" stroke-width="3"/>
+<line x1="180.05" y1="385.95" x2="180.05" y2="312.4" stroke="#2563eb" stroke-width="3"/>
+<text x="154.03" y="397.97" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="600" font-style="italic">w</text>
+<text x="193.05" y="354.18" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="600" font-style="italic">h</text>
+<text x="120" y="440" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">이면 코너</text>
+<path d="M300,378 L266.52,412.87 L398.46,389.86 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300,378 L398.46,389.86 L300,280.74 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300,378 L300,280.74 L266.52,412.87 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="300" y1="378" x2="300" y2="280.74" stroke="#2563eb" stroke-width="3"/>
+<line x1="405.21" y1="342.47" x2="340.74" y2="392.6" stroke="#ea580c" stroke-width="2.2" marker-end="url(#aea580c)"/>
+<line x1="340.74" y1="392.6" x2="324.54" y2="356.71" stroke="#ea580c" stroke-width="2.2"/>
+<line x1="324.54" y1="356.71" x2="291.66" y2="338.21" stroke="#ea580c" stroke-width="2.2"/>
+<line x1="291.66" y1="338.21" x2="356.13" y2="288.08" stroke="#ea580c" stroke-width="2.2" marker-end="url(#aea580c)"/>
+<circle cx="340.74" cy="392.6" r="2.8" fill="#ea580c" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="324.54" cy="356.71" r="2.8" fill="#ea580c" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="291.66" cy="338.21" r="2.8" fill="#ea580c" stroke="#ea580c" stroke-width="1.5"/>
+<line x1="276" y1="316" x2="297" y2="316" stroke="#2563eb" stroke-width="1.2"/>
+<text x="268" y="321" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="600" font-style="italic">d</text>
+<text x="353" y="330" font-size="12.5" fill="#64748b">√2 d</text>
+<text x="320" y="440" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">삼각 삼면 코너</text>
+<rect x="530" y="86" width="262" height="300" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="530" y1="86" x2="530" y2="386" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="530" y1="386" x2="530" y2="390" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="530" y="402" font-size="12" fill="#64748b" text-anchor="middle">0.05</text>
+<line x1="590.62" y1="86" x2="590.62" y2="386" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="590.62" y1="386" x2="590.62" y2="390" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="590.62" y="402" font-size="12" fill="#64748b" text-anchor="middle">0.1</text>
+<line x1="686.7" y1="86" x2="686.7" y2="386" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="686.7" y1="386" x2="686.7" y2="390" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="686.7" y="402" font-size="12" fill="#64748b" text-anchor="middle">0.3</text>
+<line x1="792" y1="86" x2="792" y2="386" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="792" y1="386" x2="792" y2="390" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="792" y="402" font-size="12" fill="#64748b" text-anchor="middle">1</text>
+<line x1="530" y1="319.33" x2="792" y2="319.33" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="526" y1="319.33" x2="530" y2="319.33" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="522" y="323.53" font-size="12" fill="#64748b" text-anchor="end">0.01</text>
+<line x1="530" y1="252.67" x2="792" y2="252.67" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="526" y1="252.67" x2="530" y2="252.67" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="522" y="256.87" font-size="12" fill="#64748b" text-anchor="end">1</text>
+<line x1="530" y1="186" x2="792" y2="186" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="526" y1="186" x2="530" y2="186" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="522" y="190.2" font-size="12" fill="#64748b" text-anchor="end">100</text>
+<line x1="530" y1="119.33" x2="792" y2="119.33" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="526" y1="119.33" x2="530" y2="119.33" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="522" y="123.53" font-size="12" fill="#64748b" text-anchor="end">10<tspan dy="-4.32" font-size="8.64">4</tspan></text>
+<line x1="530" y1="386" x2="792" y2="386" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="530" y1="86" x2="530" y2="386" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="661" y="420.6" font-size="12.5" fill="#334155" text-anchor="middle">크기 [m] (구는 지름, 코너는 d)</text>
+<text x="487.75" y="236" font-size="12.5" fill="#334155" text-anchor="middle" transform="rotate(-90 487.75 236)">RCS [m²]</text>
+<text x="661" y="76" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">크기에 따른 RCS (5.6 GHz)</text>
+<path d="M530,288.84 L539.75,282.38 L549.49,275.93 L559.24,269.48 L568.98,263.03 L578.73,256.57 L588.47,250.12 L598.22,243.67 L607.96,237.22 L617.71,230.76 L627.45,224.31 L631.95,221.33" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5" clip-path="url(#c1)"/>
+<path d="M632.33,221.08 L642.07,214.63 L651.82,208.18 L661.56,201.73 L671.31,195.28 L681.05,188.82 L690.8,182.37 L700.54,175.92 L710.29,169.47 L720.03,163.01 L729.78,156.56 L739.53,150.11 L749.27,143.66 L759.02,137.2 L768.76,130.75 L778.51,124.3 L788.25,117.85 L792,115.36" fill="none" stroke="#7c3aed" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<path d="M530,320.64 L539.75,314.19 L549.49,307.74 L559.24,301.29 L568.98,294.83 L578.73,288.38 L588.47,281.93 L598.22,275.48 L607.96,269.02 L617.71,262.57 L627.45,256.12 L631.95,253.14" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5" clip-path="url(#c1)"/>
+<path d="M632.33,252.89 L642.07,246.44 L651.82,239.99 L661.56,233.54 L671.31,227.08 L681.05,220.63 L690.8,214.18 L700.54,207.73 L710.29,201.27 L720.03,194.82 L729.78,188.37 L739.53,181.92 L749.27,175.46 L759.02,169.01 L768.76,162.56 L778.51,156.11 L788.25,149.65 L792,147.17" fill="none" stroke="#ea580c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<path d="M530,352.64 L530.75,352.52 L531.5,352.09 L532.62,350.91 L538.25,340.5 L541.99,334.53 L544.62,331.84 L546.49,330.75 L548.37,330.38 L550.24,330.75 L552.11,331.86 L558.11,338.49 L559.24,339.26 L559.99,339.44 L560.74,339.3 L561.48,338.83 L562.98,337 L568.61,327.19 L570.48,325.04 L571.98,324.04 L573.1,323.74 L574.23,323.82 L575.73,324.51 L580.98,329.81 L581.73,330.22 L582.47,330.32 L583.22,330.06 L584.35,329 L589.22,320.95 L590.72,319.27 L591.85,318.56 L592.97,318.34 L594.09,318.61 L595.59,319.64 L598.59,322.72 L599.34,323.2 L600.09,323.37 L600.84,323.15 L601.59,322.53 L606.09,315.57 L607.21,314.43 L608.34,313.86 L609.09,313.81 L610.21,314.21 L613.59,317.26 L614.33,317.67 L615.08,317.71 L615.83,317.33 L616.96,316.04 L619.96,311.39 L621.08,310.3 L621.83,309.93 L622.58,309.88 L623.33,310.12 L626.7,312.85 L627.45,313.03 L628.2,312.78 L628.95,312.1 L631.95,307.7 L633.08,306.68 L633.83,306.41 L634.58,306.48 L635.7,307.13 L637.57,308.69 L638.32,308.97 L639.07,308.81 L639.82,308.2 L642.82,304.08 L643.57,303.5 L644.32,303.3 L645.07,303.45 L647.69,305.3 L648.44,305.41 L649.19,305.04 L652.19,301.2 L652.94,300.64 L653.69,300.49 L654.44,300.72 L656.31,302.03 L657.06,302.26 L657.81,302.01 L658.94,300.8 L660.44,298.79 L661.19,298.15 L661.94,297.92 L662.69,298.1 L664.56,299.29 L665.31,299.39 L666.06,298.97 L668.31,296.22 L669.06,295.68 L669.81,295.58 L672.06,296.76 L672.81,296.75 L673.56,296.22 L675.43,293.96 L676.18,293.46 L676.93,293.41 L678.8,294.37 L679.55,294.38 L680.3,293.87 L682.18,291.73 L682.93,291.36 L683.68,291.45 L685.18,292.2 L685.93,292.16 L686.68,291.59 L688.17,289.89 L688.92,289.46 L689.67,289.52 L691.17,290.19 L691.92,290.05 L694.17,287.86 L694.92,287.64 L696.8,288.3 L697.55,288.08 L699.42,286.22 L700.17,285.95 L702.04,286.52 L702.79,286.24 L704.29,284.75 L705.04,284.37 L705.79,284.47 L706.92,284.84 L707.67,284.57 L709.16,283.14 L709.91,282.84 L711.41,283.24 L712.16,283.07 L713.66,281.7 L714.41,281.39 L715.91,281.75 L716.66,281.51 L718.16,280.19 L718.91,280.02 L720.03,280.31 L720.78,280.12 L722.28,278.86 L723.03,278.71 L724.16,278.96 L724.91,278.68 L726.03,277.7 L726.78,277.44 L727.91,277.66 L728.66,277.43 L729.78,276.48 L730.53,276.23 L731.65,276.42 L732.4,276.13 L733.53,275.23 L734.28,275.08 L735.03,275.22 L735.78,275.04 L736.9,274.15 L737.65,273.96 L738.78,274.06 L740.27,273.04 L741.02,272.88 L741.77,272.99 L742.52,272.73 L743.65,271.92 L745.15,271.91 L746.65,270.96 L747.4,270.85 L748.15,270.89 L749.65,269.98 L750.39,269.88 L751.14,269.89 L752.64,268.99 L754.14,268.89 L755.27,268.15 L756.02,268.02 L756.77,268.01 L758.27,267.16 L759.39,267.12 L760.89,266.3 L762.01,266.25 L763.14,265.58 L764.64,265.37 L765.76,264.71 L766.89,264.61 L768.39,263.86 L769.51,263.73 L770.64,263.11 L771.76,262.98 L772.88,262.37 L774.01,262.23 L775.13,261.64 L776.26,261.48 L777.38,260.91 L778.13,260.84 L779.63,260.19 L780.38,260.11 L781.51,259.55 L782.63,259.34 L783.38,258.93 L784.5,258.73 L785.63,258.21 L786.38,258.1 L787.5,257.58 L788.25,257.48 L789.38,256.96 L790.13,256.85 L791.25,256.35 L792,256.23" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<text x="716.13" y="120.73" font-size="12.5" fill="#7c3aed" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">사각 삼면 코너</text>
+<text x="782" y="235.83" font-size="12.5" fill="#ea580c" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">삼각 삼면 코너</text>
+<text x="782" y="296.03" font-size="12.5" fill="#2563eb" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">금속구</text>
+</svg>

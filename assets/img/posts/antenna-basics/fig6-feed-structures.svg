@@ -1,0 +1,56 @@
+<svg width="2580" height="978" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 326" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a0284c7" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="324.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">반사판의 급전 구조 세 가지</text>
+<text x="151" y="76" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="600">전초점 (prime focus)</text>
+<rect x="20" y="92" width="262" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="120" y="183" width="150" height="24" rx="0" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+<line x1="120" y1="195" x2="61.5" y2="273" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="61.5" y1="273" x2="270" y2="273" stroke="#0284c7" stroke-width="1.7" marker-end="url(#a0284c7)"/>
+<line x1="120" y1="195" x2="45.71" y2="229" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="45.71" y1="229" x2="270" y2="229" stroke="#0284c7" stroke-width="1.7" marker-end="url(#a0284c7)"/>
+<line x1="120" y1="195" x2="45.71" y2="161" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="45.71" y1="161" x2="270" y2="161" stroke="#0284c7" stroke-width="1.7" marker-end="url(#a0284c7)"/>
+<line x1="120" y1="195" x2="61.5" y2="117" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="61.5" y1="117" x2="270" y2="117" stroke="#0284c7" stroke-width="1.7" marker-end="url(#a0284c7)"/>
+<path d="M66.82,283 L64.34,278.49 L61.99,273.97 L59.77,269.46 L57.68,264.95 L55.72,260.44 L53.9,255.92 L52.2,251.41 L50.63,246.9 L49.2,242.38 L47.89,237.87 L46.72,233.36 L45.67,228.85 L44.76,224.33 L43.97,219.82 L43.32,215.31 L42.8,210.79 L42.41,206.28 L42.15,201.77 L42.02,197.26 L42.02,192.74 L42.15,188.23 L42.41,183.72 L42.8,179.21 L43.32,174.69 L43.97,170.18 L44.76,165.67 L45.67,161.15 L46.72,156.64 L47.89,152.13 L49.2,147.62 L50.63,143.1 L52.2,138.59 L53.9,134.08 L55.72,129.56 L57.68,125.05 L59.77,120.54 L61.99,116.03 L64.34,111.51 L66.82,107" fill="none" stroke="#2563eb" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="111" y="183" width="24" height="24" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="123" y="175" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="600">급전기</text>
+<text x="206.5" y="199.5" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="600">가려진 구간</text>
+<text x="430" y="76" font-size="14.5" fill="#16a34a" text-anchor="middle" font-weight="600">이중 반사 (Cassegrain)</text>
+<rect x="299" y="92" width="262" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="407.5" y="163.41" width="141.5" height="63.19" rx="0" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+<line x1="361" y1="195" x2="411.03" y2="222.8" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="411.03" y1="222.8" x2="373.51" y2="275" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="373.51" y1="275" x2="549" y2="275" stroke="#0284c7" stroke-width="1.7" marker-end="url(#a0284c7)"/>
+<line x1="361" y1="195" x2="409.1" y2="213.05" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="409.1" y1="213.05" x2="363.05" y2="251" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="363.05" y1="251" x2="549" y2="251" stroke="#0284c7" stroke-width="1.7" marker-end="url(#a0284c7)"/>
+<line x1="361" y1="195" x2="409.1" y2="176.95" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="409.1" y1="176.95" x2="363.05" y2="139" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="363.05" y1="139" x2="549" y2="139" stroke="#0284c7" stroke-width="1.7" marker-end="url(#a0284c7)"/>
+<line x1="361" y1="195" x2="411.03" y2="167.2" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="411.03" y1="167.2" x2="373.51" y2="115" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="373.51" y1="115" x2="549" y2="115" stroke="#0284c7" stroke-width="1.7" marker-end="url(#a0284c7)"/>
+<path d="M377.82,283 L375.34,278.49 L372.99,273.97 L370.77,269.46 L368.68,264.95 L366.72,260.44 L364.9,255.92 L363.2,251.41 L361.63,246.9 L360.2,242.38 L358.89,237.87 L357.72,233.36 L356.67,228.85 L355.76,224.33 L354.97,219.82 L354.32,215.31 L353.8,210.79 L353.41,206.28 L353.15,201.77 L353.02,197.26 L353.02,192.74 L353.15,188.23 L353.41,183.72 L353.8,179.21 L354.32,174.69 L354.97,170.18 L355.76,165.67 L356.67,161.15 L357.72,156.64 L358.89,152.13 L360.2,147.62 L361.63,143.1 L363.2,138.59 L364.9,134.08 L366.72,129.56 L368.68,125.05 L370.77,120.54 L372.99,116.03 L375.34,111.51 L377.82,107" fill="none" stroke="#16a34a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M331,186 L349,186 L361,182 L361,208 L349,204 L331,204 Z" fill="#16a34a" stroke="#16a34a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M411.91,226.59 L411.26,223.85 L410.65,221.1 L410.08,218.35 L409.55,215.6 L409.07,212.86 L408.64,210.11 L408.28,207.36 L407.98,204.62 L407.75,201.87 L407.59,199.12 L407.51,196.37 L407.51,193.63 L407.59,190.88 L407.75,188.13 L407.98,185.38 L408.28,182.64 L408.64,179.89 L409.07,177.14 L409.55,174.4 L410.08,171.65 L410.65,168.9 L411.26,166.15 L411.91,163.41" fill="none" stroke="#dc2626" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="324" y="223" font-size="12.5" fill="#16a34a" text-anchor="middle" font-weight="600">급전기</text>
+<text x="405.91" y="156.41" font-size="12.5" fill="#dc2626" font-weight="600">부반사판</text>
+<text x="482.45" y="199.5" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="600">가려진 구간</text>
+<text x="709" y="76" font-size="14.5" fill="#ea580c" text-anchor="middle" font-weight="600">오프셋 (offset)</text>
+<rect x="578" y="92" width="262" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="678" y1="268" x2="607.91" y2="234" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="607.91" y1="234" x2="828" y2="234" stroke="#0284c7" stroke-width="1.7" marker-end="url(#a0284c7)"/>
+<line x1="678" y1="268" x2="619.62" y2="200" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="619.62" y1="200" x2="828" y2="200" stroke="#0284c7" stroke-width="1.7" marker-end="url(#a0284c7)"/>
+<line x1="678" y1="268" x2="639.15" y2="166" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="639.15" y1="166" x2="828" y2="166" stroke="#0284c7" stroke-width="1.7" marker-end="url(#a0284c7)"/>
+<line x1="678" y1="268" x2="666.49" y2="132" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="666.49" y1="132" x2="828" y2="132" stroke="#0284c7" stroke-width="1.7" marker-end="url(#a0284c7)"/>
+<path d="M605.64,246 L606.15,242.77 L606.74,239.54 L607.39,236.31 L608.12,233.08 L608.92,229.85 L609.79,226.62 L610.72,223.38 L611.73,220.15 L612.81,216.92 L613.96,213.69 L615.18,210.46 L616.48,207.23 L617.84,204 L619.27,200.77 L620.77,197.54 L622.35,194.31 L623.99,191.08 L625.7,187.85 L627.49,184.62 L629.35,181.38 L631.27,178.15 L633.27,174.92 L635.34,171.69 L637.47,168.46 L639.68,165.23 L641.96,162 L644.31,158.77 L646.73,155.54 L649.22,152.31 L651.78,149.08 L654.41,145.85 L657.11,142.62 L659.88,139.38 L662.73,136.15 L665.64,132.92 L668.63,129.69 L671.68,126.46 L674.8,123.23 L678,120" fill="none" stroke="#ea580c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="rotate(38 678 268)">
+<rect x="666" y="258" width="24" height="20" rx="4" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+</g>
+<text x="698" y="273" font-size="12.5" fill="#ea580c" font-weight="600">급전기</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg width="2580" height="1260" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="a0f172a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><pattern id="hat" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#dc2626" stroke-width="2.2"/></pattern></defs>
+<rect x="0.75" y="0.75" width="858.5" height="418.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">수신기에 들어오는 신호</text>
+<line x1="312" y1="62" x2="334" y2="62" stroke="#2563eb" stroke-width="3"/>
+<text x="340" y="66" font-size="12.5" fill="#334155">자기 송신 신호</text>
+<line x1="454" y1="62" x2="476" y2="62" stroke="#ea580c" stroke-width="3"/>
+<text x="482" y="66" font-size="12.5" fill="#334155">표적 에코</text>
+<text x="60" y="98" font-size="15" fill="#0f172a" font-weight="600">CW · FMCW</text>
+<rect x="60" y="114" width="726" height="54" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="130" y="156" width="656" height="12" rx="0" fill="#fdba74" stroke="#ea580c" stroke-width="1.5"/>
+<line x1="60" y1="168" x2="814" y2="168" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#a94a3b8)"/>
+<text x="810" y="186" font-size="12.5" fill="#64748b" text-anchor="end">시간</text>
+<text x="430" y="141" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">송신 누설이 늘 함께 들어온다</text>
+<text x="60" y="222" font-size="15" fill="#0f172a" font-weight="600">PW</text>
+<rect x="126" y="258" width="494" height="54" rx="0" fill="#dcfce7" stroke="none" stroke-width="0" fill-opacity="0.8"/>
+<text x="148" y="288" font-size="13.5" fill="#16a34a" font-weight="600">듣는 구간</text>
+<rect x="686" y="258" width="100" height="54" rx="0" fill="#dcfce7" stroke="none" stroke-width="0" fill-opacity="0.8"/>
+<rect x="60" y="240" width="66" height="72" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="60" y="240" width="66" height="72" fill="url(#hat)" fill-opacity="0.45"/>
+<rect x="620" y="240" width="66" height="72" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="620" y="240" width="66" height="72" fill="url(#hat)" fill-opacity="0.45"/>
+<rect x="310" y="298" width="66" height="14" rx="0" fill="#fdba74" stroke="#ea580c" stroke-width="1.5"/>
+<text x="343" y="290" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="600">에코</text>
+<line x1="60" y1="312" x2="814" y2="312" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#a94a3b8)"/>
+<text x="810" y="330" font-size="12.5" fill="#64748b" text-anchor="end">시간</text>
+<text x="134" y="252" font-size="13" fill="#dc2626" font-weight="600">송신 중에는 못 듣는다</text>
+<line x1="60" y1="312" x2="60" y2="396" stroke="#0f172a" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="310" y1="312" x2="310" y2="396" stroke="#0f172a" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="61" y1="390" x2="309" y2="390" stroke="#0f172a" stroke-width="1.8" marker-end="url(#a0f172a)" marker-start="url(#a0f172a)"/>
+<text x="185" y="383" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">왕복 시간 2R/c</text>
+<line x1="126" y1="342" x2="126" y2="315" stroke="#dc2626" stroke-width="1.6" marker-end="url(#adc2626)"/>
+<text x="126" y="358" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="600">최소 거리</text>
+<line x1="620" y1="342" x2="620" y2="315" stroke="#dc2626" stroke-width="1.6" marker-end="url(#adc2626)"/>
+<text x="620" y="358" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="600">최대 비모호 거리</text>
+</svg>

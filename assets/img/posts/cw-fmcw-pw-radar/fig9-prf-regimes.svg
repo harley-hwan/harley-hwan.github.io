@@ -1,0 +1,67 @@
+<svg width="2580" height="1368" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 456" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><clipPath id="c1"><rect x="96" y="66" width="700" height="330"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="454.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">PRF 가 정하는 비모호 거리와 비모호 속도</text>
+<rect x="96" y="66" width="700" height="330" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="119.59" y1="66" x2="119.59" y2="396" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="119.59" y1="396" x2="119.59" y2="400" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="119.59" y="412" font-size="12" fill="#64748b" text-anchor="middle">0.5</text>
+<line x1="192.89" y1="66" x2="192.89" y2="396" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="192.89" y1="396" x2="192.89" y2="400" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="192.89" y="412" font-size="12" fill="#64748b" text-anchor="middle">1</text>
+<line x1="309.05" y1="66" x2="309.05" y2="396" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="309.05" y1="396" x2="309.05" y2="400" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="309.05" y="412" font-size="12" fill="#64748b" text-anchor="middle">3</text>
+<line x1="436.36" y1="66" x2="436.36" y2="396" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="436.36" y1="396" x2="436.36" y2="400" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="436.36" y="412" font-size="12" fill="#64748b" text-anchor="middle">10</text>
+<line x1="552.53" y1="66" x2="552.53" y2="396" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="552.53" y1="396" x2="552.53" y2="400" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="552.53" y="412" font-size="12" fill="#64748b" text-anchor="middle">30</text>
+<line x1="679.83" y1="66" x2="679.83" y2="396" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="679.83" y1="396" x2="679.83" y2="400" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="679.83" y="412" font-size="12" fill="#64748b" text-anchor="middle">100</text>
+<line x1="796" y1="66" x2="796" y2="396" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="796" y1="396" x2="796" y2="400" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="796" y="412" font-size="12" fill="#64748b" text-anchor="middle">300</text>
+<line x1="96" y1="384.88" x2="796" y2="384.88" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="92" y1="384.88" x2="96" y2="384.88" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="88" y="389.08" font-size="12" fill="#64748b" text-anchor="end">5</text>
+<line x1="96" y1="350.32" x2="796" y2="350.32" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="92" y1="350.32" x2="96" y2="350.32" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="88" y="354.52" font-size="12" fill="#64748b" text-anchor="end">10</text>
+<line x1="96" y1="295.56" x2="796" y2="295.56" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="92" y1="295.56" x2="96" y2="295.56" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="88" y="299.76" font-size="12" fill="#64748b" text-anchor="end">30</text>
+<line x1="96" y1="235.54" x2="796" y2="235.54" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="92" y1="235.54" x2="96" y2="235.54" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="88" y="239.74" font-size="12" fill="#64748b" text-anchor="end">100</text>
+<line x1="96" y1="180.78" x2="796" y2="180.78" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="92" y1="180.78" x2="96" y2="180.78" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="88" y="184.98" font-size="12" fill="#64748b" text-anchor="end">300</text>
+<line x1="96" y1="120.76" x2="796" y2="120.76" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="92" y1="120.76" x2="96" y2="120.76" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="88" y="124.96" font-size="12" fill="#64748b" text-anchor="end">1000</text>
+<line x1="96" y1="66" x2="796" y2="66" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="92" y1="66" x2="96" y2="66" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="88" y="70.2" font-size="12" fill="#64748b" text-anchor="end">3000</text>
+<line x1="96" y1="396" x2="796" y2="396" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="96" y1="66" x2="96" y2="396" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="446" y="430.6" font-size="12.5" fill="#334155" text-anchor="middle">비모호 거리 [km]</text>
+<text x="50" y="231" font-size="12.5" fill="#334155" text-anchor="middle" transform="rotate(-90 50 231)">비모호 속도 [± m/s]</text>
+<rect x="96" y="362.14" width="626.63" height="33.86" rx="0" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="5 4" fill-opacity="0.55"/>
+<rect x="96" y="247.36" width="383.16" height="148.64" rx="0" fill="#fef3c7" stroke="#d97706" stroke-width="1.4" stroke-dasharray="5 4" fill-opacity="0.55"/>
+<rect x="96" y="98.03" width="66.4" height="297.97" rx="0" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4" stroke-dasharray="5 4" fill-opacity="0.55"/>
+<path d="M96,-32.42 L796,297.58" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5" clip-path="url(#c1)"/>
+<path d="M96,66.73 L796,396.73" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<circle cx="722.63" cy="362.14" r="6.5" fill="#16a34a" stroke="#16a34a" stroke-width="1.5"/>
+<text x="710.63" y="382.14" font-size="14" fill="#16a34a" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">저 PRF</text>
+<circle cx="479.16" cy="247.36" r="6.5" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="467.16" y="267.36" font-size="14" fill="#d97706" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">중 PRF</text>
+<circle cx="162.4" cy="98.03" r="6.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.5"/>
+<text x="150.4" y="118.03" font-size="14" fill="#0284c7" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">고 PRF</text>
+<text x="371.16" y="179.59" font-size="13" fill="#2563eb" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">파장 3 cm (9.5 GHz)</text>
+<text x="543.4" y="161.73" font-size="13" fill="#64748b" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">파장 23 cm (1.3 GHz)</text>
+<path d="M679.83,169.78 L677.13,177.06 L669.37,177.38 L675.46,182.2 L673.37,189.68 L679.83,185.38 L686.3,189.68 L684.21,182.2 L690.3,177.38 L682.54,177.06 Z" fill="#dc2626" stroke="#dc2626" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="695.83" y="185.78" font-size="14" fill="#dc2626" font-weight="600">표적</text>
+</svg>

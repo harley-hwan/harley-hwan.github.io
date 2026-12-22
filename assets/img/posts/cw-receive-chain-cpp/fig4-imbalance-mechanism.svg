@@ -1,0 +1,37 @@
+<svg width="2580" height="1038" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 346" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="344.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">I/Q 불균형이 반대쪽에 이미지를 만드는 원리</text>
+<rect x="40" y="84" width="232" height="232" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="156" y="73" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">균형이 맞을 때</text>
+<rect x="314" y="84" width="232" height="232" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="430" y="73" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">불균형이 있을 때</text>
+<rect x="588" y="84" width="232" height="232" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="704" y="73" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">스펙트럼</text>
+<circle cx="156" cy="200" r="88" fill="none" stroke="#2563eb" stroke-width="2.6"/>
+<line x1="156" y1="200" x2="223.41" y2="143.43" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="223.41" cy="143.43" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="156" cy="200" r="2.6" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<path d="M208.99,115.2 L207.82,114.47 L206.63,113.76 L205.43,113.07 L204.23,112.4 L203.01,111.74 L201.79,111.1 L200.55,110.47 L199.31,109.87 L198.06,109.28 L196.81,108.7 L195.54,108.15 L194.27,107.61 L192.99,107.09 L191.7,106.59 L190.41,106.11 L189.11,105.64 L187.8,105.19 L186.49,104.76 L185.17,104.35 L183.84,103.95 L182.51,103.58 L181.18,103.22 L179.84,102.88 L178.5,102.56 L177.15,102.26 L175.79,101.98 L174.44,101.71 L173.08,101.47 L171.72,101.24 L170.35,101.03 L168.98,100.85 L167.61,100.68 L166.24,100.53 L164.86,100.39 L163.48,100.28 L162.1,100.19 L160.73,100.11 L159.34,100.06 L157.96,100.02 L156.58,100 L155.2,100 L153.82,100.02 L152.44,100.06 L151.06,100.12 L149.68,100.2 L148.3,100.3 L146.92,100.41 L145.55,100.55" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a2563eb)"/>
+<ellipse cx="430" cy="200" rx="96.8" ry="51.04" fill="none" stroke="#7c3aed" stroke-width="2.8"/>
+<circle cx="430" cy="200" r="73.92" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-dasharray="6 4"/>
+<circle cx="475.51" cy="141.75" r="22.88" fill="none" stroke="#dc2626" stroke-width="1.7" stroke-dasharray="4 3"/>
+<line x1="430" y1="200" x2="475.51" y2="141.75" stroke="#2563eb" stroke-width="2.4"/>
+<line x1="475.51" y1="141.75" x2="489.6" y2="159.78" stroke="#dc2626" stroke-width="2.6"/>
+<circle cx="475.51" cy="141.75" r="2.6" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="489.6" cy="159.78" r="5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="430" cy="200" r="2.6" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<path d="M365.98,163.04 L365.43,164.02 L364.88,165.01 L364.36,166.01 L363.85,167.02 L363.35,168.03 L362.87,169.05 L362.41,170.08 L361.96,171.12 L361.52,172.16 L361.11,173.21 L360.7,174.26 L360.32,175.32 L359.95,176.39 L359.6,177.46 L359.26,178.54 L358.94,179.62 L358.64,180.71 L358.35,181.8 L358.08,182.9 L357.83,184 L357.6,185.1 L357.38,186.21 L357.18,187.32 L356.99,188.44 L356.82,189.55 L356.67,190.67 L356.54,191.79 L356.42,192.92 L356.32,194.04 L356.24,195.17 L356.17,196.29 L356.13,197.42 L356.09,198.55 L356.08,199.68 L356.08,200.81 L356.11,201.94 L356.14,203.06 L356.2,204.19 L356.27,205.32 L356.36,206.44 L356.47,207.57 L356.59,208.69 L356.73,209.81 L356.89,210.93 L357.07,212.04 L357.26,213.15 L357.47,214.26 L357.7,215.37" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a2563eb)"/>
+<path d="M474.47,111.89 L475.25,111.87 L476.03,111.87 L476.81,111.9 L477.59,111.94 L478.37,112.01 L479.15,112.09 L479.93,112.2 L480.7,112.32 L481.47,112.47 L482.23,112.64 L482.99,112.82 L483.75,113.03 L484.49,113.25 L485.24,113.5 L485.97,113.76 L486.7,114.05 L487.42,114.35 L488.14,114.67 L488.84,115.01 L489.54,115.37 L490.22,115.74 L490.9,116.14 L491.56,116.55 L492.22,116.98 L492.86,117.42 L493.49,117.89 L494.11,118.37 L494.72,118.86 L495.31,119.37 L495.89,119.9 L496.45,120.44 L497,120.99 L497.54,121.56 L498.06,122.15 L498.57,122.74 L499.06,123.35 L499.53,123.98 L499.99,124.61 L500.43,125.26 L500.85,125.92 L501.26,126.58 L501.64,127.26 L502.01,127.95 L502.37,128.65 L502.7,129.36 L503.01,130.08 L503.31,130.8 L503.59,131.53" fill="none" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#adc2626)"/>
+<text x="410" y="230" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">정방향</text>
+<text x="479.51" y="103.87" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="600">역방향</text>
+<line x1="602" y1="282" x2="806" y2="282" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="704" y1="108" x2="704" y2="282" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="772" y="128" width="12" height="154" rx="1" fill="#2563eb" stroke="none" stroke-width="0"/>
+<rect x="624" y="236" width="12" height="46" rx="1" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="778" y="118" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">표적</text>
+<text x="630" y="226" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="600">이미지</text>
+<text x="778" y="302" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="600">+f<tspan dy="3.38" font-size="9.72">d</tspan></text>
+<text x="630" y="302" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="600">−f<tspan dy="3.38" font-size="9.72">d</tspan></text>
+<text x="704" y="302" font-size="13" fill="#64748b" text-anchor="middle">0</text>
+</svg>

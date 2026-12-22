@@ -1,0 +1,52 @@
+<svg width="2580" height="1068" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 356" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="354.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">펄스 레이다의 구성</text>
+<rect x="158" y="84" width="242" height="56" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="279" y="117" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">기준 발진기 · 타이밍</text>
+<rect x="422" y="84" width="110" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="477" y="117" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">파형 발생</text>
+<rect x="554" y="84" width="110" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="609" y="108" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">변조기</text>
+<text x="609" y="126" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">송신기</text>
+<rect x="26" y="216" width="110" height="56" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="81" y="240" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">데이터 처리</text>
+<text x="81" y="258" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">전시</text>
+<rect x="158" y="216" width="110" height="56" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="213" y="249" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">신호 처리</text>
+<rect x="290" y="216" width="110" height="56" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="345" y="240" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">하향 변환</text>
+<text x="345" y="258" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">ADC</text>
+<rect x="422" y="216" width="110" height="56" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="477" y="240" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">저잡음</text>
+<text x="477" y="258" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">증폭기</text>
+<rect x="554" y="216" width="110" height="56" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="609" y="240" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">수신기</text>
+<text x="609" y="258" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">보호기</text>
+<rect x="690" y="84" width="58" height="188" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+<text x="719" y="151" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">듀</text>
+<text x="719" y="171" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">플</text>
+<text x="719" y="191" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">렉</text>
+<text x="719" y="211" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">서</text>
+<line x1="402" y1="112" x2="420" y2="112" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a64748b)"/>
+<line x1="534" y1="112" x2="552" y2="112" stroke="#2563eb" stroke-width="2.6" marker-end="url(#a2563eb)"/>
+<line x1="666" y1="112" x2="688" y2="112" stroke="#2563eb" stroke-width="2.6" marker-end="url(#a2563eb)"/>
+<line x1="688" y1="244" x2="666" y2="244" stroke="#ea580c" stroke-width="2.2" marker-end="url(#aea580c)"/>
+<line x1="552" y1="244" x2="534" y2="244" stroke="#ea580c" stroke-width="2.2" marker-end="url(#aea580c)"/>
+<line x1="420" y1="244" x2="402" y2="244" stroke="#ea580c" stroke-width="2.2" marker-end="url(#aea580c)"/>
+<line x1="288" y1="244" x2="270" y2="244" stroke="#ea580c" stroke-width="2.2" marker-end="url(#aea580c)"/>
+<line x1="156" y1="244" x2="138" y2="244" stroke="#ea580c" stroke-width="2.2" marker-end="url(#aea580c)"/>
+<line x1="213" y1="142" x2="213" y2="214" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a64748b)"/>
+<line x1="345" y1="142" x2="345" y2="214" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a64748b)"/>
+<line x1="748" y1="178" x2="766" y2="178" stroke="#0f172a" stroke-width="3"/>
+<path d="M785.24,141 L783.36,142.85 L781.58,144.7 L779.9,146.55 L778.31,148.4 L776.82,150.25 L775.43,152.1 L774.13,153.95 L772.93,155.8 L771.82,157.65 L770.81,159.5 L769.9,161.35 L769.08,163.2 L768.36,165.05 L767.73,166.9 L767.2,168.75 L766.77,170.6 L766.43,172.45 L766.19,174.3 L766.05,176.15 L766,178 L766.05,179.85 L766.19,181.7 L766.43,183.55 L766.77,185.4 L767.2,187.25 L767.73,189.1 L768.36,190.95 L769.08,192.8 L769.9,194.65 L770.81,196.5 L771.82,198.35 L772.93,200.2 L774.13,202.05 L775.43,203.9 L776.82,205.75 L778.31,207.6 L779.9,209.45 L781.58,211.3 L783.36,213.15 L785.24,215" fill="none" stroke="#0f172a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="766" y1="178" x2="797.08" y2="178" stroke="#0f172a" stroke-width="1.6"/>
+<circle cx="797.08" cy="178" r="3.2" fill="#0f172a" stroke="#0f172a" stroke-width="1"/>
+<text x="774" y="236" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">안테나</text>
+<text x="26" y="117" font-size="15" fill="#2563eb" font-weight="600">보내는 길</text>
+<text x="26" y="202" font-size="15" fill="#ea580c" font-weight="600">받는 길</text>
+<line x1="554" y1="296" x2="786" y2="296" stroke="#dc2626" stroke-width="2"/>
+<line x1="554" y1="290" x2="554" y2="302" stroke="#dc2626" stroke-width="2"/>
+<line x1="786" y1="290" x2="786" y2="302" stroke="#dc2626" stroke-width="2"/>
+<text x="670" y="319" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="600">손실이 잡음지수에 더해지는 구간</text>
+</svg>

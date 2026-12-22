@@ -1,0 +1,49 @@
+<svg width="2580" height="1035" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 345" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="adc2626" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><clipPath id="c1"><rect x="104" y="66" width="652" height="234"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="343.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">빔이 지나가는 동안 받은 펄스의 세기</text>
+<rect x="104" y="66" width="652" height="234" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="267" y1="300" x2="267" y2="304" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="267" y="316.5" font-size="12.5" fill="#64748b" text-anchor="middle">빔폭의 한쪽 끝</text>
+<line x1="430" y1="300" x2="430" y2="304" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="430" y="316.5" font-size="12.5" fill="#64748b" text-anchor="middle">빔 정면</text>
+<line x1="593" y1="300" x2="593" y2="304" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="593" y="316.5" font-size="12.5" fill="#64748b" text-anchor="middle">빔폭의 다른 쪽 끝</text>
+<line x1="104" y1="300" x2="756" y2="300" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="104" y1="66" x2="104" y2="300" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="84" y="183" font-size="13" fill="#334155" text-anchor="middle" transform="rotate(-90 84 183)">왕복 이득</text>
+<rect x="267" y="66" width="326" height="234" rx="0" fill="#dbeafe" stroke="none" stroke-width="0" fill-opacity="0.45"/>
+<rect x="269.68" y="242.01" width="7.17" height="57.99" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="282.22" y="229.39" width="7.17" height="70.61" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="294.76" y="215.43" width="7.17" height="84.57" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="307.3" y="200.35" width="7.17" height="99.65" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="319.84" y="184.49" width="7.17" height="115.51" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="332.38" y="168.29" width="7.17" height="131.71" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="344.91" y="152.27" width="7.17" height="147.73" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="357.45" y="136.98" width="7.17" height="163.02" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="369.99" y="123.05" width="7.17" height="176.95" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="382.53" y="111.05" width="7.17" height="188.95" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="395.07" y="101.51" width="7.17" height="198.49" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="407.61" y="94.89" width="7.17" height="205.11" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="420.14" y="91.5" width="7.17" height="208.5" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="432.68" y="91.5" width="7.17" height="208.5" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="445.22" y="94.89" width="7.17" height="205.11" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="457.76" y="101.51" width="7.17" height="198.49" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="470.3" y="111.05" width="7.17" height="188.95" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="482.84" y="123.05" width="7.17" height="176.95" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="495.38" y="136.98" width="7.17" height="163.02" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="507.91" y="152.27" width="7.17" height="147.73" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="520.45" y="168.29" width="7.17" height="131.71" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="532.99" y="184.49" width="7.17" height="115.51" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="545.53" y="200.35" width="7.17" height="99.65" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="558.07" y="215.43" width="7.17" height="84.57" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="570.61" y="229.39" width="7.17" height="70.61" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<rect x="583.14" y="242.01" width="7.17" height="57.99" rx="0" fill="#ea580c" stroke="none" stroke-width="1"/>
+<path d="M104,299.18 L114.87,298.83 L125.73,298.33 L136.6,297.66 L147.47,296.76 L158.33,295.56 L169.2,293.99 L180.07,291.97 L190.93,289.41 L199.08,287.07 L207.23,284.32 L215.38,281.11 L223.53,277.4 L231.68,273.16 L239.83,268.34 L247.98,262.91 L256.13,256.85 L264.28,250.15 L272.43,242.8 L280.58,234.82 L288.73,226.25 L294.17,220.22 L299.6,213.96 L305.03,207.5 L310.47,200.87 L315.9,194.08 L321.33,187.17 L326.77,180.19 L332.2,173.16 L337.63,166.13 L343.07,159.15 L348.5,152.27 L353.93,145.52 L359.37,138.96 L364.8,132.63 L370.23,126.6 L375.67,120.9 L381.1,115.58 L386.53,110.69 L391.97,106.26 L397.4,102.34 L402.83,98.96 L405.55,97.49 L408.27,96.16 L410.98,94.98 L413.7,93.95 L416.42,93.07 L419.13,92.35 L421.85,91.79 L424.57,91.39 L427.28,91.15 L430,91.07 L432.72,91.15 L435.43,91.39 L438.15,91.79 L440.87,92.35 L443.58,93.07 L446.3,93.95 L449.02,94.98 L451.73,96.16 L454.45,97.49 L457.17,98.96 L462.6,102.34 L468.03,106.26 L473.47,110.69 L478.9,115.58 L484.33,120.9 L492.48,129.58 L497.92,135.76 L503.35,142.21 L508.78,148.87 L514.22,155.7 L519.65,162.64 L525.08,169.64 L530.52,176.68 L535.95,183.69 L541.38,190.64 L546.82,197.49 L552.25,204.21 L557.68,210.76 L563.12,217.12 L568.55,223.26 L576.7,232.03 L584.85,240.21 L593,247.77 L601.15,254.69 L609.3,260.96 L617.45,266.6 L625.6,271.62 L633.75,276.05 L641.9,279.93 L650.05,283.3 L658.2,286.2 L666.35,288.67 L677.22,291.39 L688.08,293.53 L698.95,295.2 L709.82,296.49 L720.68,297.46 L731.55,298.18 L742.42,298.72 L753.28,299.11 L756,299.18" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="267" y1="157.79" x2="645" y2="157.79" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="7 5"/>
+<line x1="430" y1="91.07" x2="645" y2="91.07" stroke="#64748b" stroke-width="1.3" stroke-dasharray="3 4"/>
+<line x1="633" y1="91.07" x2="633" y2="157.79" stroke="#dc2626" stroke-width="2" marker-end="url(#adc2626)" marker-start="url(#adc2626)"/>
+<text x="653" y="129.43" font-size="14" fill="#dc2626" font-weight="600">빔 모양 손실</text>
+<text x="653" y="92.07" font-size="12.5" fill="#64748b">정점</text>
+<text x="653" y="163.79" font-size="12.5" fill="#0f172a">평균</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg width="2580" height="1116" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 372" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><clipPath id="c1"><rect x="68" y="88" width="372" height="222"/></clipPath><clipPath id="c2"><rect x="530" y="88" width="300" height="222"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="370.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">세 빈으로 빈 사이의 봉우리 찾기</text>
+<rect x="68" y="88" width="372" height="222" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="110.92" y1="88" x2="110.92" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="110.92" y1="310" x2="110.92" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="110.92" y="326" font-size="12" fill="#64748b" text-anchor="middle">108</text>
+<line x1="182.46" y1="88" x2="182.46" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="182.46" y1="310" x2="182.46" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="182.46" y="326" font-size="12" fill="#64748b" text-anchor="middle">109</text>
+<line x1="254" y1="88" x2="254" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="254" y1="310" x2="254" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="254" y="326" font-size="12" fill="#64748b" text-anchor="middle">110</text>
+<line x1="325.54" y1="88" x2="325.54" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="325.54" y1="310" x2="325.54" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="325.54" y="326" font-size="12" fill="#64748b" text-anchor="middle">111</text>
+<line x1="397.08" y1="88" x2="397.08" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="397.08" y1="310" x2="397.08" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="397.08" y="326" font-size="12" fill="#64748b" text-anchor="middle">112</text>
+<line x1="68" y1="278.29" x2="440" y2="278.29" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="64" y1="278.29" x2="68" y2="278.29" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="60" y="282.49" font-size="12" fill="#64748b" text-anchor="end">−30</text>
+<line x1="68" y1="225.43" x2="440" y2="225.43" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="64" y1="225.43" x2="68" y2="225.43" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="60" y="229.63" font-size="12" fill="#64748b" text-anchor="end">−20</text>
+<line x1="68" y1="172.57" x2="440" y2="172.57" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="64" y1="172.57" x2="68" y2="172.57" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="60" y="176.77" font-size="12" fill="#64748b" text-anchor="end">−10</text>
+<line x1="68" y1="119.71" x2="440" y2="119.71" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="64" y1="119.71" x2="68" y2="119.71" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="60" y="123.91" font-size="12" fill="#64748b" text-anchor="end">0</text>
+<line x1="68" y1="310" x2="440" y2="310" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="68" y1="88" x2="68" y2="310" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="254" y="344.6" font-size="12.5" fill="#334155" text-anchor="middle">빈 번호</text>
+<text x="27" y="199" font-size="12.5" fill="#334155" text-anchor="middle" transform="rotate(-90 27 199)">크기 [dB]</text>
+<text x="254" y="78" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">세 빈에 맞춘 포물선</text>
+<rect x="98.76" y="252.99" width="24.32" height="57.01" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1"/>
+<rect x="384.92" y="291.67" width="24.32" height="18.33" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1"/>
+<rect x="170.3" y="138.14" width="24.32" height="171.86" rx="0" fill="#2563eb" stroke="none" stroke-width="1"/>
+<rect x="241.84" y="121.25" width="24.32" height="188.75" rx="0" fill="#2563eb" stroke="none" stroke-width="1"/>
+<rect x="313.38" y="169.84" width="24.32" height="140.16" rx="0" fill="#2563eb" stroke="none" stroke-width="1"/>
+<path d="M93.04,377.51 L93.76,403.69 L94.49,477.28 L95.22,425.05 L95.94,385.44 L96.67,363.89 L97.4,348.85 L98.12,337.19 L98.85,327.61 L99.57,319.46 L100.3,312.33 L101.03,305.97 L102.48,294.99 L103.93,285.65 L105.38,277.48 L107.56,266.83 L109.74,257.57 L112.64,246.8 L115.55,237.35 L119.18,226.94 L123.54,215.97 L127.89,206.3 L132.98,196.28 L138.79,186.17 L145.32,176.18 L151.86,167.4 L159.12,158.84 L167.1,150.68 L175.82,143.09 L185.26,136.25 L195.42,130.32 L206.32,125.5 L217.21,122.17 L228.83,120.18 L240.45,119.76 L252.06,120.9 L263.68,123.64 L274.57,127.7 L284.74,132.87 L294.18,138.94 L302.89,145.75 L311.61,153.82 L319.59,162.49 L326.86,171.59 L333.39,180.94 L339.2,190.36 L344.28,199.63 L349.37,210.09 L353.72,220.24 L357.35,229.79 L360.98,240.61 L363.89,250.48 L366.79,261.85 L368.97,271.72 L371.15,283.23 L372.6,292.2 L374.06,302.66 L374.78,308.64 L375.51,315.31 L376.23,322.85 L376.96,331.56 L377.69,341.93 L378.41,354.84 L379.14,372.12 L379.86,398.84 L380.59,464.72 L381.32,431.03 L382.04,390.36 L382.77,369.79" fill="none" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" clip-path="url(#c1)"/>
+<path d="M125.23,198.79 L132.13,189.25 L139.04,180.33 L145.94,172.01 L152.84,164.3 L160.89,156.07 L168.94,148.68 L178.15,141.25 L187.35,134.9 L197.7,129.05 L206.91,125 L216.11,122.04 L225.31,120.16 L234.52,119.36 L243.72,119.65 L252.92,121.02 L262.12,123.47 L271.33,127.01 L280.53,131.63 L289.73,137.34 L298.94,144.13 L306.99,150.95 L315.04,158.61 L323.09,167.1 L330,175.04 L336.9,183.59 L343.8,192.74 L350.7,202.51 L354.15,207.62" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<circle cx="236.68" cy="119.33" r="5" fill="#ea580c" stroke="#ea580c" stroke-width="1.5"/>
+<line x1="237.75" y1="310" x2="237.75" y2="104.91" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="243.75" y="102.8" font-size="12.5" fill="#16a34a" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">참 위치</text>
+<text x="227.68" y="108.09" font-size="12.5" fill="#ea580c" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">꼭짓점</text>
+<line x1="82" y1="102" x2="104" y2="102" stroke="#ea580c" stroke-width="3"/>
+<text x="110" y="106" font-size="12" fill="#334155">포물선</text>
+<line x1="82" y1="122" x2="104" y2="122" stroke="#64748b" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="110" y="126" font-size="12" fill="#334155">실제 메인로브</text>
+<rect x="530" y="88" width="300" height="222" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="530" y1="88" x2="530" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="530" y1="310" x2="530" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="530" y="326" font-size="12" fill="#64748b" text-anchor="middle">−0.5</text>
+<line x1="605" y1="88" x2="605" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="605" y1="310" x2="605" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="605" y="326" font-size="12" fill="#64748b" text-anchor="middle">−0.25</text>
+<line x1="680" y1="88" x2="680" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="680" y1="310" x2="680" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="680" y="326" font-size="12" fill="#64748b" text-anchor="middle">0</text>
+<line x1="755" y1="88" x2="755" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="755" y1="310" x2="755" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="755" y="326" font-size="12" fill="#64748b" text-anchor="middle">0.25</text>
+<line x1="830" y1="88" x2="830" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="830" y1="310" x2="830" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="830" y="326" font-size="12" fill="#64748b" text-anchor="middle">0.5</text>
+<line x1="530" y1="291.5" x2="830" y2="291.5" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="526" y1="291.5" x2="530" y2="291.5" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="522" y="295.7" font-size="12" fill="#64748b" text-anchor="end">−0.05</text>
+<line x1="530" y1="245.25" x2="830" y2="245.25" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="526" y1="245.25" x2="530" y2="245.25" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="522" y="249.45" font-size="12" fill="#64748b" text-anchor="end">−0.025</text>
+<line x1="530" y1="199" x2="830" y2="199" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="526" y1="199" x2="530" y2="199" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="522" y="203.2" font-size="12" fill="#64748b" text-anchor="end">0</text>
+<line x1="530" y1="152.75" x2="830" y2="152.75" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="526" y1="152.75" x2="530" y2="152.75" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="522" y="156.95" font-size="12" fill="#64748b" text-anchor="end">0.025</text>
+<line x1="530" y1="106.5" x2="830" y2="106.5" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="526" y1="106.5" x2="530" y2="106.5" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="522" y="110.7" font-size="12" fill="#64748b" text-anchor="end">0.05</text>
+<line x1="530" y1="310" x2="830" y2="310" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="530" y1="88" x2="530" y2="310" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="680" y="344.6" font-size="12.5" fill="#334155" text-anchor="middle">빈 중심에서 벗어난 정도 [빈]</text>
+<text x="473.25" y="199" font-size="12.5" fill="#334155" text-anchor="middle" transform="rotate(-90 473.25 199)">추정 오차 [빈]</text>
+<text x="680" y="78" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">보간식에 따른 오차</text>
+<path d="M530,199 L533,187.19 L536,176.38 L539,166.52 L542,157.55 L545,149.42 L548,142.07 L551,135.47 L554,129.56 L557,124.33 L560,119.71 L563,115.69 L566,112.23 L569,109.3 L572,106.87 L575,104.92 L578,103.41 L581,102.33 L584,101.65 L587,101.35 L590,101.42 L593,101.82 L596,102.55 L599,103.58 L602,104.9 L605,106.5 L608,108.35 L611,110.45 L614,112.78 L617,115.32 L620,118.06 L623,121 L629,127.39 L635,134.42 L641,141.98 L647,149.99 L653,158.39 L659,167.1 L665,176.05 L671,185.16 L677,194.38 L683,203.62 L689,212.84 L695,221.95 L701,230.9 L707,239.61 L713,248.01 L719,256.02 L725,263.58 L731,270.61 L737,277 L740,279.94 L743,282.68 L746,285.22 L749,287.55 L752,289.65 L755,291.5 L758,293.1 L761,294.42 L764,295.45 L767,296.18 L770,296.58 L773,296.65 L776,296.35 L779,295.67 L782,294.59 L785,293.08 L788,291.13 L791,288.7 L794,285.77 L797,282.31 L800,278.29 L803,273.67 L806,268.44 L809,262.53 L812,255.93 L815,248.58 L818,240.45 L821,231.48 L824,221.62 L827,210.81 L830,199" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c2)"/>
+<path d="M530,199 L533,202.07 L536,204.95 L539,207.63 L542,210.13 L545,212.44 L548,214.58 L551,216.55 L554,218.34 L557,219.98 L560,221.46 L563,222.79 L566,223.96 L569,225 L572,225.89 L575,226.65 L578,227.28 L581,227.78 L587,228.43 L593,228.61 L599,228.38 L605,227.75 L611,226.76 L617,225.43 L623,223.81 L632,220.88 L641,217.44 L650,213.59 L659,209.42 L668,205.03 L677,200.52 L686,195.97 L695,191.49 L704,187.16 L713,183.09 L722,179.36 L731,176.08 L737,174.19 L743,172.57 L749,171.24 L755,170.25 L761,169.62 L767,169.39 L773,169.57 L779,170.22 L782,170.72 L785,171.35 L788,172.11 L791,173 L794,174.04 L797,175.21 L800,176.54 L803,178.02 L806,179.66 L809,181.45 L812,183.42 L815,185.56 L818,187.87 L821,190.37 L824,193.05 L827,195.93 L830,199" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c2)"/>
+<path d="M530,199 L539,199 L548,199 L557,199 L566,199 L575,199 L584,199 L593,199 L602,199 L611,199 L620,199 L629,199 L638,199 L647,199 L656,199 L665,199 L674,199 L683,199 L692,199 L701,199 L710,199 L719,199 L728,199 L737,199 L746,199 L755,199 L764,199 L773,199 L782,199 L791,199 L800,199 L809,199 L818,199 L827,199 L830,199" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c2)"/>
+<text x="638" y="110.2" font-size="12.5" fill="#7c3aed" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">선형 진폭 포물선</text>
+<text x="551" y="251.72" font-size="12.5" fill="#ea580c" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">dB 포물선</text>
+<text x="821" y="216.57" font-size="12.5" fill="#16a34a" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Jacobsen × 2</text>
+</svg>

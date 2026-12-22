@@ -1,0 +1,98 @@
+<svg width="2580" height="1020" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a0f172a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><clipPath id="c1"><rect x="74" y="48" width="334" height="226"/></clipPath><clipPath id="c2"><rect x="496" y="48" width="334" height="226"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="338.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="74" y="48" width="334" height="226" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="74" y1="48" x2="74" y2="274" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="74" y1="274" x2="74" y2="278" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="74" y="290" font-size="12" fill="#64748b" text-anchor="middle">0.3</text>
+<line x1="156.29" y1="48" x2="156.29" y2="274" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="156.29" y1="274" x2="156.29" y2="278" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="156.29" y="290" font-size="12" fill="#64748b" text-anchor="middle">0.6</text>
+<line x1="238.58" y1="48" x2="238.58" y2="274" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="238.58" y1="274" x2="238.58" y2="278" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="238.58" y="290" font-size="12" fill="#64748b" text-anchor="middle">1.2</text>
+<line x1="320.87" y1="48" x2="320.87" y2="274" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="320.87" y1="274" x2="320.87" y2="278" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="320.87" y="290" font-size="12" fill="#64748b" text-anchor="middle">2.4</text>
+<line x1="403.15" y1="48" x2="403.15" y2="274" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="403.15" y1="274" x2="403.15" y2="278" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="403.15" y="290" font-size="12" fill="#64748b" text-anchor="middle">4.8</text>
+<line x1="74" y1="274" x2="408" y2="274" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70" y1="274" x2="74" y2="274" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="66" y="278.2" font-size="12" fill="#64748b" text-anchor="end">25</text>
+<line x1="74" y1="236.33" x2="408" y2="236.33" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70" y1="236.33" x2="74" y2="236.33" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="66" y="240.53" font-size="12" fill="#64748b" text-anchor="end">30</text>
+<line x1="74" y1="198.67" x2="408" y2="198.67" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70" y1="198.67" x2="74" y2="198.67" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="66" y="202.87" font-size="12" fill="#64748b" text-anchor="end">35</text>
+<line x1="74" y1="161" x2="408" y2="161" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70" y1="161" x2="74" y2="161" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="66" y="165.2" font-size="12" fill="#64748b" text-anchor="end">40</text>
+<line x1="74" y1="123.33" x2="408" y2="123.33" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70" y1="123.33" x2="74" y2="123.33" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="66" y="127.53" font-size="12" fill="#64748b" text-anchor="end">45</text>
+<line x1="74" y1="85.67" x2="408" y2="85.67" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70" y1="85.67" x2="74" y2="85.67" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="66" y="89.87" font-size="12" fill="#64748b" text-anchor="end">50</text>
+<line x1="74" y1="48" x2="408" y2="48" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70" y1="48" x2="74" y2="48" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="66" y="52.2" font-size="12" fill="#64748b" text-anchor="end">55</text>
+<line x1="74" y1="274" x2="408" y2="274" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="74" y1="48" x2="74" y2="274" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="241" y="308.6" font-size="12.5" fill="#334155" text-anchor="middle">반사판 지름 [m]</text>
+<text x="241" y="38" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">이득 [dBi]</text>
+<rect x="496" y="48" width="334" height="226" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="496" y1="48" x2="496" y2="274" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="496" y1="274" x2="496" y2="278" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="496" y="290" font-size="12" fill="#64748b" text-anchor="middle">0.3</text>
+<line x1="578.29" y1="48" x2="578.29" y2="274" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="578.29" y1="274" x2="578.29" y2="278" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="578.29" y="290" font-size="12" fill="#64748b" text-anchor="middle">0.6</text>
+<line x1="660.58" y1="48" x2="660.58" y2="274" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="660.58" y1="274" x2="660.58" y2="278" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="660.58" y="290" font-size="12" fill="#64748b" text-anchor="middle">1.2</text>
+<line x1="742.87" y1="48" x2="742.87" y2="274" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="742.87" y1="274" x2="742.87" y2="278" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="742.87" y="290" font-size="12" fill="#64748b" text-anchor="middle">2.4</text>
+<line x1="825.15" y1="48" x2="825.15" y2="274" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="825.15" y1="274" x2="825.15" y2="278" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="825.15" y="290" font-size="12" fill="#64748b" text-anchor="middle">4.8</text>
+<line x1="496" y1="257.17" x2="830" y2="257.17" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="492" y1="257.17" x2="496" y2="257.17" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="488" y="261.37" font-size="12" fill="#64748b" text-anchor="end">0.5</text>
+<line x1="496" y1="204.87" x2="830" y2="204.87" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="492" y1="204.87" x2="496" y2="204.87" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="488" y="209.07" font-size="12" fill="#64748b" text-anchor="end">1</text>
+<line x1="496" y1="152.58" x2="830" y2="152.58" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="492" y1="152.58" x2="496" y2="152.58" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="488" y="156.78" font-size="12" fill="#64748b" text-anchor="end">2</text>
+<line x1="496" y1="100.29" x2="830" y2="100.29" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="492" y1="100.29" x2="496" y2="100.29" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="488" y="104.49" font-size="12" fill="#64748b" text-anchor="end">4</text>
+<line x1="496" y1="48" x2="830" y2="48" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="492" y1="48" x2="496" y2="48" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="488" y="52.2" font-size="12" fill="#64748b" text-anchor="end">8</text>
+<line x1="496" y1="274" x2="830" y2="274" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="496" y1="48" x2="496" y2="274" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="663" y="308.6" font-size="12.5" fill="#334155" text-anchor="middle">반사판 지름 [m]</text>
+<text x="663" y="38" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">빔폭 [°]</text>
+<path d="M74,256.79 L79.66,253.67 L85.32,250.55 L90.98,247.43 L96.64,244.31 L102.31,241.19 L107.97,238.07 L113.63,234.94 L119.29,231.82 L124.95,228.7 L130.61,225.58 L136.27,222.46 L141.93,219.34 L147.59,216.22 L153.25,213.1 L158.92,209.98 L164.58,206.86 L170.24,203.74 L175.9,200.62 L181.56,197.5 L187.22,194.38 L192.88,191.26 L198.54,188.14 L204.2,185.02 L209.86,181.9 L215.53,178.78 L221.19,175.66 L226.85,172.54 L232.51,169.42 L238.17,166.3 L243.83,163.18 L249.49,160.06 L255.15,156.94 L260.81,153.82 L266.47,150.7 L272.14,147.58 L277.8,144.46 L283.46,141.34 L289.12,138.22 L294.78,135.1 L300.44,131.98 L306.1,128.86 L311.76,125.74 L317.42,122.62 L323.08,119.5 L328.75,116.38 L334.41,113.26 L340.07,110.14 L345.73,107.02 L351.39,103.9 L357.05,100.78 L362.71,97.66 L368.37,94.54 L374.03,91.42 L379.69,88.3 L385.36,85.18 L391.02,82.06 L396.68,78.93 L402.34,75.81 L408,72.69" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<line x1="238.58" y1="166.08" x2="320.87" y2="166.08" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="320.87" y1="166.08" x2="320.87" y2="127.72" stroke="#0f172a" stroke-width="1.8" marker-end="url(#a0f172a)"/>
+<text x="279.72" y="184.08" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">지름 2배</text>
+<text x="330.87" y="151.4" font-size="13" fill="#0f172a" font-weight="600">이득 +6 dB</text>
+<circle cx="188.8" cy="193.51" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="238.58" cy="166.08" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="320.87" cy="120.72" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="381.51" cy="87.3" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M496,54.26 L501.66,57.85 L507.32,61.45 L512.98,65.05 L518.64,68.65 L524.31,72.24 L529.97,75.84 L535.63,79.44 L541.29,83.04 L546.95,86.63 L552.61,90.23 L558.27,93.83 L563.93,97.42 L569.59,101.02 L575.25,104.62 L580.92,108.22 L586.58,111.81 L592.24,115.41 L597.9,119.01 L603.56,122.61 L609.22,126.2 L614.88,129.8 L620.54,133.4 L626.2,137 L631.86,140.59 L637.53,144.19 L643.19,147.79 L648.85,151.39 L654.51,154.98 L660.17,158.58 L665.83,162.18 L671.49,165.78 L677.15,169.37 L682.81,172.97 L688.47,176.57 L694.14,180.16 L699.8,183.76 L705.46,187.36 L711.12,190.96 L716.78,194.55 L722.44,198.15 L728.1,201.75 L733.76,205.35 L739.42,208.94 L745.08,212.54 L750.75,216.14 L756.41,219.74 L762.07,223.33 L767.73,226.93 L773.39,230.53 L779.05,234.13 L784.71,237.72 L790.37,241.32 L796.03,244.92 L801.69,248.51 L807.36,252.11 L813.02,255.71 L818.68,259.31 L824.34,262.9 L830,266.5" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="660.58" y1="158.84" x2="742.87" y2="158.84" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="742.87" y1="158.84" x2="742.87" y2="204.13" stroke="#0f172a" stroke-width="1.8" marker-end="url(#a0f172a)"/>
+<text x="701.72" y="149.84" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">지름 2배</text>
+<text x="752.87" y="186.98" font-size="13" fill="#0f172a" font-weight="600">빔폭 절반</text>
+<circle cx="610.8" cy="127.21" r="4.5" fill="#ea580c" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="660.58" cy="158.84" r="4.5" fill="#ea580c" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="742.87" cy="211.13" r="4.5" fill="#ea580c" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="803.51" cy="249.67" r="4.5" fill="#ea580c" stroke="#ea580c" stroke-width="1.5"/>
+</svg>

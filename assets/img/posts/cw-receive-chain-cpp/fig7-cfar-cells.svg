@@ -1,0 +1,136 @@
+<svg width="2580" height="1116" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 372" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="adc2626" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><clipPath id="c1"><rect x="68" y="88" width="372" height="222"/></clipPath><clipPath id="c2"><rect x="520" y="88" width="312" height="222"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="370.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">참조 셀에서 문턱을 정하고 넘는 봉우리만 남긴다</text>
+<rect x="68" y="88" width="372" height="222" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="90.12" y1="310" x2="90.12" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="90.12" y="326" font-size="12" fill="#64748b" text-anchor="middle">−20</text>
+<line x1="172.06" y1="310" x2="172.06" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="172.06" y="326" font-size="12" fill="#64748b" text-anchor="middle">−10</text>
+<line x1="254" y1="310" x2="254" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="254" y="326" font-size="12" fill="#64748b" text-anchor="middle">0</text>
+<line x1="335.94" y1="310" x2="335.94" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="335.94" y="326" font-size="12" fill="#64748b" text-anchor="middle">10</text>
+<line x1="417.88" y1="310" x2="417.88" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="417.88" y="326" font-size="12" fill="#64748b" text-anchor="middle">20</text>
+<line x1="64" y1="310" x2="68" y2="310" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="60" y="314.2" font-size="12" fill="#64748b" text-anchor="end">−80</text>
+<line x1="64" y1="257.76" x2="68" y2="257.76" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="60" y="261.96" font-size="12" fill="#64748b" text-anchor="end">−60</text>
+<line x1="64" y1="205.53" x2="68" y2="205.53" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="60" y="209.73" font-size="12" fill="#64748b" text-anchor="end">−40</text>
+<line x1="64" y1="153.29" x2="68" y2="153.29" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="60" y="157.49" font-size="12" fill="#64748b" text-anchor="end">−20</text>
+<line x1="64" y1="101.06" x2="68" y2="101.06" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="60" y="105.26" font-size="12" fill="#64748b" text-anchor="end">0</text>
+<line x1="68" y1="310" x2="440" y2="310" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="68" y1="88" x2="68" y2="310" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="254" y="344.6" font-size="12.5" fill="#334155" text-anchor="middle">검사하는 셀에서 떨어진 빈</text>
+<text x="27" y="199" font-size="12.5" fill="#334155" text-anchor="middle" transform="rotate(-90 27 199)">크기 [dB]</text>
+<text x="254" y="78" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">셀 하나를 검사할 때</text>
+<rect x="70.79" y="238.12" width="5.9" height="71.88" rx="0" fill="#e2e8f0" stroke="none" stroke-width="1"/>
+<rect x="78.98" y="239.57" width="5.9" height="70.43" rx="0" fill="#e2e8f0" stroke="none" stroke-width="1"/>
+<rect x="87.17" y="240.19" width="5.9" height="69.81" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="95.37" y="252.26" width="5.9" height="57.74" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="103.56" y="249.73" width="5.9" height="60.27" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="111.76" y="254.31" width="5.9" height="55.69" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="119.95" y="308.69" width="5.9" height="1.31" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="128.14" y="259.79" width="5.9" height="50.21" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="136.34" y="258.52" width="5.9" height="51.48" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="144.53" y="256.17" width="5.9" height="53.83" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="152.72" y="269.01" width="5.9" height="40.99" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="160.92" y="267.87" width="5.9" height="42.13" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="169.11" y="262.07" width="5.9" height="47.93" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="177.31" y="249.43" width="5.9" height="60.57" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="185.5" y="257.4" width="5.9" height="52.6" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="193.69" y="253.97" width="5.9" height="56.03" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="201.89" y="246.19" width="5.9" height="63.81" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="210.08" y="232.67" width="5.9" height="77.33" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="218.27" y="241.25" width="5.9" height="68.75" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1"/>
+<rect x="226.47" y="217.87" width="5.9" height="92.13" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1"/>
+<rect x="234.66" y="182.77" width="5.9" height="127.23" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1"/>
+<rect x="242.86" y="129.88" width="5.9" height="180.12" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1"/>
+<rect x="251.05" y="122.93" width="5.9" height="187.07" rx="0" fill="#2563eb" stroke="none" stroke-width="1"/>
+<rect x="259.24" y="148.93" width="5.9" height="161.07" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1"/>
+<rect x="267.44" y="202.37" width="5.9" height="107.63" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1"/>
+<rect x="275.63" y="234.75" width="5.9" height="75.25" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1"/>
+<rect x="283.83" y="288.81" width="5.9" height="21.19" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1"/>
+<rect x="292.02" y="237.9" width="5.9" height="72.1" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="300.21" y="262.53" width="5.9" height="47.47" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="308.41" y="252.7" width="5.9" height="57.3" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="316.6" y="257.33" width="5.9" height="52.67" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="324.79" y="271.54" width="5.9" height="38.46" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="332.99" y="293.41" width="5.9" height="16.59" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="341.18" y="274.1" width="5.9" height="35.9" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="349.38" y="247.78" width="5.9" height="62.22" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="357.57" y="239.77" width="5.9" height="70.23" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="365.76" y="250.83" width="5.9" height="59.17" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="373.96" y="260.83" width="5.9" height="49.17" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="382.15" y="245.16" width="5.9" height="64.84" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="390.35" y="264.38" width="5.9" height="45.62" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="398.54" y="248.94" width="5.9" height="61.06" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="406.73" y="261.39" width="5.9" height="48.61" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="414.93" y="266.33" width="5.9" height="43.67" rx="0" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<rect x="423.12" y="264.13" width="5.9" height="45.87" rx="0" fill="#e2e8f0" stroke="none" stroke-width="1"/>
+<rect x="431.31" y="234.48" width="5.9" height="75.52" rx="0" fill="#e2e8f0" stroke="none" stroke-width="1"/>
+<line x1="217.13" y1="251.21" x2="86.03" y2="251.21" stroke="#0284c7" stroke-width="2.4"/>
+<line x1="290.87" y1="251.21" x2="421.97" y2="251.21" stroke="#0284c7" stroke-width="2.4"/>
+<line x1="68" y1="219.87" x2="440" y2="219.87" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="147.48" y="212.87" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">문턱</text>
+<line x1="385.1" y1="249.21" x2="385.1" y2="221.87" stroke="#dc2626" stroke-width="1.6" marker-end="url(#adc2626)"/>
+<text x="254" y="112.73" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">검사 셀</text>
+<line x1="217.13" y1="179.41" x2="86.03" y2="179.41" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="217.13" y1="174.41" x2="217.13" y2="184.41" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="86.03" y1="174.41" x2="86.03" y2="184.41" stroke="#0284c7" stroke-width="1.5"/>
+<text x="151.58" y="170.41" font-size="12.5" fill="#0284c7" text-anchor="middle" font-weight="600">참조 셀</text>
+<line x1="290.87" y1="179.41" x2="421.97" y2="179.41" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="290.87" y1="184.41" x2="290.87" y2="174.41" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="421.97" y1="184.41" x2="421.97" y2="174.41" stroke="#0284c7" stroke-width="1.5"/>
+<text x="356.42" y="170.41" font-size="12.5" fill="#0284c7" text-anchor="middle" font-weight="600">참조 셀</text>
+<text x="294.78" y="148.07" font-size="12.5" fill="#64748b" font-weight="600">보호 셀</text>
+<line x1="304.78" y1="154.07" x2="275.3" y2="197.69" stroke="#64748b" stroke-width="1.4" marker-end="url(#a64748b)"/>
+<rect x="520" y="88" width="312" height="222" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="569.26" y1="88" x2="569.26" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="569.26" y1="310" x2="569.26" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="569.26" y="326" font-size="12" fill="#64748b" text-anchor="middle">0</text>
+<line x1="634.95" y1="88" x2="634.95" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="634.95" y1="310" x2="634.95" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="634.95" y="326" font-size="12" fill="#64748b" text-anchor="middle">20</text>
+<line x1="700.63" y1="88" x2="700.63" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="700.63" y1="310" x2="700.63" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="700.63" y="326" font-size="12" fill="#64748b" text-anchor="middle">40</text>
+<line x1="766.32" y1="88" x2="766.32" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="766.32" y1="310" x2="766.32" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="766.32" y="326" font-size="12" fill="#64748b" text-anchor="middle">60</text>
+<line x1="832" y1="88" x2="832" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="832" y1="310" x2="832" y2="314" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="832" y="326" font-size="12" fill="#64748b" text-anchor="middle">80</text>
+<line x1="520" y1="310" x2="832" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="516" y1="310" x2="520" y2="310" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="512" y="314.2" font-size="12" fill="#64748b" text-anchor="end">−80</text>
+<line x1="520" y1="257.76" x2="832" y2="257.76" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="516" y1="257.76" x2="520" y2="257.76" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="512" y="261.96" font-size="12" fill="#64748b" text-anchor="end">−60</text>
+<line x1="520" y1="205.53" x2="832" y2="205.53" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="516" y1="205.53" x2="520" y2="205.53" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="512" y="209.73" font-size="12" fill="#64748b" text-anchor="end">−40</text>
+<line x1="520" y1="153.29" x2="832" y2="153.29" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="516" y1="153.29" x2="520" y2="153.29" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="512" y="157.49" font-size="12" fill="#64748b" text-anchor="end">−20</text>
+<line x1="520" y1="101.06" x2="832" y2="101.06" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="516" y1="101.06" x2="520" y2="101.06" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="512" y="105.26" font-size="12" fill="#64748b" text-anchor="end">0</text>
+<line x1="520" y1="310" x2="832" y2="310" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="520" y1="88" x2="520" y2="310" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="676" y="344.6" font-size="12.5" fill="#334155" text-anchor="middle">속도 [m/s]</text>
+<text x="676" y="78" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">모든 셀에 되풀이하면</text>
+<rect x="564.25" y="88" width="10.02" height="222" rx="0" fill="#fee2e2" stroke="none" stroke-width="0"/>
+<path d="M515.14,254.54 L517.15,237.13 L519.15,232.64 L521.15,238.66 L523.16,258.18 L525.16,272.1 L527.17,281.33 L529.17,247.02 L531.18,245.6 L533.18,254.48 L535.19,242.59 L537.19,246.29 L539.2,242.01 L541.2,237.03 L543.2,248.96 L545.21,250.46 L547.21,262.62 L549.22,239.7 L551.22,239.29 L553.23,241.7 L555.23,246.66 L557.24,247.57 L559.24,239.83 L561.25,245.71 L563.25,280.43 L565.25,257.37 L567.26,240.53 L569.26,228.05 L571.27,231.69 L573.27,237.27 L575.28,243.79 L577.28,247.01 L579.29,266.11 L581.29,256.53 L583.29,259.34 L585.3,255.76 L587.3,240.93 L589.31,233.92 L591.31,238.27 L593.32,258.54 L595.32,242.85 L597.33,259.41 L599.33,267.32 L601.34,248.77 L603.34,246.12 L605.34,271.46 L607.35,245.82 L609.35,237.77 L611.36,249.89 L613.36,276.53 L615.37,259.58 L617.37,262.14 L619.38,265.1 L621.38,246.61 L623.39,259.47 L625.39,256.93 L627.39,244.19 L629.4,257.81 L631.4,245.01 L633.41,237.01 L635.41,252.84 L637.42,253.81 L639.42,266.91 L641.43,242.96 L643.43,237.18 L645.44,274.8 L647.44,270.55 L649.44,246.31 L651.45,270.63 L653.45,264.95 L655.46,250.37 L657.46,252.09 L659.47,257.46 L661.47,245.2 L663.48,240.38 L665.48,239.21 L667.48,238.9 L669.49,239.28 L671.49,241 L673.5,238.12 L675.5,239.57 L677.51,240.19 L679.51,252.26 L681.52,249.73 L683.52,254.31 L685.53,353.78 L687.53,259.79 L689.53,258.52 L691.54,256.17 L693.54,269.01 L695.55,267.87 L697.55,262.07 L699.56,249.43 L701.56,257.4 L703.57,253.97 L705.57,246.19 L707.58,232.67 L709.58,241.25 L711.58,217.87 L713.59,182.77 L715.59,129.88 L717.6,122.93 L719.6,148.93 L721.61,202.37 L723.61,234.75 L725.62,288.81 L727.62,237.9 L729.62,262.53 L731.63,252.7 L733.63,257.33 L735.64,271.54 L737.64,293.41 L739.65,274.1 L741.65,247.78 L743.66,239.77 L745.66,250.83 L747.67,260.83 L749.67,245.16 L751.67,264.38 L753.68,248.94 L755.68,261.39 L757.69,266.33 L759.69,264.13 L761.7,234.48 L763.7,237.98 L765.71,261.36 L767.71,265.83 L769.72,264.32 L771.72,253.37 L773.72,244.66 L775.73,255 L777.73,253.79 L779.74,237.01 L781.74,225.44 L783.75,202.78 L785.75,166.74 L787.76,110.09 L789.76,101.77 L791.77,125.85 L793.77,185.65 L795.77,213.03 L797.78,229.13 L799.78,231.93 L801.79,257.46 L803.79,282.15 L805.8,261.42 L807.8,275.22 L809.81,252.6 L811.81,253.41 L813.81,261.24 L815.82,261.17 L817.82,264 L819.83,255.77 L821.83,269.45 L823.84,258.09 L825.84,271.16 L827.85,256.07 L829.85,280.48 L831.86,236.86 L833.86,227.27 L835.86,240.41 L837.87,241.95" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c2)"/>
+<path d="M515.14,217.02 L517.15,216.11 L519.15,215.83 L521.15,216.37 L523.16,217.06 L525.16,216.99 L527.17,216.03 L529.17,213.59 L531.18,212.43 L533.18,212.5 L537.19,212.93 L539.2,212.87 L541.2,212.97 L543.2,213.32 L545.21,213.25 L547.21,212.89 L551.22,211.91 L553.23,212.04 L555.23,211.52 L557.24,211.61 L559.24,212.14 L561.25,213.82 L563.25,214.85 L565.25,215.39 L567.26,215.17 L569.26,214.17 L571.27,213.95 L573.27,214.4 L577.28,214.41 L579.29,213.57 L581.29,213.52 L583.29,214.08 L585.3,213.91 L589.31,213.89 L593.32,214.05 L595.32,214.56 L599.33,213.81 L601.34,213.98 L603.34,213.73 L605.34,213.32 L607.35,213.39 L609.35,213.63 L611.36,215.06 L613.36,216.34 L615.37,217.06 L617.37,217.06 L619.38,216.91 L621.38,216.37 L623.39,216.28 L625.39,216.45 L627.39,215.98 L629.4,216.01 L631.4,216.23 L633.41,216.64 L635.41,216.79 L637.42,216.19 L641.43,215.72 L643.43,215.04 L645.44,215.28 L647.44,215.27 L649.44,215.69 L651.45,215.97 L653.45,215.77 L655.46,216.36 L657.46,217.12 L659.47,217.29 L661.47,217.99 L663.48,218.89 L665.48,219.23 L667.48,218.37 L669.49,218.85 L671.49,213.9 L673.5,189.36 L675.5,137.73 L677.51,125.95 L679.51,125.23 L689.53,125.22 L699.56,125.22 L705.57,125.26 L707.58,129.8 L709.58,156.75 L711.58,205.92 L713.59,218.89 L715.59,220.82 L717.6,219.87 L719.6,221.05 L721.61,214.62 L723.61,189.41 L725.62,137.73 L727.62,125.95 L729.62,125.23 L739.65,125.22 L743.66,125.22 L745.66,125.07 L747.67,113.17 L749.67,103.47 L751.67,102.71 L755.68,102.71 L757.69,103.24 L759.69,104.27 L769.72,104.38 L777.73,104.41 L779.74,108.45 L781.74,133.75 L783.75,191.5 L785.75,211.89 L787.76,218.5 L789.76,219.78 L791.77,217.83 L793.77,205.15 L795.77,173.95 L797.78,117.98 L799.78,105.27 L801.79,104.39 L811.81,104.38 L821.83,104.38 L827.85,104.41 L829.85,108.45 L831.86,133.75 L833.86,191.4 L835.86,210.61 L837.87,216.14" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3" clip-path="url(#c2)"/>
+<circle cx="789.76" cy="101.77" r="6" fill="none" stroke="#16a34a" stroke-width="2.2"/>
+<text x="779.76" y="105.77" font-size="12.5" fill="#16a34a" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">표적 A</text>
+<circle cx="717.6" cy="122.93" r="6" fill="none" stroke="#16a34a" stroke-width="2.2"/>
+<text x="707.6" y="126.93" font-size="12.5" fill="#16a34a" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">표적 B</text>
+<text x="575.26" y="137.62" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">0 Hz 제외</text>
+<text x="634.95" y="200.31" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">문턱</text>
+</svg>

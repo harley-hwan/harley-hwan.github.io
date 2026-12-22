@@ -1,0 +1,85 @@
+<svg width="2580" height="1158" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 386" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a7c3aed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="a0f172a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><clipPath id="c1"><rect x="92" y="54" width="340" height="262"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="384.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="248" y="36" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">도플러에 따른 위상차</text>
+<text x="668" y="36" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">두 기울기와 회전축</text>
+<rect x="92" y="54" width="340" height="262" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="100.1" y1="54" x2="100.1" y2="316" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="100.1" y1="316" x2="100.1" y2="320" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="100.1" y="332" font-size="12" fill="#64748b" text-anchor="middle">−400</text>
+<line x1="181.05" y1="54" x2="181.05" y2="316" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="181.05" y1="316" x2="181.05" y2="320" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="181.05" y="332" font-size="12" fill="#64748b" text-anchor="middle">−200</text>
+<line x1="262" y1="54" x2="262" y2="316" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="262" y1="316" x2="262" y2="320" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="262" y="332" font-size="12" fill="#64748b" text-anchor="middle">0</text>
+<line x1="342.95" y1="54" x2="342.95" y2="316" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="342.95" y1="316" x2="342.95" y2="320" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="342.95" y="332" font-size="12" fill="#64748b" text-anchor="middle">200</text>
+<line x1="423.9" y1="54" x2="423.9" y2="316" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="423.9" y1="316" x2="423.9" y2="320" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="423.9" y="332" font-size="12" fill="#64748b" text-anchor="middle">400</text>
+<line x1="92" y1="294.17" x2="432" y2="294.17" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="294.17" x2="92" y2="294.17" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="298.37" font-size="12" fill="#64748b" text-anchor="end">−10</text>
+<line x1="92" y1="239.58" x2="432" y2="239.58" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="239.58" x2="92" y2="239.58" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="243.78" font-size="12" fill="#64748b" text-anchor="end">−5</text>
+<line x1="92" y1="185" x2="432" y2="185" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="185" x2="92" y2="185" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="189.2" font-size="12" fill="#64748b" text-anchor="end">0</text>
+<line x1="92" y1="130.42" x2="432" y2="130.42" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="130.42" x2="92" y2="130.42" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="134.62" font-size="12" fill="#64748b" text-anchor="end">5</text>
+<line x1="92" y1="75.83" x2="432" y2="75.83" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="75.83" x2="92" y2="75.83" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="80.03" font-size="12" fill="#64748b" text-anchor="end">10</text>
+<line x1="92" y1="316" x2="432" y2="316" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="92" y1="54" x2="92" y2="316" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="262" y="350.6" font-size="12.5" fill="#334155" text-anchor="middle">주 피크에서 떨어진 도플러 Δf [Hz]</text>
+<text x="51" y="185" font-size="12.5" fill="#334155" text-anchor="middle" transform="rotate(-90 51 185)">주 피크에서 달라진 위상차 Δφ [도]</text>
+<line x1="92" y1="185" x2="432" y2="185" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="262" y1="54" x2="262" y2="316" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M100.1,268.71 L423.9,145.84" fill="none" stroke="#7c3aed" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<circle cx="120.05" cy="243.09" r="3.6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="140.45" cy="267.14" r="3.6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="160.75" cy="244" r="3.6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="180.96" cy="253.7" r="3.6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="201.4" cy="225.57" r="3.6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="221.49" cy="154.36" r="3.6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="302.44" cy="200.07" r="3.6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="322.95" cy="170.65" r="3.6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="342.91" cy="177.2" r="3.6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="363.22" cy="177.72" r="3.6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="383.57" cy="122.77" r="3.6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="403.62" cy="141.46" r="3.6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<path d="M100.1,252.99 L423.9,88.63" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<circle cx="120.05" cy="192.48" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="140.45" cy="225.75" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="160.75" cy="233.9" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="180.96" cy="218.69" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="201.4" cy="205.17" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="221.49" cy="234.28" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="302.44" cy="140.24" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="322.95" cy="130.48" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="342.91" cy="126.89" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="363.22" cy="117.22" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="383.57" cy="167.87" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="403.62" cy="121.4" r="3.6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<text x="102.12" y="75.83" font-size="13.5" fill="#16a34a" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">수직 기선</text>
+<text x="102.12" y="95.48" font-size="13.5" fill="#7c3aed" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">수평 기선</text>
+<circle cx="668" cy="196" r="100" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="518" y1="196" x2="818" y2="196" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="539.83" y1="122" x2="796.17" y2="270" stroke="#ea580c" stroke-width="2.2" stroke-dasharray="7 5"/>
+<line x1="549.46" y1="107.39" x2="786.54" y2="284.61" stroke="#0f172a" stroke-width="3.2"/>
+<line x1="668" y1="196" x2="750.63" y2="196" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#a7c3aed)"/>
+<line x1="750.63" y1="196" x2="750.63" y2="88.47" stroke="#16a34a" stroke-width="2.6" marker-end="url(#a16a34a)"/>
+<line x1="668" y1="196" x2="748.63" y2="89.47" stroke="#0f172a" stroke-width="2.8" marker-end="url(#a0f172a)"/>
+<path d="M678.41,203.78 L686.2,193.37 L675.78,185.59" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M752,196 L751.99,197.12 L751.97,198.25 L751.93,199.37 L751.88,200.49 L751.81,201.61 L751.73,202.73 L751.63,203.85 L751.52,204.97 L751.39,206.09 L751.25,207.2 L751.09,208.31 L750.92,209.42 L750.73,210.53 L750.53,211.64 L750.32,212.74 L750.08,213.84 L749.84,214.93 L749.58,216.03 L749.3,217.12 L749.01,218.2 L748.71,219.28 L748.39,220.36 L748.06,221.43 L747.71,222.5 L747.35,223.56 L746.97,224.62 L746.58,225.68 L746.18,226.72 L745.76,227.77 L745.33,228.8 L744.88,229.84 L744.42,230.86 L743.95,231.88 L743.46,232.89 L742.96,233.9 L742.45,234.9 L741.92,235.89 L741.38,236.87 L740.83,237.85 L740.26,238.82 L739.69,239.79 L739.09,240.74 L738.49,241.69 L737.87,242.63 L737.24,243.56 L736.6,244.48 L735.95,245.39 L735.28,246.29" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="760" y="226" font-size="15" fill="#0f172a" font-weight="600">α</text>
+<text x="760.63" y="126.74" font-size="13" fill="#16a34a" font-weight="600">수직 기울기</text>
+<text x="760.63" y="187" font-size="13" fill="#7c3aed" font-weight="600">수평 기울기</text>
+<text x="542.46" y="105.39" font-size="13.5" fill="#0f172a" text-anchor="end" font-weight="600">구한 회전축</text>
+<text x="532.83" y="131" font-size="13" fill="#ea580c" text-anchor="end" font-weight="600">실제 회전축</text>
+</svg>

@@ -1,0 +1,99 @@
+<svg width="2580" height="1308" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 436" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="434.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">위상을 맞춰 더할 때와 크기만 더할 때</text>
+<line x1="446" y1="64" x2="446" y2="394" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="238" y="72" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">위상을 맞춰 더한다</text>
+<text x="650" y="72" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">크기만 더한다</text>
+<circle cx="329.6" cy="164" r="76.38" fill="#ffedd5" stroke="none" stroke-width="0" fill-opacity="0.75"/>
+<circle cx="128" cy="312" r="76.38" fill="#e2e8f0" stroke="none" stroke-width="0" fill-opacity="0.75"/>
+<line x1="134" y1="164" x2="327.6" y2="164" stroke="#ea580c" stroke-width="1.4" stroke-dasharray="5 5" marker-end="url(#aea580c)"/>
+<path d="M128,164 L130.6,171.08 L145.61,178.04 L152.8,188.2 L164.83,195.46 L168.98,186.15 L192.24,180.46 L195.36,185.66 L213.9,182.01 L226.41,165.93 L240.6,155.84 L259.56,156.85 L295.58,143.66 L297.08,146.75 L306.41,129.83 L321.14,121.46 L335.23,121.56" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130.6" cy="171.08" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="145.61" cy="178.04" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="152.8" cy="188.2" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="164.83" cy="195.46" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="168.98" cy="186.15" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="192.24" cy="180.46" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="195.36" cy="185.66" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="213.9" cy="182.01" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="226.41" cy="165.93" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="240.6" cy="155.84" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="259.56" cy="156.85" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="295.58" cy="143.66" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="297.08" cy="146.75" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="306.41" cy="129.83" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="321.14" cy="121.46" r="1.9" fill="#ea580c" stroke="none" stroke-width="0"/>
+<circle cx="128" cy="164" r="4.2" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+<circle cx="335.23" cy="121.56" r="5" fill="#c2410c" stroke="#ffffff" stroke-width="1.2"/>
+<path d="M128,312 L118,319.08 L120.41,326.04 L115,336.2 L114.43,343.46 L105.98,334.15 L116.64,328.46 L107.16,333.66 L113.1,330.01 L113.01,313.93 L114.6,303.84 L120.96,304.85 L144.38,291.66 L133.28,294.75 L130.01,277.83 L132.14,269.46 L133.63,269.56" fill="none" stroke="#64748b" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="118" cy="319.08" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="120.41" cy="326.04" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="115" cy="336.2" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="114.43" cy="343.46" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="105.98" cy="334.15" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="116.64" cy="328.46" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="107.16" cy="333.66" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="113.1" cy="330.01" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="113.01" cy="313.93" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="114.6" cy="303.84" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="120.96" cy="304.85" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="144.38" cy="291.66" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="133.28" cy="294.75" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="130.01" cy="277.83" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="132.14" cy="269.46" r="1.9" fill="#64748b" stroke="none" stroke-width="0"/>
+<circle cx="128" cy="312" r="4.2" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+<circle cx="133.63" cy="269.56" r="5" fill="#475569" stroke="#ffffff" stroke-width="1.2"/>
+<text x="26" y="134" font-size="13.5" fill="#ea580c" font-weight="600">신호 + 잡음</text>
+<text x="26" y="240" font-size="13.5" fill="#64748b" font-weight="600">잡음만</text>
+<line x1="128" y1="243" x2="329.6" y2="243" stroke="#2563eb" stroke-width="2" marker-end="url(#a2563eb)" marker-start="url(#a2563eb)"/>
+<text x="260.8" y="263" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">신호가 만든 차이</text>
+<rect x="695.73" y="132" width="99.42" height="64" rx="8" fill="#ffedd5" stroke="none" stroke-width="0" fill-opacity="0.75"/>
+<rect x="486" y="155" width="7.55" height="18" rx="1" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="493.55" y="155" width="16.54" height="18" rx="1" fill="#fdba74" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="510.09" y="155" width="12.44" height="18" rx="1" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="522.53" y="155" width="14.06" height="18" rx="1" fill="#fdba74" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="536.59" y="155" width="10.2" height="18" rx="1" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="546.79" y="155" width="23.94" height="18" rx="1" fill="#fdba74" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="570.73" y="155" width="6.07" height="18" rx="1" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="576.8" y="155" width="18.9" height="18" rx="1" fill="#fdba74" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="595.7" y="155" width="20.37" height="18" rx="1" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="616.07" y="155" width="17.41" height="18" rx="1" fill="#fdba74" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="633.48" y="155" width="18.98" height="18" rx="1" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="652.46" y="155" width="38.36" height="18" rx="1" fill="#fdba74" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="690.83" y="155" width="3.44" height="18" rx="1" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="694.26" y="155" width="19.33" height="18" rx="1" fill="#fdba74" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="713.59" y="155" width="16.94" height="18" rx="1" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="730.53" y="155" width="14.09" height="18" rx="1" fill="#fdba74" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="486" cy="164" r="4.2" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+<circle cx="744.62" cy="164" r="5" fill="#c2410c" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="627.31" y="280" width="76.83" height="64" rx="8" fill="#e2e8f0" stroke="none" stroke-width="0" fill-opacity="0.75"/>
+<rect x="486" y="303" width="12.25" height="18" rx="1" fill="#64748b" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="498.25" y="303" width="7.36" height="18" rx="1" fill="#94a3b8" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="505.61" y="303" width="11.51" height="18" rx="1" fill="#64748b" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="517.12" y="303" width="7.28" height="18" rx="1" fill="#94a3b8" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="524.41" y="303" width="12.58" height="18" rx="1" fill="#64748b" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="536.99" y="303" width="12.08" height="18" rx="1" fill="#94a3b8" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="549.07" y="303" width="10.81" height="18" rx="1" fill="#64748b" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="559.88" y="303" width="6.97" height="18" rx="1" fill="#94a3b8" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="566.85" y="303" width="16.09" height="18" rx="1" fill="#64748b" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="582.93" y="303" width="10.21" height="18" rx="1" fill="#94a3b8" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="593.14" y="303" width="6.44" height="18" rx="1" fill="#64748b" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="599.58" y="303" width="26.88" height="18" rx="1" fill="#94a3b8" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="626.46" y="303" width="11.52" height="18" rx="1" fill="#64748b" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="637.98" y="303" width="17.24" height="18" rx="1" fill="#94a3b8" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="655.22" y="303" width="8.63" height="18" rx="1" fill="#64748b" stroke="#ffffff" stroke-width="0.8"/>
+<rect x="663.85" y="303" width="1.49" height="18" rx="1" fill="#94a3b8" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="486" cy="312" r="4.2" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+<circle cx="665.34" cy="312" r="5" fill="#475569" stroke="#ffffff" stroke-width="1.2"/>
+<text x="486" y="140" font-size="13.5" fill="#ea580c" font-weight="600">신호 + 잡음</text>
+<text x="486" y="288" font-size="13.5" fill="#64748b" font-weight="600">잡음만</text>
+<line x1="664.59" y1="243" x2="744.52" y2="243" stroke="#2563eb" stroke-width="2" marker-end="url(#a2563eb)" marker-start="url(#a2563eb)"/>
+<text x="654.59" y="247.5" font-size="13" fill="#2563eb" text-anchor="end" font-weight="600">신호가 만든 차이</text>
+<circle cx="262" cy="415" r="4.2" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+<text x="273" y="419.5" font-size="12.5" fill="#334155">시작</text>
+<circle cx="326" cy="415" r="5" fill="#475569" stroke="#ffffff" stroke-width="1.2"/>
+<text x="337" y="419.5" font-size="12.5" fill="#334155">합</text>
+<rect x="374" y="407" width="22" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+<text x="403" y="419.5" font-size="12.5" fill="#334155">되풀이했을 때 합이 대부분 놓이는 범위</text>
+</svg>

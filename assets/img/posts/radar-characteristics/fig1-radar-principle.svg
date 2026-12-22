@@ -1,43 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
-<defs><marker id="p-sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker><marker id="p-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="p-mute" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
-<rect x="1" y="1" width="858" height="468" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
-<text x="430" y="34" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="700">레이다의 기본 원리 — ① 쏘고 ② 부딪히고 ③ 돌아온 것을 ④ 읽는다</text>
-
-<rect x="52" y="112" width="118" height="46" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
-<text x="111" y="141" font-size="13" fill="#1e40af" text-anchor="middle" font-weight="700">송신기 Tx</text>
-<rect x="52" y="196" width="118" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
-<text x="111" y="225" font-size="13" fill="#15803d" text-anchor="middle" font-weight="700">수신기 Rx</text>
-
-<line x1="170" y1="135" x2="212" y2="152" stroke="#64748b" stroke-width="1.8" marker-end="url(#p-mute)"/>
-<line x1="212" y1="202" x2="170" y2="219" stroke="#64748b" stroke-width="1.8" marker-end="url(#p-mute)"/>
-<rect x="212" y="152" width="30" height="50" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
-<text x="227" y="222" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="700">듀플렉서</text>
-
-<path d="M262,132 Q292,177 262,222" fill="none" stroke="#1e293b" stroke-width="3.2"/>
-<line x1="242" y1="177" x2="264" y2="177" stroke="#1e293b" stroke-width="2.6"/>
-<text x="268" y="248" font-size="12" fill="#1e293b" text-anchor="middle" font-weight="700">안테나</text>
-
-<line x1="296" y1="150" x2="606" y2="150" stroke="#0284c7" stroke-width="2.6" marker-end="url(#p-sky)"/>
-<circle cx="330" cy="134" r="11" fill="#0284c7"/><text x="330" y="139" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">1</text><text x="470" y="139" font-size="12.5" fill="#0284c7" text-anchor="middle" font-weight="700">송신 신호 — 전력 P_t, 파장 λ</text>
-<line x1="606" y1="206" x2="296" y2="206" stroke="#dc2626" stroke-width="2.6" marker-end="url(#p-red)"/>
-<circle cx="330" cy="226" r="11" fill="#dc2626"/><text x="330" y="231" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">3</text><text x="470" y="231" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="700">에코 — 되돌아온 반사파, 전력 P_r</text>
-
-<circle cx="700" cy="140" r="11" fill="#f59e0b"/><text x="700" y="145" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">2</text><ellipse cx="648" cy="178" rx="34" ry="24" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
-<text x="648" y="183" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="700">표적</text>
-<text x="700" y="158" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="700">RCS σ</text>
-<line x1="686" y1="196" x2="726" y2="212" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#p-mute)"/>
-<text x="742" y="218" font-size="11.5" fill="#7c3aed" text-anchor="start" font-weight="700">속도 v</text>
-
-<line x1="270" y1="290" x2="648" y2="290" stroke="#64748b" stroke-width="1.3"/>
-<line x1="270" y1="284" x2="270" y2="296" stroke="#64748b" stroke-width="1.3"/>
-<line x1="648" y1="284" x2="648" y2="296" stroke="#64748b" stroke-width="1.3"/>
-<text x="459" y="310" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="700">표적까지의 거리 R = c · τ(왕복) / 2</text>
-
-<rect x="52" y="330" width="756" height="52" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-<circle cx="80" cy="347" r="11" fill="#16a34a"/><text x="80" y="352" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">4</text><text x="100" y="352" font-size="12.5" fill="#1e293b" text-anchor="start" font-weight="700">탐지와 정보 추출 — 되돌아온 신호 하나에서 네 가지가 나온다</text>
-<text x="100" y="371" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="400">왕복 시간 τ → 거리 R    ·    주파수 변이 f_d → 시선 속도 v_r    ·    도착 방향 → 각도 θ, φ    ·    세기 P_r → RCS σ</text>
-
-<rect x="52" y="394" width="756" height="58" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-<text x="70" y="416" font-size="12.5" fill="#0284c7" text-anchor="start" font-weight="700">레이다는 자기 신호를 쏘는 능동 센서다 — 밤낮과 날씨에 강하고 거리를 직접 잰다.</text>
-<text x="70" y="437" font-size="11.5" fill="#64748b" text-anchor="start" font-weight="400">대신 나갈 때 한 번, 돌아올 때 한 번 퍼지므로 수신 전력이 거리의 4제곱에 반비례한다. 이 한 줄이 설계의 거의 모든 어려움을 만든다.</text>
+<svg width="2580" height="1320" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="a94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="438.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">에코 하나에서 읽는 네 가지</text>
+<rect x="34" y="118" width="104" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="86" y="145.18" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">송신기</text>
+<rect x="34" y="236" width="104" height="44" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="86" y="263.18" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="600">수신기</text>
+<rect x="160" y="200" width="74" height="44" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="197" y="226.81" font-size="13" fill="#64748b" text-anchor="middle" font-weight="600">듀플렉서</text>
+<path d="M138,140 L197,140 L197,197" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a2563eb)"/>
+<path d="M197,244 L197,258 L141,258" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aea580c)"/>
+<line x1="234" y1="222" x2="250" y2="222" stroke="#0f172a" stroke-width="3"/>
+<path d="M259.9,175.71 L258.4,178.3 L257.01,180.86 L255.73,183.39 L254.55,185.89 L253.48,188.37 L252.51,190.81 L251.64,193.23 L250.89,195.62 L250.23,197.97 L249.69,200.3 L249.24,202.6 L248.91,204.88 L248.67,207.12 L248.55,209.33 L248.53,211.51 L248.61,213.67 L248.8,215.8 L249.09,217.89 L249.49,219.96 L250,222 L250.61,224.01 L251.33,225.99 L252.15,227.94 L253.07,229.87 L254.11,231.76 L255.24,233.63 L256.48,235.46 L257.83,237.27 L259.28,239.05 L260.84,240.79 L262.51,242.51 L264.27,244.21 L266.15,245.87 L268.13,247.5 L270.21,249.1 L272.4,250.68 L274.7,252.23 L277.1,253.74 L279.6,255.23 L282.21,256.69" fill="none" stroke="#0f172a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="250" y1="222" x2="284.01" y2="212.63" stroke="#0f172a" stroke-width="1.6"/>
+<circle cx="284.01" cy="212.63" r="3.2" fill="#0f172a" stroke="#0f172a" stroke-width="1"/>
+<text x="258" y="290" font-size="13" fill="#334155" text-anchor="middle">안테나</text>
+<line x1="292" y1="222" x2="610" y2="222" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 5"/>
+<path d="M512,222 L512,220.68 L511.99,219.37 L511.97,218.05 L511.95,216.74 L511.92,215.42 L511.88,214.11 L511.84,212.8 L511.79,211.48 L511.73,210.17 L511.67,208.85 L511.6,207.54 L511.52,206.23 L511.44,204.91 L511.35,203.6 L511.26,202.29 L511.16,200.98 L511.05,199.67 L510.93,198.36 L510.81,197.05 L510.68,195.74 L510.55,194.43 L510.4,193.12 L510.26,191.82 L510.1,190.51 L509.94,189.21 L509.77,187.9 L509.6,186.6 L509.42,185.29 L509.23,183.99 L509.03,182.69 L508.83,181.39 L508.63,180.09 L508.41,178.8 L508.19,177.5 L507.97,176.2 L507.73,174.91 L507.49,173.62 L507.25,172.32 L506.99,171.03 L506.74,169.74 L506.47,168.46 L506.2,167.17 L505.92,165.88 L505.63,164.6 L505.34,163.32 L505.05,162.04 L504.74,160.76 L504.43,159.48" fill="none" stroke="#16a34a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="530" y="188" font-size="15" fill="#16a34a" font-weight="600">각도</text>
+<text x="530" y="207" font-size="12.5" fill="#334155">들어온 방향에서</text>
+<line x1="301.6" y1="198.45" x2="668.69" y2="97.29" stroke="#2563eb" stroke-width="3.2" marker-end="url(#a2563eb)"/>
+<line x1="673.47" y1="114.65" x2="306.38" y2="215.8" stroke="#ea580c" stroke-width="1.8" marker-end="url(#aea580c)"/>
+<text x="424.62" y="146.78" font-size="14" fill="#2563eb" text-anchor="end" font-weight="600">송신</text>
+<text x="450.97" y="200.84" font-size="14" fill="#ea580c" font-weight="600">에코</text>
+<circle cx="700" cy="98" r="19" fill="#ffedd5" stroke="#ea580c" stroke-width="2.2"/>
+<text x="730" y="103" font-size="15" fill="#0f172a" font-weight="600">표적</text>
+<line x1="686" y1="72" x2="634" y2="72" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<text x="694" y="70" font-size="12.5" fill="#64748b">이동</text>
+<line x1="50" y1="362" x2="812" y2="362" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a94a3b8)"/>
+<text x="812" y="382" font-size="13" fill="#64748b" text-anchor="end">시간</text>
+<path d="M96,362 L96.45,354.06 L96.9,346.56 L97.35,339.92 L97.8,334.49 L98.25,330.59 L98.7,328.42 L99.15,328.1 L99.6,329.66 L100.05,333.01 L100.5,337.96 L100.95,344.24 L101.4,351.49 L101.85,359.33 L102.3,367.32 L102.75,375.01 L103.2,381.98 L103.65,387.85 L104.1,392.29 L104.55,395.06 L105,396 L105.45,395.06 L105.9,392.29 L106.35,387.85 L106.8,381.98 L107.25,375.01 L107.7,367.32 L108.15,359.33 L108.6,351.49 L109.05,344.24 L109.5,337.96 L109.95,333.01 L110.4,329.66 L110.85,328.1 L111.3,328.42 L111.75,330.59 L112.2,334.49 L112.65,339.92 L113.1,346.56 L113.55,354.06 L114,362 L114.45,369.94 L114.9,377.44 L115.35,384.08 L115.8,389.51 L116.25,393.41 L116.7,395.58 L117.15,395.9 L117.6,394.34 L118.05,390.99 L118.5,386.04 L118.95,379.76 L119.4,372.51 L119.85,364.67 L120.3,356.68 L120.75,348.99 L121.2,342.02 L121.65,336.15 L122.1,331.71 L122.55,328.94 L123,328 L123.45,328.94 L123.9,331.71 L124.35,336.15 L124.8,342.02 L125.25,348.99 L125.7,356.68 L126.15,364.67 L126.6,372.51 L127.05,379.76 L127.5,386.04 L127.95,390.99 L128.4,394.34 L128.85,395.9 L129.3,395.58 L129.75,393.41 L130.2,389.51 L130.65,384.08 L131.1,377.44 L131.55,369.94 L132,362 L132.45,354.06 L132.9,346.56 L133.35,339.92 L133.8,334.49 L134.25,330.59 L134.7,328.42 L135.15,328.1 L135.6,329.66 L136.05,333.01 L136.5,337.96 L136.95,344.24 L137.4,351.49 L137.85,359.33 L138.3,367.32 L138.75,375.01 L139.2,381.98 L139.65,387.85 L140.1,392.29 L140.55,395.06 L141,396 L141.45,395.06 L141.9,392.29 L142.35,387.85 L142.8,381.98 L143.25,375.01 L143.7,367.32 L144.15,359.33 L144.6,351.49 L145.05,344.24 L145.5,337.96 L145.95,333.01 L146.4,329.66 L146.85,328.1 L147.3,328.42 L147.75,330.59 L148.2,334.49 L148.65,339.92 L149.1,346.56 L149.55,354.06 L150,362 L150.45,369.94 L150.9,377.44 L151.35,384.08 L151.8,389.51 L152.25,393.41 L152.7,395.58 L153.15,395.9 L153.6,394.34 L154.05,390.99 L154.5,386.04 L154.95,379.76 L155.4,372.51 L155.85,364.67 L156.3,356.68 L156.75,348.99 L157.2,342.02 L157.65,336.15 L158.1,331.71 L158.55,328.94 L159,328 L159.45,328.94 L159.9,331.71 L160.35,336.15 L160.8,342.02 L161.25,348.99 L161.7,356.68 L162.15,364.67 L162.6,372.51 L163.05,379.76 L163.5,386.04 L163.95,390.99 L164.4,394.34 L164.85,395.9 L165.3,395.58 L165.75,393.41 L166.2,389.51 L166.65,384.08 L167.1,377.44 L167.55,369.94 L168,362" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560,362 L560.33,359.43 L560.65,357.01 L560.98,354.86 L561.3,353.1 L561.62,351.84 L561.95,351.14 L562.27,351.03 L562.6,351.54 L562.92,352.62 L563.25,354.22 L563.58,356.25 L563.9,358.6 L564.23,361.14 L564.55,363.72 L564.88,366.21 L565.2,368.47 L565.52,370.36 L565.85,371.8 L566.17,372.7 L566.5,373 L566.83,372.7 L567.15,371.8 L567.48,370.36 L567.8,368.47 L568.12,366.21 L568.45,363.72 L568.77,361.14 L569.1,358.6 L569.42,356.25 L569.75,354.22 L570.08,352.62 L570.4,351.54 L570.73,351.03 L571.05,351.14 L571.38,351.84 L571.7,353.1 L572.02,354.86 L572.35,357.01 L572.67,359.43 L573,362 L573.33,364.57 L573.65,366.99 L573.98,369.14 L574.3,370.9 L574.62,372.16 L574.95,372.86 L575.27,372.97 L575.6,372.46 L575.92,371.38 L576.25,369.78 L576.58,367.75 L576.9,365.4 L577.23,362.86 L577.55,360.28 L577.88,357.79 L578.2,355.53 L578.52,353.64 L578.85,352.2 L579.17,351.3 L579.5,351 L579.83,351.3 L580.15,352.2 L580.48,353.64 L580.8,355.53 L581.12,357.79 L581.45,360.28 L581.77,362.86 L582.1,365.4 L582.42,367.75 L582.75,369.78 L583.08,371.38 L583.4,372.46 L583.73,372.97 L584.05,372.86 L584.38,372.16 L584.7,370.9 L585.02,369.14 L585.35,366.99 L585.67,364.57 L586,362 L586.33,359.43 L586.65,357.01 L586.98,354.86 L587.3,353.1 L587.62,351.84 L587.95,351.14 L588.27,351.03 L588.6,351.54 L588.92,352.62 L589.25,354.22 L589.58,356.25 L589.9,358.6 L590.23,361.14 L590.55,363.72 L590.88,366.21 L591.2,368.47 L591.52,370.36 L591.85,371.8 L592.17,372.7 L592.5,373 L592.83,372.7 L593.15,371.8 L593.48,370.36 L593.8,368.47 L594.12,366.21 L594.45,363.72 L594.77,361.14 L595.1,358.6 L595.42,356.25 L595.75,354.22 L596.08,352.62 L596.4,351.54 L596.73,351.03 L597.05,351.14 L597.38,351.84 L597.7,353.1 L598.02,354.86 L598.35,357.01 L598.67,359.43 L599,362 L599.33,364.57 L599.65,366.99 L599.98,369.14 L600.3,370.9 L600.62,372.16 L600.95,372.86 L601.27,372.97 L601.6,372.46 L601.92,371.38 L602.25,369.78 L602.58,367.75 L602.9,365.4 L603.23,362.86 L603.55,360.28 L603.88,357.79 L604.2,355.53 L604.52,353.64 L604.85,352.2 L605.17,351.3 L605.5,351 L605.83,351.3 L606.15,352.2 L606.48,353.64 L606.8,355.53 L607.12,357.79 L607.45,360.28 L607.77,362.86 L608.1,365.4 L608.42,367.75 L608.75,369.78 L609.08,371.38 L609.4,372.46 L609.73,372.97 L610.05,372.86 L610.38,372.16 L610.7,370.9 L611.02,369.14 L611.35,366.99 L611.67,364.57 L612,362" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="132" y="318" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">보낸 펄스</text>
+<text x="586" y="342" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="600">돌아온 펄스</text>
+<line x1="96" y1="370" x2="96" y2="412" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="560" y1="370" x2="560" y2="412" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="98" y1="405" x2="558" y2="405" stroke="#16a34a" stroke-width="2" marker-end="url(#a16a34a)" marker-start="url(#a16a34a)"/>
+<text x="328" y="391" font-size="15" fill="#16a34a" text-anchor="end" font-weight="600">거리</text>
+<text x="336" y="391" font-size="12.5" fill="#334155">왕복 시간에서</text>
+<path d="M616,351 L648,336" fill="none" stroke="#16a34a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="648" y1="304" x2="648" y2="344" stroke="#16a34a" stroke-width="1.4"/>
+<text x="660" y="317" font-size="15" fill="#16a34a" font-weight="600">속도</text>
+<text x="698" y="317" font-size="12.5" fill="#334155">주파수 변화에서</text>
+<text x="660" y="341" font-size="15" fill="#16a34a" font-weight="600">RCS</text>
+<text x="698" y="341" font-size="12.5" fill="#334155">세기에서</text>
 </svg>

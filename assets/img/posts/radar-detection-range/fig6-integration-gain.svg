@@ -1,0 +1,59 @@
+<svg width="2580" height="1176" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 392" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><clipPath id="c1"><rect x="84" y="66" width="560" height="264"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="390.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">펄스를 모아 얻는 이득</text>
+<rect x="84" y="66" width="560" height="264" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="84" y1="66" x2="84" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="84" y1="330" x2="84" y2="334" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="346" font-size="12" fill="#64748b" text-anchor="middle">1</text>
+<line x1="168.29" y1="66" x2="168.29" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="168.29" y1="330" x2="168.29" y2="334" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="168.29" y="346" font-size="12" fill="#64748b" text-anchor="middle">2</text>
+<line x1="279.71" y1="66" x2="279.71" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="279.71" y1="330" x2="279.71" y2="334" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="279.71" y="346" font-size="12" fill="#64748b" text-anchor="middle">5</text>
+<line x1="364" y1="66" x2="364" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="364" y1="330" x2="364" y2="334" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="364" y="346" font-size="12" fill="#64748b" text-anchor="middle">10</text>
+<line x1="448.29" y1="66" x2="448.29" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="448.29" y1="330" x2="448.29" y2="334" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="448.29" y="346" font-size="12" fill="#64748b" text-anchor="middle">20</text>
+<line x1="559.71" y1="66" x2="559.71" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="559.71" y1="330" x2="559.71" y2="334" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="559.71" y="346" font-size="12" fill="#64748b" text-anchor="middle">50</text>
+<line x1="644" y1="66" x2="644" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="644" y1="330" x2="644" y2="334" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="644" y="346" font-size="12" fill="#64748b" text-anchor="middle">100</text>
+<line x1="84" y1="330" x2="644" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="330" x2="84" y2="330" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="76" y="334.2" font-size="12" fill="#64748b" text-anchor="end">0</text>
+<line x1="84" y1="267.14" x2="644" y2="267.14" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="267.14" x2="84" y2="267.14" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="76" y="271.34" font-size="12" fill="#64748b" text-anchor="end">5</text>
+<line x1="84" y1="204.29" x2="644" y2="204.29" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="204.29" x2="84" y2="204.29" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="76" y="208.49" font-size="12" fill="#64748b" text-anchor="end">10</text>
+<line x1="84" y1="141.43" x2="644" y2="141.43" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="141.43" x2="84" y2="141.43" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="76" y="145.63" font-size="12" fill="#64748b" text-anchor="end">15</text>
+<line x1="84" y1="78.57" x2="644" y2="78.57" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="78.57" x2="84" y2="78.57" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="76" y="82.77" font-size="12" fill="#64748b" text-anchor="end">20</text>
+<line x1="84" y1="330" x2="644" y2="330" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="84" y1="66" x2="84" y2="330" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="364" y="364.6" font-size="12.5" fill="#334155" text-anchor="middle">모은 펄스 수 N</text>
+<text x="51" y="198" font-size="12.5" fill="#334155" text-anchor="middle" transform="rotate(-90 51 198)">적분 이득 [dB]</text>
+<line x1="480.19" y1="66" x2="480.19" y2="330" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 5"/>
+<path d="M84,330 L93.49,327.87 L102.98,325.74 L112.47,323.61 L121.97,321.48 L131.46,319.35 L140.95,317.22 L150.44,315.08 L159.93,312.95 L169.42,310.82 L178.92,308.69 L188.41,306.56 L197.9,304.43 L207.39,302.3 L216.88,300.17 L226.37,298.04 L235.86,295.91 L245.36,293.78 L254.85,291.65 L264.34,289.52 L273.83,287.38 L283.32,285.25 L292.81,283.12 L302.31,280.99 L311.8,278.86 L321.29,276.73 L330.78,274.6 L340.27,272.47 L349.76,270.34 L359.25,268.21 L368.75,266.08 L378.24,263.95 L387.73,261.82 L397.22,259.69 L406.71,257.55 L416.2,255.42 L425.69,253.29 L435.19,251.16 L444.68,249.03 L454.17,246.9 L463.66,244.77 L473.15,242.64 L482.64,240.51 L492.14,238.38 L501.63,236.25 L511.12,234.12 L520.61,231.99 L530.1,229.85 L539.59,227.72 L549.08,225.59 L558.58,223.46 L568.07,221.33 L577.56,219.2 L587.05,217.07 L596.54,214.94 L606.03,212.81 L615.53,210.68 L625.02,208.55 L634.51,206.42 L644,204.29" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" clip-path="url(#c1)"/>
+<path d="M84,330 L93.49,325.74 L102.98,321.48 L112.47,317.22 L121.97,312.95 L131.46,308.69 L140.95,304.43 L150.44,300.17 L159.93,295.91 L169.42,291.65 L178.92,287.38 L188.41,283.12 L197.9,278.86 L207.39,274.6 L216.88,270.34 L226.37,266.08 L235.86,261.82 L245.36,257.55 L254.85,253.29 L264.34,249.03 L273.83,244.77 L283.32,240.51 L292.81,236.25 L302.31,231.99 L311.8,227.72 L321.29,223.46 L330.78,219.2 L340.27,214.94 L349.76,210.68 L359.25,206.42 L368.75,202.15 L378.24,197.89 L387.73,193.63 L397.22,189.37 L406.71,185.11 L416.2,180.85 L425.69,176.59 L435.19,172.32 L444.68,168.06 L454.17,163.8 L463.66,159.54 L473.15,155.28 L482.64,151.02 L492.14,146.76 L501.63,142.49 L511.12,138.23 L520.61,133.97 L530.1,129.71 L539.59,125.45 L549.08,121.19 L558.58,116.92 L568.07,112.66 L577.56,108.4 L587.05,104.14 L596.54,99.88 L606.03,95.62 L615.53,91.36 L625.02,87.09 L634.51,82.83 L644,78.57" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<path d="M84,330 L168.29,298.2 L217.59,280.29 L252.58,267.92 L279.71,258.53 L301.88,250.98 L320.63,244.7 L336.87,239.32 L351.19,234.64 L364,230.48 L375.59,226.76 L386.17,223.39 L395.9,220.31 L404.92,217.48 L421.15,212.43 L435.48,208.03 L442.05,206.02 L459.88,200.62 L470.46,197.45 L480.19,194.55 L493.47,190.63 L505.44,187.13 L519.76,182.98 L532.58,179.29 L544.17,175.99 L557.25,172.28 L569.07,168.97 L581.88,165.4 L593.47,162.19 L607.38,158.37 L618.38,155.38 L631.19,151.91 L644,148.47" fill="none" stroke="#ea580c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<circle cx="480.19" cy="152.12" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="480.19" cy="194.55" r="5" fill="#ea580c" stroke="#ea580c" stroke-width="1.5"/>
+<text x="470.19" y="141.12" font-size="13" fill="#2563eb" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">14.15 dB, 거리 ×2.26</text>
+<line x1="483.19" y1="199.55" x2="500.19" y2="254.57" stroke="#ea580c" stroke-width="1.3"/>
+<text x="492.19" y="268.4" font-size="13" fill="#ea580c" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">10.77 dB, 거리 ×1.86</text>
+<text x="654" y="78.57" font-size="13.5" fill="#2563eb" font-weight="600">코히어런트</text>
+<text x="654" y="96.57" font-size="12.5" fill="#2563eb">10 log<tspan dy="3.12" font-size="9">10</tspan><tspan dy="-3.12"> N</tspan></text>
+<text x="654" y="153.47" font-size="13.5" fill="#ea580c" font-weight="600">비코히어런트</text>
+<text x="654" y="209.29" font-size="12.5" fill="#64748b">5 log<tspan dy="3.12" font-size="9">10</tspan><tspan dy="-3.12"> N</tspan></text>
+</svg>
