@@ -1,0 +1,72 @@
+<svg width="2580" height="1242" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 414" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><clipPath id="c1"><rect x="92" y="62" width="700" height="284"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="412.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">같은 모델을 두 지표로 잰 점수</text>
+<rect x="92" y="62" width="700" height="284" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="92" y1="62" x2="92" y2="346" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="92" y1="346" x2="92" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="92" y="363" font-size="13" fill="#64748b" text-anchor="middle">0.5</text>
+<line x1="232" y1="62" x2="232" y2="346" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="232" y1="346" x2="232" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="232" y="363" font-size="13" fill="#64748b" text-anchor="middle">0.6</text>
+<line x1="372" y1="62" x2="372" y2="346" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="372" y1="346" x2="372" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="372" y="363" font-size="13" fill="#64748b" text-anchor="middle">0.7</text>
+<line x1="512" y1="62" x2="512" y2="346" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="512" y1="346" x2="512" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="512" y="363" font-size="13" fill="#64748b" text-anchor="middle">0.8</text>
+<line x1="652" y1="62" x2="652" y2="346" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="652" y1="346" x2="652" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="652" y="363" font-size="13" fill="#64748b" text-anchor="middle">0.9</text>
+<line x1="792" y1="62" x2="792" y2="346" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="792" y1="346" x2="792" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="792" y="363" font-size="13" fill="#64748b" text-anchor="middle">1</text>
+<line x1="92" y1="346" x2="792" y2="346" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="346" x2="92" y2="346" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="350.55" font-size="13" fill="#64748b" text-anchor="end">0</text>
+<line x1="92" y1="289.2" x2="792" y2="289.2" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="289.2" x2="92" y2="289.2" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="293.75" font-size="13" fill="#64748b" text-anchor="end">0.2</text>
+<line x1="92" y1="232.4" x2="792" y2="232.4" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="232.4" x2="92" y2="232.4" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="236.95" font-size="13" fill="#64748b" text-anchor="end">0.4</text>
+<line x1="92" y1="175.6" x2="792" y2="175.6" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="175.6" x2="92" y2="175.6" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="180.15" font-size="13" fill="#64748b" text-anchor="end">0.6</text>
+<line x1="92" y1="118.8" x2="792" y2="118.8" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="118.8" x2="92" y2="118.8" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="123.35" font-size="13" fill="#64748b" text-anchor="end">0.8</text>
+<line x1="92" y1="62" x2="792" y2="62" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="62" x2="92" y2="62" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="66.55" font-size="13" fill="#64748b" text-anchor="end">1</text>
+<line x1="92" y1="346" x2="792" y2="346" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="92" y1="62" x2="92" y2="346" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="442" y="383.15" font-size="13.5" fill="#334155" text-anchor="middle">토큰 하나를 맞힐 확률</text>
+<text x="54.75" y="204" font-size="13.5" fill="#334155" text-anchor="middle" transform="rotate(-90 54.75 204)">점수</text>
+<path d="M92,204 L102.5,201.87 L113,199.74 L123.5,197.61 L134,195.48 L144.5,193.35 L155,191.22 L165.5,189.09 L176,186.96 L186.5,184.83 L197,182.7 L207.5,180.57 L218,178.44 L228.5,176.31 L239,174.18 L249.5,172.05 L260,169.92 L270.5,167.79 L281,165.66 L291.5,163.53 L302,161.4 L312.5,159.27 L323,157.14 L333.5,155.01 L344,152.88 L354.5,150.75 L365,148.62 L375.5,146.49 L386,144.36 L396.5,142.23 L407,140.1 L417.5,137.97 L428,135.84 L438.5,133.71 L449,131.58 L459.5,129.45 L470,127.32 L480.5,125.19 L491,123.06 L501.5,120.93 L512,118.8 L522.5,116.67 L533,114.54 L543.5,112.41 L554,110.28 L564.5,108.15 L575,106.02 L585.5,103.89 L596,101.76 L606.5,99.63 L617,97.5 L627.5,95.37 L638,93.24 L648.5,91.11 L659,88.98 L669.5,86.85 L680,84.72 L690.5,82.59 L701,80.46 L711.5,78.33 L722,76.2 L732.5,74.07 L743,71.94 L753.5,69.81 L764,67.68 L774.5,65.55 L785,63.42 L792,62" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<path d="M92,345.72 L102.5,345.68 L113,345.63 L123.5,345.57 L134,345.5 L144.5,345.43 L155,345.34 L165.5,345.25 L176,345.14 L186.5,345.02 L197,344.88 L207.5,344.72 L218,344.55 L228.5,344.35 L239,344.13 L249.5,343.89 L260,343.62 L270.5,343.31 L281,342.97 L291.5,342.6 L302,342.18 L312.5,341.71 L323,341.2 L333.5,340.63 L344,340 L354.5,339.3 L365,338.53 L375.5,337.69 L386,336.76 L396.5,335.73 L407,334.61 L417.5,333.37 L428,332.02 L438.5,330.53 L449,328.91 L459.5,327.13 L470,325.19 L480.5,323.07 L491,320.76 L501.5,318.25 L512,315.51 L522.5,312.52 L533,309.28 L543.5,305.76 L554,301.93 L564.5,297.79 L575,293.29 L585.5,288.42 L596,283.15 L606.5,277.45 L613.5,273.39 L620.5,269.12 L627.5,264.63 L634.5,259.9 L641.5,254.92 L648.5,249.69 L655.5,244.19 L662.5,238.41 L669.5,232.33 L676.5,225.95 L683.5,219.24 L690.5,212.2 L697.5,204.81 L704.5,197.05 L711.5,188.92 L718.5,180.38 L725.5,171.43 L732.5,162.05 L736,157.19 L739.5,152.21 L743,147.12 L746.5,141.91 L750,136.57 L753.5,131.11 L757,125.52 L760.5,119.8 L764,113.95 L767.5,107.96 L771,101.84 L774.5,95.57 L778,89.16 L781.5,82.6 L785,75.88 L788.5,69.02 L792,62" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<circle cx="92" cy="204" r="4" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="162" cy="189.8" r="4" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="232" cy="175.6" r="4" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="302" cy="161.4" r="4" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="372" cy="147.2" r="4" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="442" cy="133" r="4" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="512" cy="118.8" r="4" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="582" cy="104.6" r="4" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="652" cy="90.4" r="4" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="722" cy="76.2" r="4" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="792" cy="62" r="4" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="92" cy="345.72" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="162" cy="345.28" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="232" cy="344.28" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="302" cy="342.18" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="372" cy="337.98" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="442" cy="330.01" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="512" cy="315.51" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="582" cy="290.09" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="652" cy="246.98" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="722" cy="175.96" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="792" cy="62" r="4.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="336" y="138.88" font-size="14.5" fill="#64748b" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">토큰당 정답률</text>
+<text x="584" y="269.15" font-size="14.5" fill="#2563eb" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">완전 일치</text>
+</svg>

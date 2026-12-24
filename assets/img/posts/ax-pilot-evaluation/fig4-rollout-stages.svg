@@ -1,0 +1,40 @@
+<svg width="2580" height="918" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 306" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="304.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">넓혀 가는 순서와 넘어가는 조건</text>
+<rect x="27" y="68" width="170" height="76" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="112" y="101.8" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">1. 개인 시범</text>
+<text x="112" y="121.7" font-size="12.5" fill="#334155" text-anchor="middle">코드 설명·스크립트</text>
+<line x1="202" y1="106" x2="234" y2="106" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<line x1="112" y1="145" x2="112" y2="205" stroke="#16a34a" stroke-width="1.6" stroke-dasharray="4 4"/>
+<rect x="27" y="206" width="170" height="66" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+<text x="112" y="235" font-size="12.5" fill="#0f172a" text-anchor="middle">기준선보다 빠르고</text>
+<text x="112" y="254" font-size="12.5" fill="#0f172a" text-anchor="middle">결함이 늘지 않음</text>
+<text x="112" y="180" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">넘어가는 조건</text>
+<rect x="239" y="68" width="170" height="76" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="324" y="101.8" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">2. 팀 공용 지침</text>
+<text x="324" y="121.7" font-size="12.5" fill="#334155" text-anchor="middle">프롬프트·확인 규칙</text>
+<line x1="414" y1="106" x2="446" y2="106" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<line x1="324" y1="145" x2="324" y2="205" stroke="#16a34a" stroke-width="1.6" stroke-dasharray="4 4"/>
+<rect x="239" y="206" width="170" height="66" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+<text x="324" y="235" font-size="12.5" fill="#0f172a" text-anchor="middle">같은 작업의</text>
+<text x="324" y="254" font-size="12.5" fill="#0f172a" text-anchor="middle">결과 편차가 줄어듦</text>
+<text x="324" y="180" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">넘어가는 조건</text>
+<rect x="451" y="68" width="170" height="76" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="536" y="101.8" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">3. 팀 문서 검색</text>
+<text x="536" y="121.7" font-size="12.5" fill="#334155" text-anchor="middle">RAG 와 평가 세트</text>
+<line x1="626" y1="106" x2="658" y2="106" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<line x1="536" y1="145" x2="536" y2="205" stroke="#16a34a" stroke-width="1.6" stroke-dasharray="4 4"/>
+<rect x="451" y="206" width="170" height="66" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+<text x="536" y="235" font-size="12.5" fill="#0f172a" text-anchor="middle">평가 세트에서</text>
+<text x="536" y="254" font-size="12.5" fill="#0f172a" text-anchor="middle">목표 재현율 도달</text>
+<text x="536" y="180" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">넘어가는 조건</text>
+<rect x="663" y="68" width="170" height="76" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="748" y="101.8" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">4. 빌드·시험 연동</text>
+<text x="748" y="121.7" font-size="12.5" fill="#334155" text-anchor="middle">승인을 거치는 에이전트</text>
+<line x1="748" y1="145" x2="748" y2="205" stroke="#16a34a" stroke-width="1.6" stroke-dasharray="4 4"/>
+<rect x="663" y="206" width="170" height="66" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+<text x="748" y="235" font-size="12.5" fill="#0f172a" text-anchor="middle">승인 우회와</text>
+<text x="748" y="254" font-size="12.5" fill="#0f172a" text-anchor="middle">권한 사고가 없음</text>
+<text x="748" y="180" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">넘어가는 조건</text>
+</svg>

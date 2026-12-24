@@ -1,0 +1,94 @@
+<svg width="2580" height="1314" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 438" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="436.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">인코더가 디코더에 넘기는 것</text>
+<text x="28" y="72" font-size="15" fill="#0f172a" font-weight="600">고정 길이 벡터</text>
+<rect x="40" y="117" width="56" height="34" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="68" y="139.04" font-size="14" fill="#0f172a" text-anchor="middle">h<tspan dy="3.5" font-size="10.08">1</tspan></text>
+<line x1="97" y1="134" x2="115" y2="134" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="116" y="117" width="56" height="34" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="144" y="139.04" font-size="14" fill="#0f172a" text-anchor="middle">h<tspan dy="3.5" font-size="10.08">2</tspan></text>
+<line x1="173" y1="134" x2="191" y2="134" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="192" y="117" width="56" height="34" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="220" y="139.04" font-size="14" fill="#0f172a" text-anchor="middle">h<tspan dy="3.5" font-size="10.08">3</tspan></text>
+<line x1="249" y1="134" x2="267" y2="134" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="268" y="117" width="56" height="34" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="296" y="139.04" font-size="14" fill="#0f172a" text-anchor="middle">h<tspan dy="3.5" font-size="10.08">4</tspan></text>
+<line x1="325" y1="134" x2="343" y2="134" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="344" y="117" width="56" height="34" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="372" y="139.04" font-size="14" fill="#0f172a" text-anchor="middle">h<tspan dy="3.5" font-size="10.08">5</tspan></text>
+<rect x="544" y="117" width="56" height="34" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="572" y="139.04" font-size="14" fill="#0f172a" text-anchor="middle">s<tspan dy="3.5" font-size="10.08">1</tspan></text>
+<line x1="601" y1="134" x2="619" y2="134" stroke="#16a34a" stroke-width="1.8" marker-end="url(#a16a34a)"/>
+<rect x="620" y="117" width="56" height="34" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="648" y="139.04" font-size="14" fill="#0f172a" text-anchor="middle">s<tspan dy="3.5" font-size="10.08">2</tspan></text>
+<line x1="677" y1="134" x2="695" y2="134" stroke="#16a34a" stroke-width="1.8" marker-end="url(#a16a34a)"/>
+<rect x="696" y="117" width="56" height="34" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="724" y="139.04" font-size="14" fill="#0f172a" text-anchor="middle">s<tspan dy="3.5" font-size="10.08">3</tspan></text>
+<line x1="753" y1="134" x2="771" y2="134" stroke="#16a34a" stroke-width="1.8" marker-end="url(#a16a34a)"/>
+<rect x="772" y="117" width="56" height="34" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="800" y="139.04" font-size="14" fill="#0f172a" text-anchor="middle">s<tspan dy="3.5" font-size="10.08">4</tspan></text>
+<line x1="68" y1="172" x2="68" y2="154" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="68" y="188" font-size="13" fill="#64748b" text-anchor="middle">x<tspan dy="3.25" font-size="9.36">1</tspan></text>
+<line x1="144" y1="172" x2="144" y2="154" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="144" y="188" font-size="13" fill="#64748b" text-anchor="middle">x<tspan dy="3.25" font-size="9.36">2</tspan></text>
+<line x1="220" y1="172" x2="220" y2="154" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="220" y="188" font-size="13" fill="#64748b" text-anchor="middle">x<tspan dy="3.25" font-size="9.36">3</tspan></text>
+<line x1="296" y1="172" x2="296" y2="154" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="296" y="188" font-size="13" fill="#64748b" text-anchor="middle">x<tspan dy="3.25" font-size="9.36">4</tspan></text>
+<line x1="372" y1="172" x2="372" y2="154" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="372" y="188" font-size="13" fill="#64748b" text-anchor="middle">x<tspan dy="3.25" font-size="9.36">5</tspan></text>
+<line x1="572" y1="115" x2="572" y2="98" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="572" y="90" font-size="13" fill="#64748b" text-anchor="middle">y<tspan dy="3.25" font-size="9.36">1</tspan></text>
+<line x1="648" y1="115" x2="648" y2="98" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="648" y="90" font-size="13" fill="#64748b" text-anchor="middle">y<tspan dy="3.25" font-size="9.36">2</tspan></text>
+<line x1="724" y1="115" x2="724" y2="98" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="724" y="90" font-size="13" fill="#64748b" text-anchor="middle">y<tspan dy="3.25" font-size="9.36">3</tspan></text>
+<line x1="800" y1="115" x2="800" y2="98" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="800" y="90" font-size="13" fill="#64748b" text-anchor="middle">y<tspan dy="3.25" font-size="9.36">4</tspan></text>
+<line x1="401" y1="134" x2="438" y2="134" stroke="#ea580c" stroke-width="2" marker-end="url(#aea580c)"/>
+<rect x="441" y="111" width="62" height="46" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="472" y="139.76" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="600">c</text>
+<line x1="504" y1="134" x2="542" y2="134" stroke="#ea580c" stroke-width="2" marker-end="url(#aea580c)"/>
+<text x="220" y="212" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">인코더</text>
+<text x="686" y="212" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">디코더</text>
+<line x1="24" y1="230" x2="836" y2="230" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="28" y="260" font-size="15" fill="#0f172a" font-weight="600">어텐션</text>
+<line x1="68" y1="366" x2="446" y2="310" stroke="#ea580c" stroke-width="0.6"/>
+<line x1="144" y1="366" x2="454" y2="310" stroke="#ea580c" stroke-width="1.2"/>
+<line x1="220" y1="366" x2="462" y2="310" stroke="#ea580c" stroke-width="7.2"/>
+<line x1="296" y1="366" x2="470" y2="310" stroke="#ea580c" stroke-width="2.4"/>
+<line x1="372" y1="366" x2="478" y2="310" stroke="#ea580c" stroke-width="0.6"/>
+<rect x="40" y="365" width="56" height="34" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="68" y="387.04" font-size="14" fill="#0f172a" text-anchor="middle">h<tspan dy="3.5" font-size="10.08">1</tspan></text>
+<line x1="97" y1="382" x2="115" y2="382" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="116" y="365" width="56" height="34" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="144" y="387.04" font-size="14" fill="#0f172a" text-anchor="middle">h<tspan dy="3.5" font-size="10.08">2</tspan></text>
+<line x1="173" y1="382" x2="191" y2="382" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="192" y="365" width="56" height="34" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="220" y="387.04" font-size="14" fill="#0f172a" text-anchor="middle">h<tspan dy="3.5" font-size="10.08">3</tspan></text>
+<line x1="249" y1="382" x2="267" y2="382" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="268" y="365" width="56" height="34" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="296" y="387.04" font-size="14" fill="#0f172a" text-anchor="middle">h<tspan dy="3.5" font-size="10.08">4</tspan></text>
+<line x1="325" y1="382" x2="343" y2="382" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="344" y="365" width="56" height="34" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="372" y="387.04" font-size="14" fill="#0f172a" text-anchor="middle">h<tspan dy="3.5" font-size="10.08">5</tspan></text>
+<rect x="544" y="365" width="56" height="34" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="572" y="387.04" font-size="14" fill="#0f172a" text-anchor="middle">s<tspan dy="3.5" font-size="10.08">1</tspan></text>
+<line x1="601" y1="382" x2="619" y2="382" stroke="#16a34a" stroke-width="1.8" marker-end="url(#a16a34a)"/>
+<rect x="620" y="365" width="56" height="34" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="648" y="387.04" font-size="14" fill="#0f172a" text-anchor="middle">s<tspan dy="3.5" font-size="10.08">2</tspan></text>
+<line x1="677" y1="382" x2="695" y2="382" stroke="#16a34a" stroke-width="1.8" marker-end="url(#a16a34a)"/>
+<rect x="696" y="365" width="56" height="34" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="724" y="387.04" font-size="14" fill="#0f172a" text-anchor="middle">s<tspan dy="3.5" font-size="10.08">3</tspan></text>
+<line x1="753" y1="382" x2="771" y2="382" stroke="#16a34a" stroke-width="1.8" marker-end="url(#a16a34a)"/>
+<rect x="772" y="365" width="56" height="34" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="800" y="387.04" font-size="14" fill="#0f172a" text-anchor="middle">s<tspan dy="3.5" font-size="10.08">4</tspan></text>
+<rect x="441" y="273" width="62" height="46" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="472" y="301.76" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="600">c<tspan dy="4" font-size="11.52">3</tspan></text>
+<text x="472" y="264" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="600">가중합</text>
+<text x="232" y="318" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="600">가중치 α<tspan dy="3.25" font-size="9.36">3j</tspan></text>
+<line x1="504" y1="302" x2="716" y2="362" stroke="#ea580c" stroke-width="2" marker-end="url(#aea580c)"/>
+<text x="220" y="422" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">인코더</text>
+<text x="686" y="422" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">디코더</text>
+</svg>

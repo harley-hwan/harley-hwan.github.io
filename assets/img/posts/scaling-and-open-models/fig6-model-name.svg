@@ -1,0 +1,34 @@
+<svg width="2580" height="786" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 262" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="260.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="140.62" y="34" width="113" height="54" rx="9" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="197.12" y="70" font-size="25" fill="#0f172a" text-anchor="middle" font-weight="600">Qwen3</text>
+<line x1="197.12" y1="90" x2="197.12" y2="109" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="197.12" y="126" font-size="14" fill="#0f172a" text-anchor="middle">계열</text>
+<text x="266.62" y="70" font-size="25" fill="#64748b" text-anchor="middle" font-weight="600">-</text>
+<rect x="279.62" y="34" width="75" height="54" rx="9" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="317.12" y="70" font-size="25" fill="#1e3a8a" text-anchor="middle" font-weight="600">30B</text>
+<line x1="317.12" y1="90" x2="317.12" y2="109" stroke="#2563eb" stroke-width="1.6"/>
+<text x="317.12" y="126" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="600">총 파라미터</text>
+<line x1="317.12" y1="136" x2="317.12" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#a2563eb)"/>
+<rect x="173.12" y="182" width="184" height="46" rx="9" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="265.12" y="210.4" font-size="15" fill="#1e3a8a" text-anchor="middle" font-weight="600">필요한 메모리</text>
+<text x="367.62" y="70" font-size="25" fill="#64748b" text-anchor="middle" font-weight="600">-</text>
+<rect x="380.62" y="34" width="78" height="54" rx="9" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="419.62" y="70" font-size="25" fill="#9a3412" text-anchor="middle" font-weight="600">A3B</text>
+<line x1="419.62" y1="90" x2="419.62" y2="109" stroke="#ea580c" stroke-width="1.6"/>
+<text x="419.62" y="126" font-size="14" fill="#9a3412" text-anchor="middle" font-weight="600">활성 파라미터</text>
+<line x1="419.62" y1="136" x2="419.62" y2="178" stroke="#ea580c" stroke-width="2" marker-end="url(#aea580c)"/>
+<rect x="379.62" y="182" width="184" height="46" rx="9" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+<text x="471.62" y="210.4" font-size="15" fill="#9a3412" text-anchor="middle" font-weight="600">생성 속도의 상한</text>
+<text x="471.62" y="70" font-size="25" fill="#64748b" text-anchor="middle" font-weight="600">-</text>
+<rect x="484.62" y="34" width="120.75" height="54" rx="9" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="545" y="70" font-size="25" fill="#0f172a" text-anchor="middle" font-weight="600">Instruct</text>
+<line x1="545" y1="90" x2="545" y2="109" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="545" y="126" font-size="14" fill="#0f172a" text-anchor="middle">지시 튜닝</text>
+<text x="618.38" y="70" font-size="25" fill="#64748b" text-anchor="middle" font-weight="600">-</text>
+<rect x="631.38" y="34" width="88" height="54" rx="9" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="675.38" y="70" font-size="25" fill="#0f172a" text-anchor="middle" font-weight="600">2507</text>
+<line x1="675.38" y1="90" x2="675.38" y2="109" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="675.38" y="126" font-size="14" fill="#0f172a" text-anchor="middle">2025년 7월 판</text>
+</svg>

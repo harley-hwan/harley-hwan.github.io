@@ -1,0 +1,105 @@
+<svg width="2580" height="1098" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 366" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="a94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><pattern id="hat" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#94a3b8" stroke-width="2" stroke-opacity="0.65"/></pattern></defs>
+<rect x="0.75" y="0.75" width="858.5" height="364.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">텐서 병렬과 파이프라인 병렬</text>
+<text x="214" y="68" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">텐서 병렬: 층 하나를 나눈다</text>
+<text x="640" y="68" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">파이프라인 병렬: 층을 묶음으로 나눈다</text>
+<line x1="420" y1="56" x2="420" y2="346" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="30" y="90" width="62" height="218" rx="9" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="61" y="195" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">입력</text>
+<text x="61" y="214" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">벡터</text>
+<rect x="296" y="90" width="100" height="218" rx="9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="346" y="188" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">부분 결과를</text>
+<text x="346" y="207" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">합친다</text>
+<text x="346" y="228" font-size="12" fill="#64748b" text-anchor="middle">(all-reduce)</text>
+<rect x="122" y="90" width="144" height="43" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="194" y="108" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">GPU 0</text>
+<text x="194" y="125" font-size="12" fill="#334155" text-anchor="middle">행렬 조각</text>
+<line x1="94" y1="111.5" x2="119" y2="111.5" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<line x1="268" y1="111.5" x2="293" y2="111.5" stroke="#2563eb" stroke-width="1.6" marker-end="url(#a2563eb)"/>
+<rect x="122" y="145" width="144" height="43" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="194" y="163" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">GPU 1</text>
+<text x="194" y="180" font-size="12" fill="#334155" text-anchor="middle">행렬 조각</text>
+<line x1="94" y1="166.5" x2="119" y2="166.5" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<line x1="268" y1="166.5" x2="293" y2="166.5" stroke="#16a34a" stroke-width="1.6" marker-end="url(#a16a34a)"/>
+<rect x="122" y="200" width="144" height="43" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="194" y="218" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">GPU 2</text>
+<text x="194" y="235" font-size="12" fill="#334155" text-anchor="middle">행렬 조각</text>
+<line x1="94" y1="221.5" x2="119" y2="221.5" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<line x1="268" y1="221.5" x2="293" y2="221.5" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#a7c3aed)"/>
+<rect x="122" y="255" width="144" height="43" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="194" y="273" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="600">GPU 3</text>
+<text x="194" y="290" font-size="12" fill="#334155" text-anchor="middle">행렬 조각</text>
+<line x1="94" y1="276.5" x2="119" y2="276.5" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<line x1="268" y1="276.5" x2="293" y2="276.5" stroke="#ea580c" stroke-width="1.6" marker-end="url(#aea580c)"/>
+<rect x="446" y="90" width="82" height="43" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="487" y="108" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">GPU 0</text>
+<text x="487" y="125" font-size="12" fill="#334155" text-anchor="middle">층 묶음</text>
+<line x1="530" y1="111.5" x2="546" y2="111.5" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<rect x="548.6" y="90" width="82" height="43" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="589.6" y="108" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">GPU 1</text>
+<text x="589.6" y="125" font-size="12" fill="#334155" text-anchor="middle">층 묶음</text>
+<line x1="632.6" y1="111.5" x2="648.6" y2="111.5" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<rect x="651.2" y="90" width="82" height="43" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="692.2" y="108" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">GPU 2</text>
+<text x="692.2" y="125" font-size="12" fill="#334155" text-anchor="middle">층 묶음</text>
+<line x1="735.2" y1="111.5" x2="751.2" y2="111.5" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<rect x="753.8" y="90" width="82" height="43" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="794.8" y="108" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="600">GPU 3</text>
+<text x="794.8" y="125" font-size="12" fill="#334155" text-anchor="middle">층 묶음</text>
+<text x="488" y="177" font-size="12.5" fill="#64748b" text-anchor="end">GPU 0</text>
+<rect x="499" y="158" width="46.29" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<text x="522.14" y="177" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">1</text>
+<rect x="547.29" y="158" width="46.29" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<text x="570.43" y="177" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">2</text>
+<rect x="595.57" y="158" width="46.29" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<text x="618.71" y="177" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">3</text>
+<rect x="643.86" y="158" width="46.29" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<text x="667" y="177" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">4</text>
+<rect x="692.14" y="158" width="46.29" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+<rect x="740.43" y="158" width="46.29" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+<rect x="788.71" y="158" width="46.29" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="488" y="212" font-size="12.5" fill="#64748b" text-anchor="end">GPU 1</text>
+<rect x="499" y="193" width="46.29" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+<rect x="547.29" y="193" width="46.29" height="28" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+<text x="570.43" y="212" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">1</text>
+<rect x="595.57" y="193" width="46.29" height="28" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+<text x="618.71" y="212" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">2</text>
+<rect x="643.86" y="193" width="46.29" height="28" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+<text x="667" y="212" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">3</text>
+<rect x="692.14" y="193" width="46.29" height="28" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+<text x="715.29" y="212" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">4</text>
+<rect x="740.43" y="193" width="46.29" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+<rect x="788.71" y="193" width="46.29" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="488" y="247" font-size="12.5" fill="#64748b" text-anchor="end">GPU 2</text>
+<rect x="499" y="228" width="46.29" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+<rect x="547.29" y="228" width="46.29" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+<rect x="595.57" y="228" width="46.29" height="28" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<text x="618.71" y="247" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">1</text>
+<rect x="643.86" y="228" width="46.29" height="28" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<text x="667" y="247" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">2</text>
+<rect x="692.14" y="228" width="46.29" height="28" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<text x="715.29" y="247" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">3</text>
+<rect x="740.43" y="228" width="46.29" height="28" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<text x="763.57" y="247" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">4</text>
+<rect x="788.71" y="228" width="46.29" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="488" y="282" font-size="12.5" fill="#64748b" text-anchor="end">GPU 3</text>
+<rect x="499" y="263" width="46.29" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+<rect x="547.29" y="263" width="46.29" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+<rect x="595.57" y="263" width="46.29" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+<rect x="643.86" y="263" width="46.29" height="28" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<text x="667" y="282" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="600">1</text>
+<rect x="692.14" y="263" width="46.29" height="28" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<text x="715.29" y="282" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="600">2</text>
+<rect x="740.43" y="263" width="46.29" height="28" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<text x="763.57" y="282" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="600">3</text>
+<rect x="788.71" y="263" width="46.29" height="28" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<text x="811.86" y="282" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="600">4</text>
+<line x1="498" y1="304" x2="842" y2="304" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#a94a3b8)"/>
+<text x="840" y="322" font-size="12.5" fill="#64748b" text-anchor="end">시간</text>
+<rect x="500" y="326" width="16" height="14" rx="3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="508" y="337.5" font-size="11" fill="#0f172a" text-anchor="middle">1</text>
+<text x="523" y="337" font-size="12.5" fill="#334155">마이크로배치 번호</text>
+<rect x="660" y="326" width="16" height="14" rx="3" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="683" y="337" font-size="12.5" fill="#334155">버블</text>
+</svg>

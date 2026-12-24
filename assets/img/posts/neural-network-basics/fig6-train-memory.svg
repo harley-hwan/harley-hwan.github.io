@@ -1,0 +1,74 @@
+<svg width="2580" height="966" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 322" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="320.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">Llama 3.1 8B 의 추론과 학습에 드는 메모리</text>
+<line x1="134" y1="60" x2="134" y2="262" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="134" y1="262" x2="134" y2="266" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="134" y="280" font-size="12" fill="#64748b" text-anchor="middle">0</text>
+<line x1="223" y1="60" x2="223" y2="262" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="223" y1="262" x2="223" y2="266" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="223" y="280" font-size="12" fill="#64748b" text-anchor="middle">20</text>
+<line x1="312" y1="60" x2="312" y2="262" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="312" y1="262" x2="312" y2="266" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="312" y="280" font-size="12" fill="#64748b" text-anchor="middle">40</text>
+<line x1="401" y1="60" x2="401" y2="262" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="401" y1="262" x2="401" y2="266" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="401" y="280" font-size="12" fill="#64748b" text-anchor="middle">60</text>
+<line x1="490" y1="60" x2="490" y2="262" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="490" y1="262" x2="490" y2="266" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="490" y="280" font-size="12" fill="#64748b" text-anchor="middle">80</text>
+<line x1="579" y1="60" x2="579" y2="262" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="579" y1="262" x2="579" y2="266" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="579" y="280" font-size="12" fill="#64748b" text-anchor="middle">100</text>
+<line x1="668" y1="60" x2="668" y2="262" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="668" y1="262" x2="668" y2="266" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="668" y="280" font-size="12" fill="#64748b" text-anchor="middle">120</text>
+<line x1="757" y1="60" x2="757" y2="262" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="757" y1="262" x2="757" y2="266" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="757" y="280" font-size="12" fill="#64748b" text-anchor="middle">140</text>
+<line x1="134" y1="60" x2="134" y2="262" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="134" y1="262" x2="757" y2="262" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="445.5" y="300" font-size="12.5" fill="#334155" text-anchor="middle">메모리 (GB)</text>
+<text x="120" y="87" font-size="13.5" fill="#0f172a" text-anchor="end" font-weight="600">추론</text>
+<text x="120" y="104" font-size="12" fill="#64748b" text-anchor="end">16.06 GB</text>
+<rect x="134" y="68" width="71.47" height="44" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="169.73" y="87" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="600">가중치</text>
+<text x="169.73" y="103" font-size="12" fill="#334155" text-anchor="middle">16.06</text>
+<rect x="206.97" y="68" width="96" height="44" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<path d="M206.97,68.7 L302.97,68.7" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M206.97,111.3 L302.97,111.3" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="218.97" y="94.5" font-size="12.5" fill="#64748b" font-weight="600">KV 캐시</text>
+<line x1="270.97" y1="90" x2="306.97" y2="90" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<text x="120" y="145" font-size="13.5" fill="#0f172a" text-anchor="end" font-weight="600">LoRA 학습</text>
+<text x="120" y="162" font-size="12" fill="#64748b" text-anchor="end">16.73 GB</text>
+<rect x="134" y="126" width="71.47" height="44" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="169.73" y="145" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="600">가중치</text>
+<text x="169.73" y="161" font-size="12" fill="#334155" text-anchor="middle">16.06</text>
+<rect x="209.96" y="126" width="96" height="44" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<path d="M209.96,126.7 L305.96,126.7" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M209.96,169.3 L305.96,169.3" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="221.96" y="152.5" font-size="12.5" fill="#64748b" font-weight="600">활성값</text>
+<line x1="265.46" y1="148" x2="309.96" y2="148" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<rect x="205.47" y="126" width="2.99" height="44" rx="0" fill="#ea580c" stroke="#ea580c" stroke-width="0.6"/>
+<path d="M206.96,171 L206.96,186 L218.96,186" fill="none" stroke="#ea580c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="224.96" y="190.5" font-size="12.5" fill="#ea580c" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">학습하는 작은 행렬 0.67</text>
+<text x="120" y="223" font-size="13.5" fill="#0f172a" text-anchor="end" font-weight="600">전체 학습</text>
+<text x="120" y="240" font-size="12" fill="#64748b" text-anchor="end">128.48 GB</text>
+<rect x="134" y="204" width="71.47" height="44" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="169.73" y="223" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="600">가중치</text>
+<text x="169.73" y="239" font-size="12" fill="#334155" text-anchor="middle">16.06</text>
+<rect x="205.47" y="204" width="71.47" height="44" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="241.2" y="223" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="600">기울기</text>
+<text x="241.2" y="239" font-size="12" fill="#334155" text-anchor="middle">16.06</text>
+<rect x="276.94" y="204" width="142.94" height="44" rx="0" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.4"/>
+<text x="348.41" y="223" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="600">FP32 가중치 사본</text>
+<text x="348.41" y="239" font-size="12" fill="#334155" text-anchor="middle">32.12</text>
+<rect x="419.88" y="204" width="285.88" height="44" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="562.82" y="223" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="600">Adam 상태</text>
+<text x="562.82" y="239" font-size="12" fill="#334155" text-anchor="middle">64.24</text>
+<rect x="707.25" y="204" width="96" height="44" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<path d="M707.25,204.7 L803.25,204.7" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M707.25,247.3 L803.25,247.3" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="719.25" y="230.5" font-size="12.5" fill="#64748b" font-weight="600">활성값</text>
+<line x1="762.75" y1="226" x2="807.25" y2="226" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+</svg>

@@ -1,0 +1,95 @@
+<svg width="2580" height="1386" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 462" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="460.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">트랜스포머의 층 구조</text>
+<text x="106" y="70" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">모델 전체</text>
+<text x="106" y="97" font-size="13" fill="#64748b" text-anchor="middle">토큰 번호</text>
+<line x1="106" y1="102" x2="106" y2="114" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="44" y="116" width="124" height="30" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="106" y="135.8" font-size="13.5" fill="#0f172a" text-anchor="middle">임베딩</text>
+<line x1="106" y1="147" x2="106" y2="161" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="44" y="163" width="124" height="30" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="106" y="182.8" font-size="13.5" fill="#0f172a" text-anchor="middle">층</text>
+<line x1="106" y1="194" x2="106" y2="208" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="44" y="210" width="124" height="30" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="106" y="229.8" font-size="13.5" fill="#0f172a" text-anchor="middle">층</text>
+<circle cx="106" cy="250" r="1.8" fill="#64748b" stroke="#64748b" stroke-width="0"/>
+<circle cx="106" cy="258" r="1.8" fill="#64748b" stroke="#64748b" stroke-width="0"/>
+<circle cx="106" cy="266" r="1.8" fill="#64748b" stroke="#64748b" stroke-width="0"/>
+<line x1="106" y1="273" x2="106" y2="285" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="44" y="287" width="124" height="30" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="106" y="306.8" font-size="13.5" fill="#0f172a" text-anchor="middle">층</text>
+<line x1="106" y1="318" x2="106" y2="332" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="44" y="334" width="124" height="30" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="106" y="353.8" font-size="13.5" fill="#0f172a" text-anchor="middle">정규화</text>
+<line x1="106" y1="365" x2="106" y2="379" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="44" y="381" width="124" height="30" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="106" y="400.8" font-size="13.5" fill="#0f172a" text-anchor="middle">출력 층</text>
+<line x1="106" y1="412" x2="106" y2="424" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="106" y="440" font-size="13" fill="#64748b" text-anchor="middle">어휘 점수</text>
+<path d="M168,210 L240,102" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M168,240 L240,382" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<rect x="240" y="92" width="596" height="300" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="538" y="70" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">층 하나</text>
+<line x1="242" y1="212" x2="292" y2="212" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="294" y="186" width="66" height="52" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="327" y="216.8" font-size="13.5" fill="#0f172a" text-anchor="middle">정규화</text>
+<line x1="361" y1="212" x2="376" y2="212" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="378" y="186" width="102" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="429" y="217.2" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">어텐션</text>
+<line x1="481" y1="212" x2="490" y2="212" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<line x1="517" y1="212" x2="560" y2="212" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="562" y="186" width="66" height="52" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="595" y="216.8" font-size="13.5" fill="#0f172a" text-anchor="middle">정규화</text>
+<line x1="629" y1="212" x2="644" y2="212" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="646" y="186" width="102" height="52" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="697" y="217.2" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">MLP</text>
+<line x1="749" y1="212" x2="758" y2="212" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<line x1="785" y1="212" x2="828" y2="212" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<circle cx="268" cy="212" r="3.6" fill="#16a34a" stroke="#16a34a" stroke-width="0"/>
+<path d="M268,212 V152 Q268,140 280,140 H492 Q504,140 504,152 V197" fill="none" stroke="#16a34a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="504" y1="182" x2="504" y2="199" stroke="#16a34a" stroke-width="2.6" marker-end="url(#a16a34a)"/>
+<circle cx="504" cy="212" r="12" fill="#ffffff" stroke="#16a34a" stroke-width="2.2"/>
+<line x1="498" y1="212" x2="510" y2="212" stroke="#16a34a" stroke-width="2.2"/>
+<line x1="504" y1="206" x2="504" y2="218" stroke="#16a34a" stroke-width="2.2"/>
+<text x="386" y="131" font-size="13.5" fill="#16a34a" text-anchor="middle" font-weight="600">잔차 연결</text>
+<circle cx="536" cy="212" r="3.6" fill="#16a34a" stroke="#16a34a" stroke-width="0"/>
+<path d="M536,212 V152 Q536,140 548,140 H760 Q772,140 772,152 V197" fill="none" stroke="#16a34a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="772" y1="182" x2="772" y2="199" stroke="#16a34a" stroke-width="2.6" marker-end="url(#a16a34a)"/>
+<circle cx="772" cy="212" r="12" fill="#ffffff" stroke="#16a34a" stroke-width="2.2"/>
+<line x1="766" y1="212" x2="778" y2="212" stroke="#16a34a" stroke-width="2.2"/>
+<line x1="772" y1="206" x2="772" y2="218" stroke="#16a34a" stroke-width="2.2"/>
+<text x="654" y="131" font-size="13.5" fill="#16a34a" text-anchor="middle" font-weight="600">잔차 연결</text>
+<line x1="372" y1="279.5" x2="372" y2="330" stroke="#2563eb" stroke-width="1.3" marker-end="url(#a2563eb)"/>
+<line x1="375.74" y1="278.5" x2="406.01" y2="331.07" stroke="#2563eb" stroke-width="1.3" marker-end="url(#a2563eb)"/>
+<line x1="410" y1="279.5" x2="410" y2="330" stroke="#2563eb" stroke-width="1.3" marker-end="url(#a2563eb)"/>
+<line x1="377.66" y1="276.92" x2="441.96" y2="332.75" stroke="#2563eb" stroke-width="1.3" marker-end="url(#a2563eb)"/>
+<line x1="413.74" y1="278.5" x2="444.01" y2="331.07" stroke="#2563eb" stroke-width="1.3" marker-end="url(#a2563eb)"/>
+<line x1="448" y1="279.5" x2="448" y2="330" stroke="#2563eb" stroke-width="1.3" marker-end="url(#a2563eb)"/>
+<line x1="378.49" y1="275.76" x2="479.08" y2="333.99" stroke="#2563eb" stroke-width="1.3" marker-end="url(#a2563eb)"/>
+<line x1="415.66" y1="276.92" x2="479.96" y2="332.75" stroke="#2563eb" stroke-width="1.3" marker-end="url(#a2563eb)"/>
+<line x1="451.74" y1="278.5" x2="482.01" y2="331.07" stroke="#2563eb" stroke-width="1.3" marker-end="url(#a2563eb)"/>
+<line x1="486" y1="279.5" x2="486" y2="330" stroke="#2563eb" stroke-width="1.3" marker-end="url(#a2563eb)"/>
+<circle cx="372" cy="272" r="6.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="372" cy="338" r="6.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="410" cy="272" r="6.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="410" cy="338" r="6.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="448" cy="272" r="6.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="448" cy="338" r="6.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="486" cy="272" r="6.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="486" cy="338" r="6.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.8"/>
+<text x="429" y="371" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="600">자기와 앞 위치를 섞는다</text>
+<line x1="640" y1="279.5" x2="640" y2="330" stroke="#7c3aed" stroke-width="1.3" marker-end="url(#a7c3aed)"/>
+<line x1="678" y1="279.5" x2="678" y2="330" stroke="#7c3aed" stroke-width="1.3" marker-end="url(#a7c3aed)"/>
+<line x1="716" y1="279.5" x2="716" y2="330" stroke="#7c3aed" stroke-width="1.3" marker-end="url(#a7c3aed)"/>
+<line x1="754" y1="279.5" x2="754" y2="330" stroke="#7c3aed" stroke-width="1.3" marker-end="url(#a7c3aed)"/>
+<circle cx="640" cy="272" r="6.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="640" cy="338" r="6.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="678" cy="272" r="6.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="678" cy="338" r="6.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="716" cy="272" r="6.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="716" cy="338" r="6.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="754" cy="272" r="6.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<circle cx="754" cy="338" r="6.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="697" y="371" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="600">위치마다 따로 바꾼다</text>
+</svg>

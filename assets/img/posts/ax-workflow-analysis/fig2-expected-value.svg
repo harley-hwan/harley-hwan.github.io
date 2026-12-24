@@ -1,0 +1,45 @@
+<svg width="2580" height="1338" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 446" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="adc2626" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="444.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">기대값의 출처와 시험 결과</text>
+<rect x="20" y="56" width="400" height="372" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="220" y="82" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">기대값도 AI 가 정할 때</text>
+<rect x="38" y="98" width="364" height="42" rx="9" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="220" y="124.04" font-size="14" fill="#b91c1c" text-anchor="middle" font-weight="600">AI 가 식을 잘못 이해</text>
+<line x1="124" y1="142" x2="124" y2="177" stroke="#dc2626" stroke-width="2" marker-end="url(#adc2626)"/>
+<line x1="316" y1="142" x2="316" y2="177" stroke="#dc2626" stroke-width="2" marker-end="url(#adc2626)"/>
+<rect x="38" y="180" width="172" height="42" rx="9" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="124" y="206.04" font-size="14" fill="#b91c1c" text-anchor="middle" font-weight="600">코드</text>
+<rect x="230" y="180" width="172" height="42" rx="9" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="316" y="206.04" font-size="14" fill="#b91c1c" text-anchor="middle" font-weight="600">기대값</text>
+<line x1="124" y1="224" x2="168" y2="259" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<line x1="316" y1="224" x2="272" y2="259" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<rect x="134" y="262" width="172" height="38" rx="9" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="220" y="286.04" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">비교</text>
+<line x1="220" y1="302" x2="220" y2="333" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<text x="232" y="323" font-size="13" fill="#334155">같다</text>
+<rect x="134" y="336" width="172" height="38" rx="9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="220" y="360.04" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">시험 통과</text>
+<text x="220" y="402" font-size="15" fill="#b91c1c" text-anchor="middle" font-weight="600">오류가 남는다</text>
+<rect x="440" y="56" width="400" height="372" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="640" y="82" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">기대값을 따로 계산할 때</text>
+<rect x="458" y="98" width="172" height="42" rx="9" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="544" y="124.04" font-size="14" fill="#b91c1c" text-anchor="middle" font-weight="600">AI 가 식을 잘못 이해</text>
+<rect x="650" y="98" width="172" height="42" rx="9" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="736" y="124.04" font-size="14" fill="#15803d" text-anchor="middle" font-weight="600">손계산·다른 도구</text>
+<line x1="544" y1="142" x2="544" y2="177" stroke="#dc2626" stroke-width="2" marker-end="url(#adc2626)"/>
+<line x1="736" y1="142" x2="736" y2="177" stroke="#16a34a" stroke-width="2" marker-end="url(#a16a34a)"/>
+<rect x="458" y="180" width="172" height="42" rx="9" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="544" y="206.04" font-size="14" fill="#b91c1c" text-anchor="middle" font-weight="600">코드</text>
+<rect x="650" y="180" width="172" height="42" rx="9" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="736" y="206.04" font-size="14" fill="#15803d" text-anchor="middle" font-weight="600">기대값</text>
+<line x1="544" y1="224" x2="588" y2="259" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<line x1="736" y1="224" x2="692" y2="259" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<rect x="554" y="262" width="172" height="38" rx="9" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="640" y="286.04" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">비교</text>
+<line x1="640" y1="302" x2="640" y2="333" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<text x="652" y="323" font-size="13" fill="#334155">다르다</text>
+<rect x="554" y="336" width="172" height="38" rx="9" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="640" y="360.04" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">시험 실패</text>
+<text x="640" y="402" font-size="15" fill="#15803d" text-anchor="middle" font-weight="600">오류가 드러난다</text>
+</svg>

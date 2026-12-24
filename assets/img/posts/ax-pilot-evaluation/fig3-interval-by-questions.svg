@@ -1,0 +1,47 @@
+<svg width="2580" height="996" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 332" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><clipPath id="c1"><rect x="210" y="62" width="590" height="206"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="330.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">질문 수와 정확도의 95 % 신뢰구간</text>
+<rect x="210" y="62" width="590" height="206" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="210" y1="62" x2="210" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="210" y1="268" x2="210" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="210" y="284" font-size="12" fill="#64748b" text-anchor="middle">0.6</text>
+<line x1="357.5" y1="62" x2="357.5" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="357.5" y1="268" x2="357.5" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="357.5" y="284" font-size="12" fill="#64748b" text-anchor="middle">0.7</text>
+<line x1="505" y1="62" x2="505" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="505" y1="268" x2="505" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="505" y="284" font-size="12" fill="#64748b" text-anchor="middle">0.8</text>
+<line x1="652.5" y1="62" x2="652.5" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="652.5" y1="268" x2="652.5" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="652.5" y="284" font-size="12" fill="#64748b" text-anchor="middle">0.9</text>
+<line x1="800" y1="62" x2="800" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="800" y1="268" x2="800" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="800" y="284" font-size="12" fill="#64748b" text-anchor="middle">1.0</text>
+<line x1="210" y1="268" x2="800" y2="268" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="210" y1="62" x2="210" y2="268" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="505" y="302.6" font-size="12.5" fill="#334155" text-anchor="middle">정확도</text>
+<rect x="210" y="166" width="590" height="1" rx="0" fill="#94a3b8" stroke="none" stroke-width="0"/>
+<text x="28" y="116" font-size="14" fill="#0f172a" font-weight="600">질문 50 개</text>
+<line x1="312.7" y1="92" x2="634.15" y2="92" stroke="#64748b" stroke-width="3"/>
+<line x1="312.7" y1="86" x2="312.7" y2="98" stroke="#64748b" stroke-width="2"/>
+<line x1="634.15" y1="86" x2="634.15" y2="98" stroke="#64748b" stroke-width="2"/>
+<circle cx="505" cy="92" r="6.5" fill="#64748b" stroke="#ffffff" stroke-width="1.8"/>
+<text x="194" y="96.5" font-size="13" fill="#64748b" text-anchor="end" font-weight="600">지금 모델</text>
+<line x1="413.75" y1="132" x2="697.48" y2="132" stroke="#2563eb" stroke-width="3"/>
+<line x1="413.75" y1="126" x2="413.75" y2="138" stroke="#2563eb" stroke-width="2"/>
+<line x1="697.48" y1="126" x2="697.48" y2="138" stroke="#2563eb" stroke-width="2"/>
+<circle cx="593.5" cy="132" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.8"/>
+<text x="194" y="136.5" font-size="13" fill="#2563eb" text-anchor="end" font-weight="600">새 모델</text>
+<text x="28" y="216" font-size="14" fill="#0f172a" font-weight="600">질문 200 개</text>
+<line x1="415.24" y1="192" x2="578.08" y2="192" stroke="#64748b" stroke-width="3"/>
+<line x1="415.24" y1="186" x2="415.24" y2="198" stroke="#64748b" stroke-width="2"/>
+<line x1="578.08" y1="186" x2="578.08" y2="198" stroke="#64748b" stroke-width="2"/>
+<circle cx="505" cy="192" r="6.5" fill="#64748b" stroke="#ffffff" stroke-width="1.8"/>
+<text x="194" y="196.5" font-size="13" fill="#64748b" text-anchor="end" font-weight="600">지금 모델</text>
+<line x1="512.52" y1="232" x2="654.46" y2="232" stroke="#2563eb" stroke-width="3"/>
+<line x1="512.52" y1="226" x2="512.52" y2="238" stroke="#2563eb" stroke-width="2"/>
+<line x1="654.46" y1="226" x2="654.46" y2="238" stroke="#2563eb" stroke-width="2"/>
+<circle cx="593.5" cy="232" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.8"/>
+<text x="194" y="236.5" font-size="13" fill="#2563eb" text-anchor="end" font-weight="600">새 모델</text>
+</svg>

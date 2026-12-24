@@ -1,0 +1,51 @@
+<svg width="2580" height="1116" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 372" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="a94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="370.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">보통 디코드와 투기적 디코딩</text>
+<text x="30" y="104" font-size="13.5" fill="#0f172a" font-weight="600">보통 디코드</text>
+<rect x="151" y="78" width="208" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="255" y="104" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="600">본 모델</text>
+<rect x="333" y="128" width="26" height="26" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="346" y="146" font-size="13.5" fill="#16a34a" text-anchor="middle" font-weight="600">1</text>
+<rect x="361" y="78" width="208" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="465" y="104" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="600">본 모델</text>
+<rect x="543" y="128" width="26" height="26" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="556" y="146" font-size="13.5" fill="#16a34a" text-anchor="middle" font-weight="600">2</text>
+<rect x="571" y="78" width="208" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="675" y="104" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="600">본 모델</text>
+<rect x="753" y="128" width="26" height="26" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="766" y="146" font-size="13.5" fill="#16a34a" text-anchor="middle" font-weight="600">3</text>
+<text x="30" y="212" font-size="13.5" fill="#0f172a" font-weight="600">투기적 디코딩</text>
+<rect x="151" y="186" width="40" height="42" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="171" y="212" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="600">1</text>
+<rect x="193" y="186" width="40" height="42" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="213" y="212" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="600">2</text>
+<rect x="235" y="186" width="40" height="42" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="255" y="212" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="600">3</text>
+<rect x="277" y="186" width="40" height="42" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="297" y="212" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="600">4</text>
+<text x="234" y="177" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">초안 모델</text>
+<rect x="319" y="186" width="208" height="42" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="423" y="212" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="600">본 모델: 한 번에 검사</text>
+<line x1="528" y1="172" x2="528" y2="238" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4"/>
+<line x1="780" y1="162" x2="780" y2="238" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4"/>
+<line x1="532" y1="207" x2="776" y2="207" stroke="#16a34a" stroke-width="2" marker-end="url(#a16a34a)" marker-start="url(#a16a34a)"/>
+<text x="654" y="198" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">줄어든 시간</text>
+<text x="320" y="266" font-size="13" fill="#0f172a" font-weight="600">검사 결과</text>
+<rect x="395" y="248" width="26" height="26" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="408" y="266" font-size="13.5" fill="#16a34a" text-anchor="middle" font-weight="600">1</text>
+<rect x="429" y="248" width="26" height="26" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="442" y="266" font-size="13.5" fill="#16a34a" text-anchor="middle" font-weight="600">2</text>
+<rect x="463" y="248" width="26" height="26" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+<text x="476" y="266" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="600">3</text>
+<rect x="497" y="248" width="26" height="26" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="510" y="266" font-size="13.5" fill="#64748b" text-anchor="middle" font-weight="600">4</text>
+<line x1="150" y1="300" x2="792" y2="300" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#a94a3b8)"/>
+<text x="790" y="318" font-size="12.5" fill="#64748b" text-anchor="end">시간</text>
+<rect x="196" y="339" width="16" height="14" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<text x="219" y="350" font-size="12.5" fill="#334155">받아들인 토큰</text>
+<rect x="324.5" y="339" width="16" height="14" rx="3" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+<text x="347.5" y="350" font-size="12.5" fill="#334155">거절, 다시 뽑음</text>
+<rect x="460.25" y="339" width="16" height="14" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="483.25" y="350" font-size="12.5" fill="#334155">버림</text>
+</svg>

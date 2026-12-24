@@ -1,0 +1,144 @@
+<svg width="2580" height="1452" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 484" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="482.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">권한을 거르는 위치</text>
+<rect x="20" y="54" width="820" height="182" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="38" y="80" font-size="14.5" fill="#b91c1c" font-weight="600">답을 만들 때 거른다</text>
+<text x="86" y="114" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="600">질문한 사람</text>
+<text x="261" y="114" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="600">색인</text>
+<rect x="184" y="123" width="154" height="98" rx="9" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="523" y="114" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="600">모델 입력</text>
+<rect x="446" y="123" width="154" height="98" rx="9" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="764" y="114" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="600">답</text>
+<rect x="708" y="123" width="112" height="98" rx="9" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="86" cy="157" r="13" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M62,202.0 C62,170.0 110,170.0 110,202.0 Z" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="118" y1="172" x2="182" y2="172" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<path d="M206,130 H228 L236,138 V168 H206 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M228,130 V138 H236" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="212" y1="145.2" x2="225.64" y2="145.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="212" y1="152.04" x2="225.64" y2="152.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="212" y1="158.88" x2="221.24" y2="158.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<path d="M246,130 H268 L276,138 V168 H246 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M268,130 V138 H276" fill="none" stroke="#64748b" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M256.5,151.0 V147.5 A4.5,4.5 0 0 1 265.5,147.5 V151.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="254" y="151" width="14" height="10.5" rx="2" fill="#475569" stroke="none" stroke-width="0"/>
+<path d="M286,130 H308 L316,138 V168 H286 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308,130 V138 H316" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="292" y1="145.2" x2="305.64" y2="145.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="292" y1="152.04" x2="305.64" y2="152.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="292" y1="158.88" x2="301.24" y2="158.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<path d="M206,175 H228 L236,183 V213 H206 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M228,175 V183 H236" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="212" y1="190.2" x2="225.64" y2="190.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="212" y1="197.04" x2="225.64" y2="197.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="212" y1="203.88" x2="221.24" y2="203.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<path d="M246,175 H268 L276,183 V213 H246 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M268,175 V183 H276" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="252" y1="190.2" x2="265.64" y2="190.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="252" y1="197.04" x2="265.64" y2="197.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="252" y1="203.88" x2="261.24" y2="203.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<path d="M286,175 H308 L316,183 V213 H286 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308,175 V183 H316" fill="none" stroke="#64748b" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M296.5,196.0 V192.5 A4.5,4.5 0 0 1 305.5,192.5 V196.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="294" y="196" width="14" height="10.5" rx="2" fill="#475569" stroke="none" stroke-width="0"/>
+<path d="M464,153.0 H486 L494,161.0 V191.0 H464 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M486,153.0 V161.0 H494" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="470" y1="168.2" x2="483.64" y2="168.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="470" y1="175.04" x2="483.64" y2="175.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="470" y1="181.88" x2="479.24" y2="181.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<rect x="502" y="147" width="42" height="50" rx="7" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<path d="M508,153.0 H530 L538,161.0 V191.0 H508 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M530,153.0 V161.0 H538" fill="none" stroke="#64748b" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M518.5,174.0 V170.5 A4.5,4.5 0 0 1 527.5,170.5 V174.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="516" y="174" width="14" height="10.5" rx="2" fill="#475569" stroke="none" stroke-width="0"/>
+<path d="M552,153.0 H574 L582,161.0 V191.0 H552 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M574,153.0 V161.0 H582" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="558" y1="168.2" x2="571.64" y2="168.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="558" y1="175.04" x2="571.64" y2="175.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="558" y1="181.88" x2="567.24" y2="181.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="726" y1="151" x2="802" y2="151" stroke="#cbd5e1" stroke-width="5"/>
+<line x1="726" y1="165" x2="802" y2="165" stroke="#cbd5e1" stroke-width="5"/>
+<line x1="726" y1="179" x2="802" y2="179" stroke="#cbd5e1" stroke-width="5"/>
+<line x1="726" y1="193" x2="771.6" y2="193" stroke="#cbd5e1" stroke-width="5"/>
+<line x1="340" y1="172" x2="444" y2="172" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<line x1="602" y1="172" x2="648" y2="172" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<line x1="660" y1="172" x2="706" y2="172" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<rect x="650" y="127" width="8" height="90" rx="3" fill="#16a34a" stroke="none" stroke-width="0"/>
+<text x="654" y="114" font-size="13" fill="#15803d" text-anchor="middle" font-weight="600">권한 확인</text>
+<rect x="20" y="247" width="820" height="182" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="38" y="273" font-size="14.5" fill="#15803d" font-weight="600">검색할 때 거른다</text>
+<text x="86" y="307" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="600">질문한 사람</text>
+<text x="261" y="307" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="600">색인</text>
+<rect x="184" y="316" width="154" height="98" rx="9" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="523" y="307" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="600">모델 입력</text>
+<rect x="446" y="316" width="154" height="98" rx="9" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="764" y="307" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="600">답</text>
+<rect x="708" y="316" width="112" height="98" rx="9" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="86" cy="350" r="13" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<path d="M62,395.0 C62,363.0 110,363.0 110,395.0 Z" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="118" y1="365" x2="182" y2="365" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<path d="M206,323 H228 L236,331 V361 H206 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M228,323 V331 H236" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="212" y1="338.2" x2="225.64" y2="338.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="212" y1="345.04" x2="225.64" y2="345.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="212" y1="351.88" x2="221.24" y2="351.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<path d="M246,323 H268 L276,331 V361 H246 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M268,323 V331 H276" fill="none" stroke="#64748b" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M256.5,344.0 V340.5 A4.5,4.5 0 0 1 265.5,340.5 V344.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="254" y="344" width="14" height="10.5" rx="2" fill="#475569" stroke="none" stroke-width="0"/>
+<path d="M286,323 H308 L316,331 V361 H286 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308,323 V331 H316" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="292" y1="338.2" x2="305.64" y2="338.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="292" y1="345.04" x2="305.64" y2="345.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="292" y1="351.88" x2="301.24" y2="351.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<path d="M206,368 H228 L236,376 V406 H206 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M228,368 V376 H236" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="212" y1="383.2" x2="225.64" y2="383.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="212" y1="390.04" x2="225.64" y2="390.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="212" y1="396.88" x2="221.24" y2="396.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<path d="M246,368 H268 L276,376 V406 H246 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M268,368 V376 H276" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="252" y1="383.2" x2="265.64" y2="383.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="252" y1="390.04" x2="265.64" y2="390.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="252" y1="396.88" x2="261.24" y2="396.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<path d="M286,368 H308 L316,376 V406 H286 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308,368 V376 H316" fill="none" stroke="#64748b" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M296.5,389.0 V385.5 A4.5,4.5 0 0 1 305.5,385.5 V389.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="294" y="389" width="14" height="10.5" rx="2" fill="#475569" stroke="none" stroke-width="0"/>
+<path d="M464,346.0 H486 L494,354.0 V384.0 H464 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M486,346.0 V354.0 H494" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="470" y1="361.2" x2="483.64" y2="361.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="470" y1="368.04" x2="483.64" y2="368.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="470" y1="374.88" x2="479.24" y2="374.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<path d="M508,346.0 H530 L538,354.0 V384.0 H508 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M530,346.0 V354.0 H538" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="514" y1="361.2" x2="527.64" y2="361.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="514" y1="368.04" x2="527.64" y2="368.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="514" y1="374.88" x2="523.24" y2="374.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<path d="M552,346.0 H574 L582,354.0 V384.0 H552 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M574,346.0 V354.0 H582" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="558" y1="361.2" x2="571.64" y2="361.2" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="558" y1="368.04" x2="571.64" y2="368.04" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="558" y1="374.88" x2="567.24" y2="374.88" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="726" y1="344" x2="802" y2="344" stroke="#cbd5e1" stroke-width="5"/>
+<line x1="726" y1="358" x2="802" y2="358" stroke="#cbd5e1" stroke-width="5"/>
+<line x1="726" y1="372" x2="802" y2="372" stroke="#cbd5e1" stroke-width="5"/>
+<line x1="726" y1="386" x2="771.6" y2="386" stroke="#cbd5e1" stroke-width="5"/>
+<line x1="340" y1="365" x2="386" y2="365" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<line x1="398" y1="365" x2="444" y2="365" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<rect x="388" y="320" width="8" height="90" rx="3" fill="#16a34a" stroke="none" stroke-width="0"/>
+<text x="392" y="307" font-size="13" fill="#15803d" text-anchor="middle" font-weight="600">권한 확인</text>
+<line x1="602" y1="365" x2="706" y2="365" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<path d="M262,442 H278 L286,450 V472 H262 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M278,442 V450 H286" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="268" y1="454" x2="277.92" y2="454" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="268" y1="459.4" x2="277.92" y2="459.4" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<line x1="268" y1="464.8" x2="274.72" y2="464.8" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.7"/>
+<text x="294" y="461" font-size="13" fill="#334155">볼 수 있는 문서</text>
+<path d="M462,442 H478 L486,450 V472 H462 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M478,442 V450 H486" fill="none" stroke="#64748b" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M469.5,459.0 V455.5 A4.5,4.5 0 0 1 478.5,455.5 V459.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="467" y="459" width="14" height="10.5" rx="2" fill="#475569" stroke="none" stroke-width="0"/>
+<text x="494" y="461" font-size="13" fill="#334155">권한 없는 문서</text>
+</svg>

@@ -1,0 +1,133 @@
+<svg width="2580" height="1368" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 456" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="454.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">앞 문맥을 들고 있는 방식</text>
+<text x="404" y="62" font-size="12.5" fill="#64748b" text-anchor="middle">앞 단어</text>
+<rect x="180" y="72" width="68" height="28" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="214" y="90.5" font-size="12.5" fill="#0f172a" text-anchor="middle">레이다가</text>
+<rect x="256" y="72" width="68" height="28" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="290" y="90.5" font-size="12.5" fill="#0f172a" text-anchor="middle">표적의</text>
+<rect x="332" y="72" width="68" height="28" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="366" y="90.5" font-size="12.5" fill="#0f172a" text-anchor="middle">거리와</text>
+<rect x="408" y="72" width="68" height="28" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="442" y="90.5" font-size="12.5" fill="#0f172a" text-anchor="middle">속도를</text>
+<rect x="484" y="72" width="68" height="28" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="518" y="90.5" font-size="12.5" fill="#0f172a" text-anchor="middle">같은</text>
+<rect x="560" y="72" width="68" height="28" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="594" y="90.5" font-size="12.5" fill="#0f172a" text-anchor="middle">빔으로</text>
+<line x1="24" y1="112" x2="836" y2="112" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="28" y="151" font-size="14" fill="#0f172a" font-weight="600">n-gram</text>
+<line x1="24" y1="182" x2="836" y2="182" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="28" y="223" font-size="14" fill="#0f172a" font-weight="600">신경망 언어 모델</text>
+<line x1="24" y1="254" x2="836" y2="254" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="28" y="295" font-size="14" fill="#0f172a" font-weight="600">RNN</text>
+<line x1="24" y1="326" x2="836" y2="326" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="28" y="407" font-size="14" fill="#0f172a" font-weight="600">트랜스포머</text>
+<rect x="183" y="133" width="62" height="26" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="259" y="133" width="62" height="26" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="335" y="133" width="62" height="26" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="411" y="133" width="62" height="26" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="487" y="133" width="62" height="26" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="518" y="150.5" font-size="12.5" fill="#0f172a" text-anchor="middle">같은</text>
+<rect x="563" y="133" width="62" height="26" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="594" y="150.5" font-size="12.5" fill="#0f172a" text-anchor="middle">빔으로</text>
+<line x1="627" y1="146" x2="641" y2="146" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="643" y="130" width="70" height="32" rx="8" fill="#f8fafc" stroke="#2563eb" stroke-width="1.5"/>
+<text x="678" y="150.5" font-size="12.5" fill="#0f172a" text-anchor="middle">횟수 표</text>
+<line x1="715" y1="146" x2="748" y2="146" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="750" y="130" width="80" height="32" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="790" y="150.5" font-size="12.5" fill="#0f172a" text-anchor="middle">다음 단어</text>
+<rect x="207" y="200" width="14" height="36" rx="0" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="283" y="200" width="14" height="36" rx="0" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="359" y="200" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="359" y="209" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="359" y="218" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="359" y="227" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="435" y="200" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="435" y="209" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="435" y="218" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="435" y="227" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="511" y="200" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="511" y="209" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="511" y="218" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="511" y="227" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="587" y="200" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="587" y="209" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="587" y="218" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="587" y="227" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<path d="M366,240 V246 H638" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="442" y1="240" x2="442" y2="246" stroke="#2563eb" stroke-width="1.4"/>
+<line x1="518" y1="240" x2="518" y2="246" stroke="#2563eb" stroke-width="1.4"/>
+<line x1="594" y1="240" x2="594" y2="246" stroke="#2563eb" stroke-width="1.4"/>
+<path d="M638,246 V218 H646" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a2563eb)"/>
+<rect x="650" y="200" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="650" y="209" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="650" y="218" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="650" y="227" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="664" y="200" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="664" y="209" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="664" y="218" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="664" y="227" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="678" y="200" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="678" y="209" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="678" y="218" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="678" y="227" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="692" y="200" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="692" y="209" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="692" y="218" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="692" y="227" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<line x1="709" y1="218" x2="748" y2="218" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="750" y="202" width="80" height="32" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="790" y="222.5" font-size="12.5" fill="#0f172a" text-anchor="middle">다음 단어</text>
+<circle cx="214" cy="290" r="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="224" y1="290" x2="280" y2="290" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<circle cx="290" cy="290" r="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="300" y1="290" x2="356" y2="290" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<circle cx="366" cy="290" r="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="376" y1="290" x2="432" y2="290" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<circle cx="442" cy="290" r="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="452" y1="290" x2="508" y2="290" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<circle cx="518" cy="290" r="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="528" y1="290" x2="584" y2="290" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<circle cx="594" cy="290" r="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="604" y1="290" x2="668" y2="290" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="671" y="272" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="671" y="281" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="671" y="290" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="671" y="299" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<line x1="688" y1="290" x2="748" y2="290" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="750" y="274" width="80" height="32" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="790" y="294.5" font-size="12.5" fill="#0f172a" text-anchor="middle">다음 단어</text>
+<path d="M214,392 V354 Q214,346 222,346 H752" fill="none" stroke="#ea580c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,392 V360 Q290,352 298,352 H752" fill="none" stroke="#ea580c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M366,392 V368 Q366,360 374,360 H752" fill="none" stroke="#ea580c" stroke-width="4.94" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M442,392 V377 Q442,369 450,369 H752" fill="none" stroke="#ea580c" stroke-width="3.38" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M518,392 V385 Q518,377 526,377 H752" fill="none" stroke="#ea580c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M594,392 V392 Q594,384 602,384 H752" fill="none" stroke="#ea580c" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="207" y="394" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="207" y="403" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="207" y="412" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="207" y="421" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="283" y="394" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="283" y="403" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="283" y="412" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="283" y="421" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="359" y="394" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="359" y="403" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="359" y="412" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="359" y="421" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="435" y="394" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="435" y="403" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="435" y="412" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="435" y="421" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="511" y="394" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="511" y="403" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="511" y="412" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="511" y="421" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="587" y="394" width="14" height="9" rx="0" fill="#a4bef7" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="587" y="403" width="14" height="9" rx="0" fill="#739bf2" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="587" y="412" width="14" height="9" rx="0" fill="#bdcff9" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="587" y="421" width="14" height="9" rx="0" fill="#4a7eee" stroke="#2563eb" stroke-width="0.9"/>
+<rect x="750" y="338" width="80" height="54" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="790" y="369.5" font-size="12.5" fill="#0f172a" text-anchor="middle">다음 단어</text>
+</svg>

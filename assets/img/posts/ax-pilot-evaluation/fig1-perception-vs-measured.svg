@@ -1,0 +1,62 @@
+<svg width="2580" height="1260" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><clipPath id="c1"><rect x="250" y="78" width="560" height="268"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="418.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">AI 를 썼을 때 작업 시간의 변화</text>
+<rect x="250" y="78" width="280" height="268" rx="0" fill="#dcfce7" stroke="none" stroke-width="0" fill-opacity="0.45"/>
+<rect x="530" y="78" width="280" height="268" rx="0" fill="#fee2e2" stroke="none" stroke-width="0" fill-opacity="0.4"/>
+<line x1="250" y1="78" x2="250" y2="346" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="250" y1="346" x2="250" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="250" y="362" font-size="12" fill="#64748b" text-anchor="middle">−50</text>
+<line x1="390" y1="78" x2="390" y2="346" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="390" y1="346" x2="390" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="390" y="362" font-size="12" fill="#64748b" text-anchor="middle">−25</text>
+<line x1="530" y1="78" x2="530" y2="346" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="530" y1="346" x2="530" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="530" y="362" font-size="12" fill="#64748b" text-anchor="middle">0</text>
+<line x1="670" y1="78" x2="670" y2="346" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="670" y1="346" x2="670" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="670" y="362" font-size="12" fill="#64748b" text-anchor="middle">+25</text>
+<line x1="810" y1="78" x2="810" y2="346" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="810" y1="346" x2="810" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="810" y="362" font-size="12" fill="#64748b" text-anchor="middle">+50</text>
+<line x1="250" y1="346" x2="810" y2="346" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="250" y1="78" x2="250" y2="346" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="530" y="380.6" font-size="12.5" fill="#334155" text-anchor="middle">작업 시간의 변화 (%)</text>
+<line x1="530" y1="78" x2="530" y2="346" stroke="#0f172a" stroke-width="2"/>
+<text x="390" y="68" font-size="13.5" fill="#16a34a" text-anchor="middle" font-weight="600">빨라짐</text>
+<text x="670" y="68" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="600">느려짐</text>
+<text x="24" y="100" font-size="13.5" fill="#0f172a" font-weight="600">2025년 초의 도구</text>
+<text x="234" y="130.5" font-size="13" fill="#0f172a" text-anchor="end">시작 전 예상</text>
+<circle cx="395.6" cy="126" r="6" fill="#ffffff" stroke="#ea580c" stroke-width="2.6"/>
+<text x="395.6" y="114" font-size="12.5" fill="#ea580c" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−24</text>
+<text x="234" y="170.5" font-size="13" fill="#0f172a" text-anchor="end">끝난 뒤 체감</text>
+<circle cx="418" cy="166" r="6" fill="#ffffff" stroke="#ea580c" stroke-width="2.6"/>
+<text x="418" y="154" font-size="12.5" fill="#ea580c" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−20</text>
+<text x="234" y="210.5" font-size="13" fill="#0f172a" text-anchor="end">측정</text>
+<line x1="541.2" y1="206" x2="748.4" y2="206" stroke="#2563eb" stroke-width="3"/>
+<line x1="541.2" y1="200" x2="541.2" y2="212" stroke="#2563eb" stroke-width="2"/>
+<line x1="748.4" y1="200" x2="748.4" y2="212" stroke="#2563eb" stroke-width="2"/>
+<circle cx="636.4" cy="206" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.8"/>
+<text x="636.4" y="194" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">+19</text>
+<line x1="24" y1="232" x2="810" y2="232" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="24" y="256" font-size="13.5" fill="#0f172a" font-weight="600">2025년 8월부터 쓴 새 도구</text>
+<text x="234" y="286.5" font-size="13" fill="#0f172a" text-anchor="end">측정, 원래 참가자</text>
+<line x1="317.2" y1="282" x2="580.4" y2="282" stroke="#2563eb" stroke-width="3"/>
+<line x1="317.2" y1="276" x2="317.2" y2="288" stroke="#2563eb" stroke-width="2"/>
+<line x1="580.4" y1="276" x2="580.4" y2="288" stroke="#2563eb" stroke-width="2"/>
+<circle cx="429.2" cy="282" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.8"/>
+<text x="429.2" y="270" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−18</text>
+<text x="234" y="326.5" font-size="13" fill="#0f172a" text-anchor="end">측정, 새 참가자</text>
+<line x1="446" y1="322" x2="580.4" y2="322" stroke="#2563eb" stroke-width="3"/>
+<line x1="446" y1="316" x2="446" y2="328" stroke="#2563eb" stroke-width="2"/>
+<line x1="580.4" y1="316" x2="580.4" y2="328" stroke="#2563eb" stroke-width="2"/>
+<circle cx="507.6" cy="322" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.8"/>
+<text x="507.6" y="310" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−4</text>
+<circle cx="262" cy="401.5" r="6" fill="#ffffff" stroke="#ea580c" stroke-width="2.6"/>
+<text x="276" y="406" font-size="12.5" fill="#334155">예상하거나 느낀 값</text>
+<line x1="419" y1="401.5" x2="463" y2="401.5" stroke="#2563eb" stroke-width="3"/>
+<line x1="419" y1="396" x2="419" y2="407" stroke="#2563eb" stroke-width="2"/>
+<line x1="463" y1="396" x2="463" y2="407" stroke="#2563eb" stroke-width="2"/>
+<circle cx="441" cy="401.5" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.8"/>
+<text x="473" y="406" font-size="12.5" fill="#334155">측정값과 95 % 신뢰구간</text>
+</svg>

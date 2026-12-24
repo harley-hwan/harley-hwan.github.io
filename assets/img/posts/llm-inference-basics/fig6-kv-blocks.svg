@@ -1,0 +1,128 @@
+<svg width="2580" height="1212" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 404" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><pattern id="hA" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#2563eb" stroke-width="2" stroke-opacity="0.65"/></pattern><pattern id="hB" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#16a34a" stroke-width="2" stroke-opacity="0.65"/></pattern><pattern id="hC" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.65"/></pattern></defs>
+<rect x="0.75" y="0.75" width="858.5" height="402.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">KV 캐시를 담는 두 방식</text>
+<text x="30" y="100" font-size="13.5" fill="#0f172a" font-weight="600">최대 길이로</text>
+<text x="30" y="119" font-size="13.5" fill="#0f172a" font-weight="600">붙여서 잡기</text>
+<rect x="151.2" y="92" width="18.6" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="172.2" y="92" width="18.6" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="193.2" y="92" width="18.6" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="214.2" y="92" width="18.6" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="235.2" y="92" width="18.6" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="256.2" y="92" width="18.6" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="277.2" y="92" width="18.6" height="30" rx="3" fill="url(#hA)" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="298.2" y="92" width="18.6" height="30" rx="3" fill="url(#hA)" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="319.2" y="92" width="18.6" height="30" rx="3" fill="url(#hA)" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="340.2" y="92" width="18.6" height="30" rx="3" fill="url(#hA)" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="361.2" y="92" width="18.6" height="30" rx="3" fill="url(#hA)" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="382.2" y="92" width="18.6" height="30" rx="3" fill="url(#hA)" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="403.2" y="92" width="18.6" height="30" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+<rect x="424.2" y="92" width="18.6" height="30" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+<rect x="445.2" y="92" width="18.6" height="30" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+<rect x="466.2" y="92" width="18.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="487.2" y="92" width="18.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="508.2" y="92" width="18.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="529.2" y="92" width="18.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="550.2" y="92" width="18.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="571.2" y="92" width="18.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="592.2" y="92" width="18.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="613.2" y="92" width="18.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="634.2" y="92" width="18.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="655.2" y="92" width="18.6" height="30" rx="3" fill="url(#hB)" stroke="#16a34a" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="676.2" y="92" width="18.6" height="30" rx="3" fill="url(#hB)" stroke="#16a34a" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="697.2" y="92" width="18.6" height="30" rx="3" fill="url(#hB)" stroke="#16a34a" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="718.2" y="92" width="18.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/>
+<rect x="739.2" y="92" width="18.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/>
+<rect x="760.2" y="92" width="18.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/>
+<rect x="781.2" y="92" width="18.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/>
+<rect x="802.2" y="92" width="18.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/>
+<text x="276" y="83" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">요청 A</text>
+<text x="591" y="83" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">요청 B</text>
+<rect x="403.2" y="146" width="18.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="424.2" y="146" width="18.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="445.2" y="146" width="18.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="466.2" y="146" width="18.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="487.2" y="146" width="18.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="508.2" y="146" width="18.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="529.2" y="146" width="18.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="550.2" y="146" width="18.6" height="30" rx="3" fill="url(#hC)" stroke="#7c3aed" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="571.2" y="146" width="18.6" height="30" rx="3" fill="url(#hC)" stroke="#7c3aed" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="592.2" y="146" width="18.6" height="30" rx="3" fill="url(#hC)" stroke="#7c3aed" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="613.2" y="146" width="18.6" height="30" rx="3" fill="url(#hC)" stroke="#7c3aed" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<rect x="634.2" y="146" width="18.6" height="30" rx="3" fill="url(#hC)" stroke="#7c3aed" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+<text x="392" y="166" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="600">요청 C</text>
+<text x="664" y="166" font-size="13" fill="#dc2626" font-weight="600">들어갈 자리가 없다</text>
+<line x1="30" y1="204" x2="830" y2="204" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="30" y="254" font-size="13.5" fill="#0f172a" font-weight="600">블록 단위로</text>
+<text x="30" y="273" font-size="13.5" fill="#0f172a" font-weight="600">잡기</text>
+<rect x="151.5" y="242" width="81" height="38" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="155.2" y="246" width="17.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="173.8" y="246" width="17.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="192.4" y="246" width="17.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="211" y="246" width="17.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<text x="192" y="233" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">B</text>
+<text x="192" y="297" font-size="12" fill="#64748b" text-anchor="middle">블록 0</text>
+<rect x="235.5" y="242" width="81" height="38" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="239.2" y="246" width="17.6" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="257.8" y="246" width="17.6" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="276.4" y="246" width="17.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="295" y="246" width="17.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="276" y="233" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">A</text>
+<text x="276" y="297" font-size="12" fill="#64748b" text-anchor="middle">블록 1</text>
+<rect x="319.5" y="242" width="81" height="38" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="323.2" y="246" width="17.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="341.8" y="246" width="17.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="360.4" y="246" width="17.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="379" y="246" width="17.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="360" y="233" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">C</text>
+<text x="360" y="297" font-size="12" fill="#64748b" text-anchor="middle">블록 2</text>
+<rect x="403.5" y="242" width="81" height="38" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="407.2" y="246" width="17.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="425.8" y="246" width="17.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="444.4" y="246" width="17.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="463" y="246" width="17.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="444" y="233" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">B</text>
+<text x="444" y="297" font-size="12" fill="#64748b" text-anchor="middle">블록 3</text>
+<rect x="487.5" y="242" width="81" height="38" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="491.2" y="246" width="17.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="509.8" y="246" width="17.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="528.4" y="246" width="17.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="547" y="246" width="17.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="528" y="297" font-size="12" fill="#64748b" text-anchor="middle">블록 4</text>
+<rect x="571.5" y="242" width="81" height="38" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="575.2" y="246" width="17.6" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="593.8" y="246" width="17.6" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="612.4" y="246" width="17.6" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="631" y="246" width="17.6" height="30" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<text x="612" y="233" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">A</text>
+<text x="612" y="297" font-size="12" fill="#64748b" text-anchor="middle">블록 5</text>
+<rect x="655.5" y="242" width="81" height="38" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="659.2" y="246" width="17.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="677.8" y="246" width="17.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="696.4" y="246" width="17.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<rect x="715" y="246" width="17.6" height="30" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<text x="696" y="233" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">B</text>
+<text x="696" y="297" font-size="12" fill="#64748b" text-anchor="middle">블록 6</text>
+<rect x="739.5" y="242" width="81" height="38" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="743.2" y="246" width="17.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="761.8" y="246" width="17.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="780.4" y="246" width="17.6" height="30" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="799" y="246" width="17.6" height="30" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="780" y="233" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">C</text>
+<text x="780" y="297" font-size="12" fill="#64748b" text-anchor="middle">블록 7</text>
+<text x="154" y="334" font-size="13" fill="#0f172a" font-weight="600">블록 표</text>
+<rect x="216" y="316" width="132" height="27" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<text x="282" y="334.5" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="600">요청 A: 5, 1</text>
+<rect x="362" y="316" width="132" height="27" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+<text x="428" y="334.5" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="600">요청 B: 0, 6, 3</text>
+<rect x="508" y="316" width="132" height="27" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<text x="574" y="334.5" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">요청 C: 2, 7</text>
+<rect x="166" y="371" width="16" height="14" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<text x="189" y="382" font-size="12.5" fill="#334155">토큰이 들어 있다</text>
+<rect x="309.5" y="371" width="16" height="14" rx="3" fill="url(#hA)" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3 2.5"/>
+<text x="332.5" y="382" font-size="12.5" fill="#334155">예약만 했다</text>
+<rect x="423.5" y="371" width="16" height="14" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+<text x="446.5" y="382" font-size="12.5" fill="#334155">틈</text>
+<rect x="483" y="371" width="16" height="14" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="506" y="382" font-size="12.5" fill="#334155">비어 있다</text>
+</svg>

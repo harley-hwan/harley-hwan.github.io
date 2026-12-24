@@ -1,0 +1,116 @@
+<svg width="2580" height="1002" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 334" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<rect x="0.75" y="0.75" width="858.5" height="332.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">세 갈래의 어텐션 마스크</text>
+<text x="156" y="68" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">양방향</text>
+<text x="156" y="87" font-size="12.5" fill="#64748b" text-anchor="middle">인코더 전용 (BERT)</text>
+<rect x="82.2" y="128.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="107.2" y="128.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="132.2" y="128.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="157.2" y="128.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="182.2" y="128.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="207.2" y="128.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="82.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="107.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="132.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="157.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="182.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="207.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="82.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="107.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="132.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="157.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="182.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="207.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="82.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="107.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="132.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="157.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="182.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="207.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="82.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="107.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="132.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="157.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="182.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="207.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="82.2" y="253.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="107.2" y="253.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="132.2" y="253.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="157.2" y="253.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="182.2" y="253.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="207.2" y="253.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="156" y="120" font-size="12.5" fill="#334155" text-anchor="middle">참고하는 위치</text>
+<text x="71" y="202" font-size="12.5" fill="#334155" text-anchor="middle" transform="rotate(-90 71 202)">질의 위치</text>
+<text x="436" y="68" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">인과</text>
+<text x="436" y="87" font-size="12.5" fill="#64748b" text-anchor="middle">디코더 전용 (GPT)</text>
+<rect x="362.2" y="128.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="387.2" y="128.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="412.2" y="128.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="437.2" y="128.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="462.2" y="128.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="487.2" y="128.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="362.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="387.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="412.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="437.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="462.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="487.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="362.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="387.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="412.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="437.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="462.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="487.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="362.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="387.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="412.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="437.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="462.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="487.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="362.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="387.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="412.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="437.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="462.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="487.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="362.2" y="253.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="387.2" y="253.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="412.2" y="253.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="437.2" y="253.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="462.2" y="253.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="487.2" y="253.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="436" y="120" font-size="12.5" fill="#334155" text-anchor="middle">참고하는 위치</text>
+<text x="351" y="202" font-size="12.5" fill="#334155" text-anchor="middle" transform="rotate(-90 351 202)">질의 위치</text>
+<text x="716" y="68" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">교차</text>
+<text x="716" y="87" font-size="12.5" fill="#64748b" text-anchor="middle">인코더–디코더 (T5)</text>
+<rect x="642.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="667.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="692.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="717.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="742.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="767.2" y="153.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="642.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="667.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="692.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="717.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="742.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="767.2" y="178.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="642.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="667.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="692.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="717.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="742.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="767.2" y="203.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="642.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="667.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="692.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="717.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="742.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<rect x="767.2" y="228.2" width="22.6" height="22.6" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="716" y="145" font-size="12.5" fill="#334155" text-anchor="middle">인코더 위치</text>
+<text x="631" y="202" font-size="12.5" fill="#334155" text-anchor="middle" transform="rotate(-90 631 202)">디코더 위치</text>
+<rect x="346" y="300" width="14" height="14" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="367" y="312" font-size="12.5" fill="#334155">참고한다</text>
+<rect x="450" y="300" width="14" height="14" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="471" y="312" font-size="12.5" fill="#334155">가린다</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg width="2580" height="1308" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 436" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<rect x="0.75" y="0.75" width="858.5" height="434.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">인과 마스크가 걸린 어텐션 가중치</text>
+<text x="404" y="64" font-size="13.5" fill="#64748b" text-anchor="middle" font-weight="600">참고하는 위치 (키)</text>
+<text x="152" y="256" font-size="13.5" fill="#64748b" text-anchor="middle" font-weight="600" transform="rotate(-90 152 256)">지금 위치 (질의)</text>
+<text x="274" y="91" font-size="13" fill="#0f172a" text-anchor="middle">표적</text>
+<text x="238" y="131" font-size="13" fill="#0f172a" text-anchor="end">표적</text>
+<rect x="250" y="102" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.93"/>
+<rect x="302" y="102" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="309" y1="143" x2="343" y2="109" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="354" y="102" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="361" y1="143" x2="395" y2="109" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="406" y="102" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="413" y1="143" x2="447" y2="109" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="458" y="102" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="465" y1="143" x2="499" y2="109" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="510" y="102" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="517" y1="143" x2="551" y2="109" stroke="#cbd5e1" stroke-width="1"/>
+<text x="326" y="91" font-size="13" fill="#0f172a" text-anchor="middle">속도</text>
+<text x="238" y="183" font-size="13" fill="#0f172a" text-anchor="end">속도</text>
+<rect x="250" y="154" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.8"/>
+<rect x="302" y="154" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.21"/>
+<rect x="354" y="154" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="361" y1="195" x2="395" y2="161" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="406" y="154" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="413" y1="195" x2="447" y2="161" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="458" y="154" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="465" y1="195" x2="499" y2="161" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="510" y="154" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="517" y1="195" x2="551" y2="161" stroke="#cbd5e1" stroke-width="1"/>
+<text x="378" y="91" font-size="13" fill="#0f172a" text-anchor="middle">는</text>
+<text x="238" y="235" font-size="13" fill="#0f172a" text-anchor="end">는</text>
+<rect x="250" y="206" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.332"/>
+<rect x="302" y="206" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.195"/>
+<rect x="354" y="206" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.563"/>
+<rect x="406" y="206" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="413" y1="247" x2="447" y2="213" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="458" y="206" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="465" y1="247" x2="499" y2="213" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="510" y="206" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="517" y1="247" x2="551" y2="213" stroke="#cbd5e1" stroke-width="1"/>
+<text x="430" y="91" font-size="13" fill="#0f172a" text-anchor="middle">도플러</text>
+<text x="238" y="287" font-size="13" fill="#0f172a" text-anchor="end">도플러</text>
+<rect x="250" y="258" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.356"/>
+<rect x="302" y="258" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.45"/>
+<rect x="354" y="258" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.128"/>
+<rect x="406" y="258" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.236"/>
+<rect x="458" y="258" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="465" y1="299" x2="499" y2="265" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="510" y="258" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="517" y1="299" x2="551" y2="265" stroke="#cbd5e1" stroke-width="1"/>
+<text x="482" y="91" font-size="13" fill="#0f172a" text-anchor="middle">로</text>
+<text x="238" y="339" font-size="13" fill="#0f172a" text-anchor="end">로</text>
+<rect x="250" y="310" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.257"/>
+<rect x="302" y="310" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.144"/>
+<rect x="354" y="310" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.256"/>
+<rect x="406" y="310" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.207"/>
+<rect x="458" y="310" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.387"/>
+<rect x="510" y="310" width="48" height="48" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="517" y1="351" x2="551" y2="317" stroke="#cbd5e1" stroke-width="1"/>
+<text x="534" y="91" font-size="13" fill="#0f172a" text-anchor="middle">잰다</text>
+<text x="238" y="391" font-size="13" fill="#0f172a" text-anchor="end">잰다</text>
+<rect x="250" y="362" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.16"/>
+<rect x="302" y="362" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.237"/>
+<rect x="354" y="362" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.233"/>
+<rect x="406" y="362" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.219"/>
+<rect x="458" y="362" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.366"/>
+<rect x="510" y="362" width="48" height="48" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="0.9" fill-opacity="0.115"/>
+<rect x="247" y="255" width="314" height="54" rx="6" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<text x="582" y="278" font-size="14" fill="#ea580c" font-weight="600">'도플러' 는 자기까지</text>
+<text x="582" y="297.6" font-size="14" fill="#ea580c" font-weight="600">네 칸만 섞는다</text>
+<rect x="582" y="105" width="22" height="16" rx="0" fill="#2563eb" stroke="none" stroke-width="0" fill-opacity="0.08"/>
+<rect x="604" y="105" width="22" height="16" rx="0" fill="#2563eb" stroke="none" stroke-width="0" fill-opacity="0.2925"/>
+<rect x="626" y="105" width="22" height="16" rx="0" fill="#2563eb" stroke="none" stroke-width="0" fill-opacity="0.505"/>
+<rect x="648" y="105" width="22" height="16" rx="0" fill="#2563eb" stroke="none" stroke-width="0" fill-opacity="0.7174999999999999"/>
+<rect x="670" y="105" width="22" height="16" rx="0" fill="#2563eb" stroke="none" stroke-width="0" fill-opacity="0.9299999999999999"/>
+<rect x="582" y="105" width="110" height="16" rx="2" fill="none" stroke="#2563eb" stroke-width="0.9"/>
+<text x="582" y="138" font-size="12.5" fill="#334155">적게</text>
+<text x="692" y="138" font-size="12.5" fill="#334155" text-anchor="middle">많이 참고</text>
+<rect x="582" y="159" width="18" height="18" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="586" y1="173" x2="596" y2="163" stroke="#94a3b8" stroke-width="1"/>
+<text x="608" y="173" font-size="12.5" fill="#334155">마스크로 가린 위치</text>
+</svg>

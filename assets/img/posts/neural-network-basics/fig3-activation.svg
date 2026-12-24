@@ -1,0 +1,117 @@
+<svg width="2580" height="978" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 326" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><clipPath id="c1"><rect x="58" y="84" width="206" height="184"/></clipPath><clipPath id="c2"><rect x="338" y="84" width="206" height="184"/></clipPath><clipPath id="c3"><rect x="618" y="84" width="206" height="184"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="324.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">활성화 함수의 모양과 미분</text>
+<rect x="58" y="84" width="206" height="184" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="58" y1="84" x2="58" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="58" y1="268" x2="58" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="58" y="284" font-size="12" fill="#64748b" text-anchor="middle">−4</text>
+<line x1="109.5" y1="84" x2="109.5" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="109.5" y1="268" x2="109.5" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="109.5" y="284" font-size="12" fill="#64748b" text-anchor="middle">−2</text>
+<line x1="161" y1="84" x2="161" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="161" y1="268" x2="161" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="161" y="284" font-size="12" fill="#64748b" text-anchor="middle">0</text>
+<line x1="212.5" y1="84" x2="212.5" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="212.5" y1="268" x2="212.5" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="212.5" y="284" font-size="12" fill="#64748b" text-anchor="middle">2</text>
+<line x1="264" y1="84" x2="264" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="264" y1="268" x2="264" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="264" y="284" font-size="12" fill="#64748b" text-anchor="middle">4</text>
+<line x1="58" y1="252.67" x2="264" y2="252.67" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="54" y1="252.67" x2="58" y2="252.67" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="50" y="256.87" font-size="12" fill="#64748b" text-anchor="end">−1</text>
+<line x1="58" y1="176" x2="264" y2="176" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="54" y1="176" x2="58" y2="176" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="50" y="180.2" font-size="12" fill="#64748b" text-anchor="end">0</text>
+<line x1="58" y1="99.33" x2="264" y2="99.33" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="54" y1="99.33" x2="58" y2="99.33" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="50" y="103.53" font-size="12" fill="#64748b" text-anchor="end">1</text>
+<line x1="58" y1="268" x2="264" y2="268" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="58" y1="84" x2="58" y2="268" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="161" y="302.6" font-size="12.5" fill="#334155" text-anchor="middle">z</text>
+<text x="161" y="74" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">sigmoid 와 tanh</text>
+<rect x="338" y="84" width="206" height="184" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="338" y1="84" x2="338" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="338" y1="268" x2="338" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="338" y="284" font-size="12" fill="#64748b" text-anchor="middle">−4</text>
+<line x1="389.5" y1="84" x2="389.5" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="389.5" y1="268" x2="389.5" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="389.5" y="284" font-size="12" fill="#64748b" text-anchor="middle">−2</text>
+<line x1="441" y1="84" x2="441" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="441" y1="268" x2="441" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="441" y="284" font-size="12" fill="#64748b" text-anchor="middle">0</text>
+<line x1="492.5" y1="84" x2="492.5" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="492.5" y1="268" x2="492.5" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="492.5" y="284" font-size="12" fill="#64748b" text-anchor="middle">2</text>
+<line x1="544" y1="84" x2="544" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="544" y1="268" x2="544" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="544" y="284" font-size="12" fill="#64748b" text-anchor="middle">4</text>
+<line x1="338" y1="241.71" x2="544" y2="241.71" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="334" y1="241.71" x2="338" y2="241.71" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="330" y="245.91" font-size="12" fill="#64748b" text-anchor="end">0</text>
+<line x1="338" y1="189.14" x2="544" y2="189.14" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="334" y1="189.14" x2="338" y2="189.14" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="330" y="193.34" font-size="12" fill="#64748b" text-anchor="end">1</text>
+<line x1="338" y1="136.57" x2="544" y2="136.57" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="334" y1="136.57" x2="338" y2="136.57" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="330" y="140.77" font-size="12" fill="#64748b" text-anchor="end">2</text>
+<line x1="338" y1="84" x2="544" y2="84" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="334" y1="84" x2="338" y2="84" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="330" y="88.2" font-size="12" fill="#64748b" text-anchor="end">3</text>
+<line x1="338" y1="268" x2="544" y2="268" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="338" y1="84" x2="338" y2="268" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="441" y="302.6" font-size="12.5" fill="#334155" text-anchor="middle">z</text>
+<text x="441" y="74" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">ReLU, GELU, SiLU</text>
+<rect x="618" y="84" width="206" height="184" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="618" y1="84" x2="618" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="618" y1="268" x2="618" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="618" y="284" font-size="12" fill="#64748b" text-anchor="middle">−4</text>
+<line x1="669.5" y1="84" x2="669.5" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="669.5" y1="268" x2="669.5" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="669.5" y="284" font-size="12" fill="#64748b" text-anchor="middle">−2</text>
+<line x1="721" y1="84" x2="721" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="721" y1="268" x2="721" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="721" y="284" font-size="12" fill="#64748b" text-anchor="middle">0</text>
+<line x1="772.5" y1="84" x2="772.5" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="772.5" y1="268" x2="772.5" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="772.5" y="284" font-size="12" fill="#64748b" text-anchor="middle">2</text>
+<line x1="824" y1="84" x2="824" y2="268" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="824" y1="268" x2="824" y2="272" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="824" y="284" font-size="12" fill="#64748b" text-anchor="middle">4</text>
+<line x1="618" y1="252.67" x2="824" y2="252.67" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="614" y1="252.67" x2="618" y2="252.67" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="610" y="256.87" font-size="12" fill="#64748b" text-anchor="end">0</text>
+<line x1="618" y1="176" x2="824" y2="176" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="614" y1="176" x2="618" y2="176" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="610" y="180.2" font-size="12" fill="#64748b" text-anchor="end">0.5</text>
+<line x1="618" y1="99.33" x2="824" y2="99.33" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="614" y1="99.33" x2="618" y2="99.33" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="610" y="103.53" font-size="12" fill="#64748b" text-anchor="end">1</text>
+<line x1="618" y1="268" x2="824" y2="268" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="618" y1="84" x2="618" y2="268" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="721" y="302.6" font-size="12.5" fill="#334155" text-anchor="middle">z</text>
+<text x="721" y="74" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">미분</text>
+<line x1="58" y1="176" x2="264" y2="176" stroke="#94a3b8" stroke-width="1.3"/>
+<line x1="338" y1="241.71" x2="544" y2="241.71" stroke="#94a3b8" stroke-width="1.3"/>
+<line x1="618" y1="252.67" x2="824" y2="252.67" stroke="#94a3b8" stroke-width="1.3"/>
+<path d="M58,174.62 L69.59,173.86 L81.17,172.7 L92.76,170.94 L104.35,168.35 L114.65,165.12 L124.95,160.83 L135.25,155.38 L144.26,149.7 L153.27,143.37 L162.29,136.71 L171.3,130.1 L180.31,123.93 L189.32,118.48 L199.62,113.32 L209.92,109.31 L220.22,106.32 L231.81,103.94 L243.4,102.34 L254.99,101.28 L264,100.71" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<path d="M58,252.62 L69.59,252.54 L81.17,252.36 L92.76,251.91 L104.35,250.81 L110.79,249.62 L115.94,248.17 L119.8,246.66 L123.66,244.67 L126.24,243.01 L128.81,241.04 L131.39,238.69 L133.96,235.94 L136.54,232.72 L139.11,228.98 L141.69,224.69 L144.26,219.83 L146.84,214.37 L150.7,205.13 L154.56,194.78 L158.42,183.64 L161,176 L163.57,168.36 L167.44,157.22 L171.3,146.87 L175.16,137.63 L177.74,132.17 L180.31,127.31 L182.89,123.02 L185.46,119.28 L188.04,116.06 L190.61,113.31 L193.19,110.96 L195.76,108.99 L199.62,106.61 L203.49,104.79 L208.64,103.03 L215.07,101.6 L226.66,100.26 L238.25,99.71 L249.84,99.49 L261.42,99.4 L264,99.38" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<text x="63.15" y="162.97" font-size="13" fill="#2563eb" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">sigmoid</text>
+<text x="63.15" y="239.63" font-size="13" fill="#16a34a" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">tanh</text>
+<path d="M338,241.71 L349.59,241.71 L361.17,241.71 L372.76,241.71 L384.35,241.71 L395.94,241.71 L407.52,241.71 L419.11,241.71 L430.7,241.71 L441,241.71 L446.15,231.2 L451.3,220.69 L456.45,210.17 L461.6,199.66 L466.75,189.14 L471.9,178.63 L477.05,168.11 L482.2,157.6 L487.35,147.09 L492.5,136.57 L497.65,126.06 L502.8,115.54 L507.95,105.03 L513.1,94.51 L518.25,84 L523.4,73.49 L528.55,62.97 L533.7,52.46 L538.85,41.94 L544,31.43" fill="none" stroke="#cbd5e1" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c2)"/>
+<path d="M338,241.72 L349.59,241.75 L361.17,241.87 L372.76,242.27 L384.35,243.32 L395.94,245.4 L407.52,248.33 L415.25,250.06 L419.11,250.55 L422.97,250.62 L425.55,250.37 L428.12,249.82 L430.7,248.96 L433.27,247.74 L435.85,246.14 L438.42,244.13 L441,241.71 L443.57,238.88 L446.15,235.62 L450.01,230 L453.87,223.54 L459.02,213.82 L464.17,203.11 L468.04,194.62 L471.9,185.89 L475.76,177.02 L479.62,168.13 L483.49,159.26 L487.35,150.49 L491.21,141.82 L495.07,133.29 L498.94,124.87 L502.8,116.58 L506.66,108.38 L511.81,97.57 L516.96,86.87 L522.11,76.25 L527.26,65.67 L532.41,55.12 L537.56,44.59 L542.71,34.07 L544,31.44" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c2)"/>
+<path d="M338,245.5 L349.59,246.93 L361.17,248.74 L372.76,250.91 L384.35,253.25 L395.94,255.33 L404.95,256.27 L411.39,256.25 L416.54,255.64 L420.4,254.75 L424.26,253.43 L428.12,251.64 L431.99,249.32 L435.85,246.45 L439.71,243 L443.57,238.95 L447.44,234.33 L452.59,227.27 L457.74,219.26 L462.89,210.41 L468.04,200.82 L473.19,190.63 L478.34,179.97 L482.2,171.73 L486.06,163.33 L489.92,154.82 L493.79,146.23 L497.65,137.59 L501.51,128.93 L505.37,120.26 L509.24,111.59 L513.1,102.95 L516.96,94.34 L520.82,85.77 L524.69,77.23 L528.55,68.74 L532.41,60.3 L536.27,51.89 L540.14,43.53 L544,35.21" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c2)"/>
+<line x1="352" y1="103.5" x2="376" y2="103.5" stroke="#cbd5e1" stroke-width="7"/>
+<text x="384" y="108" font-size="13" fill="#64748b" font-weight="600">ReLU</text>
+<line x1="352" y1="124.5" x2="376" y2="124.5" stroke="#ea580c" stroke-width="2.6"/>
+<text x="384" y="129" font-size="13" fill="#ea580c" font-weight="600">GELU</text>
+<line x1="352" y1="145.5" x2="376" y2="145.5" stroke="#7c3aed" stroke-width="2.6"/>
+<text x="384" y="150" font-size="13" fill="#7c3aed" font-weight="600">SiLU</text>
+<path d="M618,252.67 L721,252.67 L721,99.33 L824,99.33" fill="none" stroke="#cbd5e1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c3)"/>
+<path d="M618,249.96 L629.59,248.5 L641.17,246.34 L651.47,243.62 L661.77,239.97 L672.07,235.31 L682.37,229.8 L692.67,223.94 L701.69,219.26 L706.84,217.09 L711.99,215.48 L715.85,214.71 L719.71,214.36 L723.57,214.43 L727.44,214.93 L731.3,215.83 L736.45,217.59 L744.17,221.16 L754.47,226.86 L764.77,232.64 L775.07,237.76 L785.37,241.92 L795.67,245.09 L807.26,247.65 L818.85,249.38 L824,249.96" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c3)"/>
+<path d="M618,252.46 L629.59,252.16 L641.17,251.43 L650.19,250.18 L655.34,248.97 L659.2,247.7 L663.06,246 L665.64,244.57 L668.21,242.83 L670.79,240.74 L673.36,238.23 L675.94,235.22 L678.51,231.63 L681.09,227.37 L683.66,222.35 L686.24,216.48 L688.81,209.67 L691.39,201.87 L693.96,193.05 L696.54,183.25 L699.11,172.56 L701.69,161.19 L702.97,155.34 L704.26,149.44 L706.84,137.75 L709.41,126.63 L711.99,116.68 L713.27,112.35 L714.56,108.53 L715.85,105.31 L717.14,102.73 L718.42,100.86 L719.71,99.72 L721,99.33 L722.29,99.72 L723.57,100.86 L724.86,102.73 L726.15,105.31 L727.44,108.53 L728.72,112.35 L730.01,116.68 L732.59,126.63 L735.16,137.75 L737.74,149.44 L739.02,155.34 L741.6,166.94 L744.17,178.01 L746.75,188.27 L749.32,197.59 L751.9,205.9 L754.47,213.19 L757.05,219.52 L759.62,224.96 L762.2,229.59 L764.77,233.5 L767.35,236.79 L769.92,239.54 L772.5,241.83 L775.07,243.74 L777.65,245.32 L781.51,247.19 L786.66,248.97 L793.1,250.42 L804.69,251.75 L816.27,252.29 L824,252.46" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c3)"/>
+<text x="782.8" y="117.33" font-size="13" fill="#64748b" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ReLU</text>
+<text x="695.76" y="160.67" font-size="13" fill="#16a34a" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">tanh</text>
+<text x="675.94" y="220.47" font-size="13" fill="#2563eb" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">sigmoid</text>
+</svg>

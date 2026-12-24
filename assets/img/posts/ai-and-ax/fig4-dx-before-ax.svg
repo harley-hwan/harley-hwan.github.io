@@ -1,0 +1,36 @@
+<svg width="2580" height="1212" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 404" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="402.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">자료 상태에 따라 모델이 읽을 수 있는 것</text>
+<rect x="30" y="54" width="256" height="196" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="158" y="82" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="600">바로 읽는다</text>
+<rect x="50" y="96" width="216" height="30" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="158" y="116" font-size="13" fill="#334155" text-anchor="middle">텍스트 문서 파일</text>
+<rect x="50" y="133" width="216" height="30" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="158" y="153" font-size="13" fill="#334155" text-anchor="middle">시험 데이터 DB·CSV</text>
+<rect x="50" y="170" width="216" height="30" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="158" y="190" font-size="13" fill="#334155" text-anchor="middle">코드 저장소</text>
+<rect x="50" y="207" width="216" height="30" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="158" y="227" font-size="13" fill="#334155" text-anchor="middle">이슈·변경 이력</text>
+<rect x="302" y="54" width="256" height="196" rx="12" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+<text x="430" y="82" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="600">옮기고 확인한 뒤 읽는다</text>
+<rect x="322" y="96" width="216" height="30" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="430" y="116" font-size="13" fill="#334155" text-anchor="middle">스캔 문서·사진</text>
+<rect x="322" y="133" width="216" height="30" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="430" y="153" font-size="13" fill="#334155" text-anchor="middle">형식이 제각각인 메모</text>
+<rect x="322" y="170" width="216" height="30" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="430" y="190" font-size="13" fill="#334155" text-anchor="middle">각자 PC 에 흩어진 파일</text>
+<rect x="574" y="54" width="256" height="196" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="702" y="82" font-size="15" fill="#64748b" text-anchor="middle" font-weight="600">읽을 수 없다</text>
+<rect x="594" y="96" width="216" height="30" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="702" y="116" font-size="13" fill="#64748b" text-anchor="middle">기억에만 있는 내용</text>
+<rect x="594" y="133" width="216" height="30" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="702" y="153" font-size="13" fill="#64748b" text-anchor="middle">남기지 않은 설계 근거</text>
+<rect x="302" y="278" width="256" height="34" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="430" y="300" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">문자 인식, 형식 통일, 사람 확인</text>
+<rect x="30" y="340" width="528" height="42" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="294" y="366" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="600">AI 모델</text>
+<line x1="158" y1="252" x2="158" y2="337" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<line x1="430" y1="252" x2="430" y2="275" stroke="#ea580c" stroke-width="2.2" marker-end="url(#aea580c)"/>
+<line x1="430" y1="314" x2="430" y2="337" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+</svg>

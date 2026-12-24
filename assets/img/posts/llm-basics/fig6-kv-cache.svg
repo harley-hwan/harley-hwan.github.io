@@ -1,0 +1,84 @@
+<svg width="2580" height="1002" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 334" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="332.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">앞 토큰의 키와 값을 다시 쓰기</text>
+<text x="250" y="78" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">저장하지 않을 때</text>
+<text x="644" y="78" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">KV 캐시에 저장할 때</text>
+<text x="28" y="130" font-size="13.5" fill="#334155" font-weight="600">첫 바퀴</text>
+<rect x="114" y="106" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="135" y="129.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="160" y="106" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="181" y="129.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="206" y="106" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="227" y="129.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="252" y="106" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="273" y="129.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="508" y="106" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="529" y="129.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="554" y="106" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="575" y="129.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="600" y="106" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="621" y="129.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="646" y="106" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="667" y="129.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<text x="28" y="192" font-size="13.5" fill="#334155" font-weight="600">둘째 바퀴</text>
+<rect x="114" y="168" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="135" y="191.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="160" y="168" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="181" y="191.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="206" y="168" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="227" y="191.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="252" y="168" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="273" y="191.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="298" y="168" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="319" y="191.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="508" y="168" width="42" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="529" y="191.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<line x1="529" y1="147" x2="529" y2="165" stroke="#16a34a" stroke-width="1.6" marker-end="url(#a16a34a)"/>
+<rect x="554" y="168" width="42" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="575" y="191.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<line x1="575" y1="147" x2="575" y2="165" stroke="#16a34a" stroke-width="1.6" marker-end="url(#a16a34a)"/>
+<rect x="600" y="168" width="42" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="621" y="191.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<line x1="621" y1="147" x2="621" y2="165" stroke="#16a34a" stroke-width="1.6" marker-end="url(#a16a34a)"/>
+<rect x="646" y="168" width="42" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="667" y="191.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<line x1="667" y1="147" x2="667" y2="165" stroke="#16a34a" stroke-width="1.6" marker-end="url(#a16a34a)"/>
+<rect x="692" y="168" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="713" y="191.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<text x="28" y="254" font-size="13.5" fill="#334155" font-weight="600">셋째 바퀴</text>
+<rect x="114" y="230" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="135" y="253.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="160" y="230" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="181" y="253.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="206" y="230" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="227" y="253.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="252" y="230" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="273" y="253.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="298" y="230" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="319" y="253.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="344" y="230" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="365" y="253.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<rect x="508" y="230" width="42" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="529" y="253.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<line x1="529" y1="209" x2="529" y2="227" stroke="#16a34a" stroke-width="1.6" marker-end="url(#a16a34a)"/>
+<rect x="554" y="230" width="42" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="575" y="253.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<line x1="575" y1="209" x2="575" y2="227" stroke="#16a34a" stroke-width="1.6" marker-end="url(#a16a34a)"/>
+<rect x="600" y="230" width="42" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="621" y="253.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<line x1="621" y1="209" x2="621" y2="227" stroke="#16a34a" stroke-width="1.6" marker-end="url(#a16a34a)"/>
+<rect x="646" y="230" width="42" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="667" y="253.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<line x1="667" y1="209" x2="667" y2="227" stroke="#16a34a" stroke-width="1.6" marker-end="url(#a16a34a)"/>
+<rect x="692" y="230" width="42" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="713" y="253.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<line x1="713" y1="209" x2="713" y2="227" stroke="#16a34a" stroke-width="1.6" marker-end="url(#a16a34a)"/>
+<rect x="738" y="230" width="42" height="38" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="759" y="253.8" font-size="13" fill="#0f172a" text-anchor="middle">K V</text>
+<line x1="444" y1="70" x2="444" y2="282" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="276" y="293" width="18" height="16" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="302" y="306" font-size="13" fill="#334155">새로 계산한다</text>
+<rect x="446" y="293" width="18" height="16" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="472" y="306" font-size="13" fill="#334155">저장해 둔 것을 읽는다</text>
+</svg>

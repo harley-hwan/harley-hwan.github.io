@@ -1,0 +1,51 @@
+<svg width="2580" height="1110" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 370" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><clipPath id="c1"><rect x="110" y="72" width="590" height="244"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="368.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">같은 값을 거듭 곱할 때 기울기의 크기</text>
+<rect x="110" y="72" width="590" height="244" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="110" y1="72" x2="110" y2="316" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="110" y1="316" x2="110" y2="320" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="110" y="332" font-size="12" fill="#64748b" text-anchor="middle">0</text>
+<line x1="228" y1="72" x2="228" y2="316" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="228" y1="316" x2="228" y2="320" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="228" y="332" font-size="12" fill="#64748b" text-anchor="middle">20</text>
+<line x1="346" y1="72" x2="346" y2="316" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="346" y1="316" x2="346" y2="320" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="346" y="332" font-size="12" fill="#64748b" text-anchor="middle">40</text>
+<line x1="464" y1="72" x2="464" y2="316" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="464" y1="316" x2="464" y2="320" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="464" y="332" font-size="12" fill="#64748b" text-anchor="middle">60</text>
+<line x1="582" y1="72" x2="582" y2="316" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="582" y1="316" x2="582" y2="320" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="582" y="332" font-size="12" fill="#64748b" text-anchor="middle">80</text>
+<line x1="700" y1="72" x2="700" y2="316" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="700" y1="316" x2="700" y2="320" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="700" y="332" font-size="12" fill="#64748b" text-anchor="middle">100</text>
+<line x1="110" y1="291.6" x2="700" y2="291.6" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="106" y1="291.6" x2="110" y2="291.6" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="102" y="295.8" font-size="12" fill="#64748b" text-anchor="end">10<tspan dy="-4.32" font-size="8.64">−4</tspan></text>
+<line x1="110" y1="242.8" x2="700" y2="242.8" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="106" y1="242.8" x2="110" y2="242.8" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="102" y="247" font-size="12" fill="#64748b" text-anchor="end">10<tspan dy="-4.32" font-size="8.64">−2</tspan></text>
+<line x1="110" y1="194" x2="700" y2="194" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="106" y1="194" x2="110" y2="194" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="102" y="198.2" font-size="12" fill="#64748b" text-anchor="end">1</text>
+<line x1="110" y1="145.2" x2="700" y2="145.2" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="106" y1="145.2" x2="110" y2="145.2" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="102" y="149.4" font-size="12" fill="#64748b" text-anchor="end">10<tspan dy="-4.32" font-size="8.64">2</tspan></text>
+<line x1="110" y1="96.4" x2="700" y2="96.4" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="106" y1="96.4" x2="110" y2="96.4" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="102" y="100.6" font-size="12" fill="#64748b" text-anchor="end">10<tspan dy="-4.32" font-size="8.64">4</tspan></text>
+<line x1="110" y1="316" x2="700" y2="316" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="110" y1="72" x2="110" y2="316" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="405" y="350.6" font-size="12.5" fill="#334155" text-anchor="middle">기울기가 거슬러 올라간 단계 수 t</text>
+<text x="110" y="60" font-size="12.5" fill="#64748b">처음 기울기에 대한 비율 (로그 눈금)</text>
+<path d="M110,194 L700,93" fill="none" stroke="#dc2626" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<text x="712" y="98" font-size="13.5" fill="#dc2626" font-weight="600">1.1 씩 곱함</text>
+<path d="M110,194 L700,194" fill="none" stroke="#64748b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" clip-path="url(#c1)"/>
+<text x="712" y="199" font-size="13.5" fill="#64748b" font-weight="600">1.0 씩 곱함</text>
+<path d="M110,194 L700,305.65" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<text x="712" y="310.65" font-size="13.5" fill="#2563eb" font-weight="600">0.9 씩 곱함</text>
+<text x="405" y="117.5" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="600">기울기 폭발</text>
+<text x="405" y="285.82" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">기울기 소실</text>
+</svg>

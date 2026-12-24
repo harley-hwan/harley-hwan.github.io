@@ -1,0 +1,65 @@
+<svg width="2580" height="1398" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 466" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><clipPath id="c1"><rect x="92" y="66" width="730" height="318"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="464.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">학습 연산량을 고정했을 때 모델 크기와 손실</text>
+<rect x="92" y="66" width="730" height="318" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="92" y1="66" x2="92" y2="384" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="92" y1="384" x2="92" y2="388" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="92" y="401" font-size="13" fill="#64748b" text-anchor="middle">5B</text>
+<line x1="201.88" y1="66" x2="201.88" y2="384" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="201.88" y1="384" x2="201.88" y2="388" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="201.88" y="401" font-size="13" fill="#64748b" text-anchor="middle">10B</text>
+<line x1="311.75" y1="66" x2="311.75" y2="384" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="311.75" y1="384" x2="311.75" y2="388" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="311.75" y="401" font-size="13" fill="#64748b" text-anchor="middle">20B</text>
+<line x1="457" y1="66" x2="457" y2="384" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="457" y1="384" x2="457" y2="388" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="457" y="401" font-size="13" fill="#64748b" text-anchor="middle">50B</text>
+<line x1="566.88" y1="66" x2="566.88" y2="384" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="566.88" y1="384" x2="566.88" y2="388" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="566.88" y="401" font-size="13" fill="#64748b" text-anchor="middle">100B</text>
+<line x1="676.75" y1="66" x2="676.75" y2="384" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="676.75" y1="384" x2="676.75" y2="388" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="676.75" y="401" font-size="13" fill="#64748b" text-anchor="middle">200B</text>
+<line x1="822" y1="66" x2="822" y2="384" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="822" y1="384" x2="822" y2="388" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="822" y="401" font-size="13" fill="#64748b" text-anchor="middle">500B</text>
+<line x1="92" y1="384" x2="822" y2="384" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="384" x2="92" y2="384" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="388.55" font-size="13" fill="#64748b" text-anchor="end">0</text>
+<line x1="92" y1="320.4" x2="822" y2="320.4" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="320.4" x2="92" y2="320.4" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="324.95" font-size="13" fill="#64748b" text-anchor="end">0.05</text>
+<line x1="92" y1="256.8" x2="822" y2="256.8" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="256.8" x2="92" y2="256.8" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="261.35" font-size="13" fill="#64748b" text-anchor="end">0.1</text>
+<line x1="92" y1="193.2" x2="822" y2="193.2" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="193.2" x2="92" y2="193.2" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="197.75" font-size="13" fill="#64748b" text-anchor="end">0.15</text>
+<line x1="92" y1="129.6" x2="822" y2="129.6" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="129.6" x2="92" y2="129.6" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="134.15" font-size="13" fill="#64748b" text-anchor="end">0.2</text>
+<line x1="92" y1="66" x2="822" y2="66" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="88" y1="66" x2="92" y2="66" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="84" y="70.55" font-size="13" fill="#64748b" text-anchor="end">0.25</text>
+<line x1="92" y1="384" x2="822" y2="384" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="92" y1="66" x2="92" y2="384" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="47.5" y="225" font-size="13.5" fill="#334155" text-anchor="middle" transform="rotate(-90 47.5 225)">줄일 수 있는 손실</text>
+<line x1="510.34" y1="88.9" x2="510.34" y2="384" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="510.34" y="81.9" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Chinchilla</text>
+<line x1="730.09" y1="88.9" x2="730.09" y2="384" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="730.09" y="81.9" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Gopher</text>
+<path d="M92,124.44 L101.13,129.58 L110.25,134.63 L119.37,139.57 L128.5,144.41 L137.62,149.16 L146.75,153.82 L155.88,158.38 L165,162.85 L174.12,167.24 L183.25,171.53 L192.38,175.74 L201.5,179.87 L212.45,184.72 L223.4,189.45 L234.35,194.07 L245.3,198.58 L256.25,202.98 L267.2,207.28 L278.15,211.47 L289.1,215.57 L300.05,219.56 L311,223.47 L321.95,227.28 L332.9,231 L343.85,234.63 L354.8,238.18 L365.75,241.64 L376.7,245.02 L387.65,248.32 L398.6,251.54 L409.55,254.68 L420.5,257.75 L431.45,260.75 L442.4,263.68 L453.35,266.53 L464.3,269.32 L475.25,272.04 L486.2,274.7 L497.15,277.3 L508.1,279.83 L519.05,282.3 L530,284.72 L540.95,287.07 L551.9,289.37 L562.85,291.62 L573.8,293.81 L584.75,295.95 L595.7,298.04 L606.65,300.08 L617.6,302.08 L628.55,304.02 L639.5,305.92 L650.45,307.77 L661.4,309.58 L672.35,311.35 L683.3,313.07 L694.25,314.76 L705.2,316.4 L716.15,318.01 L727.1,319.57 L738.05,321.1 L749,322.6 L759.95,324.05 L770.9,325.48 L781.85,326.87 L792.8,328.22 L803.75,329.55 L814.7,330.84 L822,331.68" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<path d="M92,347.3 L102.95,346.36 L113.9,345.4 L124.85,344.41 L135.8,343.4 L146.75,342.36 L157.7,341.29 L168.65,340.2 L179.6,339.08 L190.55,337.93 L201.5,336.75 L212.45,335.54 L223.4,334.3 L234.35,333.03 L245.3,331.73 L256.25,330.39 L267.2,329.02 L278.15,327.61 L289.1,326.17 L300.05,324.69 L311,323.17 L321.95,321.61 L332.9,320.01 L343.85,318.38 L354.8,316.7 L365.75,314.98 L376.7,313.21 L387.65,311.4 L398.6,309.54 L409.55,307.63 L420.5,305.68 L431.45,303.68 L442.4,301.62 L453.35,299.51 L464.3,297.35 L475.25,295.13 L486.2,292.86 L497.15,290.53 L508.1,288.13 L519.05,285.68 L530,283.17 L540.95,280.58 L551.9,277.94 L562.85,275.22 L573.8,272.44 L584.75,269.59 L595.7,266.66 L606.65,263.65 L617.6,260.57 L628.55,257.42 L639.5,254.18 L650.45,250.85 L661.4,247.45 L672.35,243.95 L683.3,240.37 L694.25,236.69 L705.2,232.92 L716.15,229.06 L727.1,225.09 L738.05,221.03 L749,216.86 L759.95,212.58 L770.9,208.19 L781.85,203.69 L792.8,199.08 L803.75,194.35 L814.7,189.49 L822,186.19" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<path d="M92,87.74 L101.13,92.1 L110.25,96.35 L119.37,100.48 L130.33,105.28 L141.27,109.92 L152.23,114.4 L163.18,118.72 L174.12,122.88 L185.08,126.89 L196.03,130.75 L206.97,134.46 L217.93,138.02 L228.88,141.44 L239.82,144.72 L250.78,147.85 L261.72,150.85 L272.67,153.7 L283.63,156.42 L294.57,159.01 L305.53,161.46 L316.48,163.78 L327.42,165.97 L338.38,168.03 L349.33,169.96 L360.27,171.76 L371.23,173.44 L382.17,174.99 L393.12,176.41 L404.08,177.71 L415.02,178.89 L425.98,179.94 L436.93,180.88 L447.87,181.69 L458.83,182.37 L469.78,182.94 L480.72,183.38 L491.68,183.71 L502.62,183.91 L513.57,183.99 L524.53,183.95 L535.47,183.78 L546.43,183.5 L557.38,183.09 L568.32,182.56 L579.28,181.91 L590.23,181.14 L601.17,180.24 L612.13,179.21 L623.08,178.06 L634.02,176.78 L644.98,175.38 L655.92,173.85 L666.87,172.18 L677.83,170.39 L688.77,168.46 L699.73,166.41 L710.68,164.21 L721.62,161.88 L732.58,159.41 L743.53,156.81 L754.47,154.06 L765.43,151.17 L776.38,148.13 L787.32,144.95 L798.28,141.62 L809.22,138.13 L820.18,134.49 L822,133.87" fill="none" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#c1)"/>
+<circle cx="515.35" cy="183.99" r="6.5" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+<text x="503.35" y="168.99" font-size="13" fill="#0f172a" text-anchor="end" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">가장 낮은 손실</text>
+<text x="136.01" y="96.53" font-size="14" fill="#0f172a" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">합</text>
+<text x="112.77" y="241.54" font-size="14" fill="#2563eb" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">모델이 작아서 남는 손실</text>
+<text x="112.77" y="317.86" font-size="14" fill="#ea580c" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">덜 학습해서 남는 손실</text>
+<text x="92" y="444" font-size="13.5" fill="#334155">작은 모델, 긴 학습</text>
+<text x="822" y="444" font-size="13.5" fill="#334155" text-anchor="end">큰 모델, 짧은 학습</text>
+<text x="457" y="444" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="600">파라미터 수</text>
+<line x1="410" y1="439.5" x2="232" y2="439.5" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#a94a3b8)"/>
+<line x1="504" y1="439.5" x2="682" y2="439.5" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#a94a3b8)"/>
+</svg>

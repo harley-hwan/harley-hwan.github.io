@@ -1,0 +1,53 @@
+<svg width="2580" height="1188" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 396" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="a5c8af0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5c8af0"/></marker><marker id="aef8249" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef8249"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="394.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">위치만큼 돌린 질의와 키</text>
+<rect x="181" y="60" width="50" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3"/>
+<rect x="237" y="60" width="50" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3"/>
+<rect x="293" y="60" width="50" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3"/>
+<rect x="349" y="60" width="50" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3"/>
+<rect x="405" y="60" width="50" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3"/>
+<rect x="461" y="60" width="50" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3"/>
+<rect x="517" y="60" width="50" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3"/>
+<rect x="573" y="60" width="50" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3"/>
+<rect x="629" y="60" width="50" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="168" y="81" font-size="13" fill="#64748b" text-anchor="end">입력 토큰</text>
+<rect x="349" y="60" width="50" height="32" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="374" y="81.76" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="600">q</text>
+<rect x="237" y="60" width="50" height="32" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="262" y="81.76" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="600">k</text>
+<line x1="262" y1="103" x2="374" y2="103" stroke="#16a34a" stroke-width="1.5"/>
+<line x1="262" y1="108" x2="262" y2="98" stroke="#16a34a" stroke-width="1.5"/>
+<line x1="374" y1="108" x2="374" y2="98" stroke="#16a34a" stroke-width="1.5"/>
+<line x1="318" y1="109" x2="262" y2="134" stroke="#16a34a" stroke-width="1.6" marker-end="url(#a16a34a)"/>
+<text x="236" y="374" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="600">앞쪽 두 위치</text>
+<circle cx="236" cy="258" r="92" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<path d="M236,258 L257.6,217.38 L256.27,216.71 L254.93,216.08 L253.57,215.49 L252.18,214.94 L250.79,214.44 L249.37,213.99 L247.94,213.58 L246.5,213.22 L245.05,212.9 L243.59,212.63 L242.12,212.41 L240.65,212.24 L239.17,212.11 L237.69,212.03 L236.2,212 L234.72,212.02 L233.23,212.08 L231.75,212.2 L230.27,212.36 L228.8,212.57 L227.34,212.82 L225.89,213.13 L224.44,213.48 L223.01,213.87 L221.59,214.31 L220.19,214.8 L218.81,215.33 L217.44,215.91 L216.09,216.53 L214.76,217.2 L213.45,217.9 L212.17,218.65 L210.91,219.44 L209.68,220.27 L208.48,221.14 L207.3,222.05 L206.16,223 L205.04,223.98 L203.96,224.99 L202.91,226.05 Z" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="236" y1="258" x2="267.47" y2="171.55" stroke="#87a9f4" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="236" y1="258" x2="306.48" y2="198.86" stroke="#f3a379" stroke-width="1.6" stroke-dasharray="4 4"/>
+<path d="M262.68,184.7 L260.99,184.11 L259.29,183.56 L257.58,183.05 L255.86,182.57 L254.13,182.14 L252.38,181.74 L250.63,181.38 L248.87,181.07 L247.11,180.8 L245.34,180.56 L243.56,180.37 L241.78,180.21 L240,180.1 L238.21,180.03 L236.43,180 L234.64,180.01 L232.85,180.06 L231.07,180.16 L229.29,180.29 L227.51,180.46 L225.73,180.68 L223.97,180.93 L222.2,181.23 L220.45,181.57 L218.7,181.94 L216.97,182.36 L215.24,182.81 L213.52,183.31 L211.82,183.84 L210.12,184.42 L208.44,185.03 L206.78,185.68 L205.13,186.37 L203.5,187.09 L201.88,187.86 L200.29,188.66 L198.71,189.49 L197.15,190.37 L195.61,191.27 L194.09,192.22 L192.59,193.19 L191.12,194.2 L189.67,195.25 L188.25,196.33 L186.85,197.44 L185.47,198.58 L184.12,199.75 L182.8,200.95" fill="none" stroke="#5c8af0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a5c8af0)"/>
+<path d="M283.49,218.15 L283.22,217.82 L282.94,217.49 L282.66,217.17 L282.38,216.85 L282.09,216.53 L281.8,216.21 L281.51,215.9 L281.22,215.58 L280.93,215.27 L280.63,214.96 L280.33,214.66 L280.03,214.35 L279.73,214.05 L279.42,213.75 L279.12,213.45 L278.81,213.15 L278.5,212.86 L278.18,212.56 L277.87,212.27 L277.55,211.99 L277.23,211.7 L276.91,211.42 L276.59,211.13 L276.27,210.85 L275.94,210.58 L275.61,210.3 L275.28,210.03 L274.95,209.76 L274.61,209.49 L274.28,209.23 L273.94,208.96 L273.6,208.7 L273.26,208.44 L272.92,208.19 L272.57,207.93 L272.22,207.68 L271.87,207.43 L271.52,207.19 L271.17,206.94 L270.82,206.7 L270.46,206.46 L270.11,206.22 L269.75,205.99 L269.39,205.76 L269.03,205.53 L268.66,205.3 L268.3,205.08 L267.93,204.86" fill="none" stroke="#ef8249" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aef8249)"/>
+<line x1="236" y1="258" x2="169.82" y2="194.09" stroke="#2563eb" stroke-width="2.8" marker-end="url(#a2563eb)"/>
+<text x="159.03" y="188.67" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="600">q</text>
+<line x1="236" y1="258" x2="279.19" y2="176.77" stroke="#ea580c" stroke-width="2.8" marker-end="url(#aea580c)"/>
+<text x="286.23" y="168.52" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="600">k</text>
+<rect x="573" y="60" width="50" height="32" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="598" y="81.76" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="600">q</text>
+<rect x="461" y="60" width="50" height="32" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="486" y="81.76" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="600">k</text>
+<line x1="486" y1="103" x2="598" y2="103" stroke="#16a34a" stroke-width="1.5"/>
+<line x1="486" y1="108" x2="486" y2="98" stroke="#16a34a" stroke-width="1.5"/>
+<line x1="598" y1="108" x2="598" y2="98" stroke="#16a34a" stroke-width="1.5"/>
+<line x1="542" y1="109" x2="598" y2="134" stroke="#16a34a" stroke-width="1.6" marker-end="url(#a16a34a)"/>
+<text x="624" y="374" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="600">뒤로 함께 밀린 두 위치</text>
+<circle cx="624" cy="258" r="92" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<path d="M624,258 L584.16,235 L583.44,236.3 L582.76,237.62 L582.13,238.96 L581.53,240.32 L580.98,241.7 L580.48,243.1 L580.02,244.51 L579.61,245.94 L579.24,247.38 L578.92,248.83 L578.65,250.29 L578.43,251.76 L578.25,253.23 L578.12,254.71 L578.04,256.19 L578,257.68 L578.01,259.16 L578.08,260.65 L578.19,262.13 L578.34,263.61 L578.55,265.08 L578.8,266.54 L579.1,268 L579.45,269.44 L579.84,270.87 L580.28,272.29 L580.76,273.7 L581.29,275.08 L581.86,276.45 L582.48,277.8 L583.14,279.13 L583.85,280.44 L584.59,281.73 L585.38,282.99 L586.2,284.22 L587.07,285.43 L587.98,286.6 L588.92,287.75 L589.9,288.87 L590.91,289.95 Z" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="624" y1="258" x2="655.47" y2="171.55" stroke="#87a9f4" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="624" y1="258" x2="694.48" y2="198.86" stroke="#f3a379" stroke-width="1.6" stroke-dasharray="4 4"/>
+<path d="M650.68,184.7 L646.62,183.35 L642.48,182.22 L638.3,181.32 L634.07,180.65 L629.81,180.22 L625.53,180.02 L621.25,180.05 L616.98,180.32 L612.72,180.82 L608.5,181.55 L604.33,182.52 L600.22,183.71 L596.18,185.13 L592.22,186.77 L588.36,188.62 L584.61,190.68 L580.97,192.94 L577.47,195.4 L574.1,198.05 L570.89,200.88 L567.83,203.88 L564.95,207.04 L562.24,210.36 L559.72,213.82 L557.39,217.41 L555.26,221.13 L553.34,224.96 L551.64,228.89 L550.15,232.9 L548.88,236.99 L547.84,241.15 L547.03,245.35 L546.45,249.59 L546.11,253.86 L546,258.14 L546.13,262.42 L546.49,266.69 L547.08,270.93 L547.9,275.13 L548.96,279.28 L550.24,283.37 L551.74,287.38 L553.46,291.3 L555.4,295.12 L557.54,298.83 L559.88,302.41 L562.41,305.86 L565.13,309.17" fill="none" stroke="#5c8af0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a5c8af0)"/>
+<path d="M671.49,218.15 L669.91,216.33 L668.25,214.58 L666.53,212.89 L664.74,211.27 L662.9,209.72 L660.99,208.24 L659.02,206.84 L657.01,205.52 L654.94,204.27 L652.83,203.11 L650.67,202.03 L648.47,201.03 L646.24,200.13 L643.97,199.3 L641.67,198.57 L639.35,197.93 L637,197.38 L634.63,196.92 L632.25,196.55 L629.85,196.28 L627.45,196.1 L625.04,196.01 L622.62,196.02 L620.21,196.12 L617.81,196.31 L615.42,196.6 L613.03,196.98 L610.67,197.45 L608.32,198.01 L606,198.67 L603.71,199.41 L601.44,200.25 L599.22,201.17 L597.02,202.18 L594.87,203.27 L592.77,204.44 L590.71,205.7 L588.7,207.03 L586.74,208.44 L584.84,209.93 L583,211.49 L581.22,213.12 L579.51,214.82 L577.86,216.58 L576.29,218.41 L574.78,220.29 L573.36,222.24 L572,224.23" fill="none" stroke="#ef8249" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aef8249)"/>
+<line x1="624" y1="258" x2="557.82" y2="321.91" stroke="#2563eb" stroke-width="2.8" marker-end="url(#a2563eb)"/>
+<text x="547.03" y="337.33" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="600">q</text>
+<line x1="624" y1="258" x2="544.33" y2="212" stroke="#ea580c" stroke-width="2.8" marker-end="url(#aea580c)"/>
+<text x="531.34" y="209.5" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="600">k</text>
+</svg>

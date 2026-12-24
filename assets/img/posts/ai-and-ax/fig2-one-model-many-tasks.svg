@@ -1,0 +1,68 @@
+<svg width="2580" height="1128" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 376" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="374.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="22" y="20" width="398" height="296" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="221" y="50" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="600">작업마다 모델을 학습</text>
+<rect x="440" y="20" width="398" height="296" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="639" y="50" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="600">지시문으로 작업을 바꿈</text>
+<rect x="38" y="76" width="116" height="62" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="96" y="102.18" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">문서 분류</text>
+<text x="96" y="121.18" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">라벨 데이터</text>
+<line x1="157" y1="107" x2="185" y2="107" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="188" y="76" width="66" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="221" y="111.68" font-size="13" fill="#334155" text-anchor="middle" font-weight="600">학습</text>
+<line x1="257" y1="107" x2="285" y2="107" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="288" y="76" width="116" height="62" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="346" y="102.18" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="600">문서 분류</text>
+<text x="346" y="121.18" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="600">전용 모델</text>
+<rect x="38" y="154" width="116" height="62" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="96" y="180.18" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">문서 요약</text>
+<text x="96" y="199.18" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">라벨 데이터</text>
+<line x1="157" y1="185" x2="185" y2="185" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="188" y="154" width="66" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="221" y="189.68" font-size="13" fill="#334155" text-anchor="middle" font-weight="600">학습</text>
+<line x1="257" y1="185" x2="285" y2="185" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="288" y="154" width="116" height="62" rx="8" fill="#b4cffb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="346" y="180.18" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="600">문서 요약</text>
+<text x="346" y="199.18" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="600">전용 모델</text>
+<rect x="38" y="232" width="116" height="62" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="96" y="258.18" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">코드 설명</text>
+<text x="96" y="277.18" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">라벨 데이터</text>
+<line x1="157" y1="263" x2="185" y2="263" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="188" y="232" width="66" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="221" y="267.68" font-size="13" fill="#334155" text-anchor="middle" font-weight="600">학습</text>
+<line x1="257" y1="263" x2="285" y2="263" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="288" y="232" width="116" height="62" rx="8" fill="#8db4f7" stroke="#2563eb" stroke-width="1.5"/>
+<text x="346" y="258.18" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="600">코드 설명</text>
+<text x="346" y="277.18" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="600">전용 모델</text>
+<rect x="602" y="76" width="88" height="218" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="646" y="180" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="600">사전학습한</text>
+<text x="646" y="201" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="600">모델 하나</text>
+<rect x="456" y="76" width="112" height="62" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="512" y="102.18" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">분류 지시문</text>
+<text x="512" y="121.18" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">+ 문서</text>
+<line x1="571" y1="107" x2="599" y2="107" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<line x1="693" y1="107" x2="721" y2="107" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="724" y="76" width="98" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="773" y="102.18" font-size="13" fill="#334155" text-anchor="middle" font-weight="600">분류</text>
+<text x="773" y="121.18" font-size="13" fill="#334155" text-anchor="middle" font-weight="600">결과</text>
+<rect x="456" y="154" width="112" height="62" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="512" y="180.18" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">요약 지시문</text>
+<text x="512" y="199.18" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">+ 문서</text>
+<line x1="571" y1="185" x2="599" y2="185" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<line x1="693" y1="185" x2="721" y2="185" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="724" y="154" width="98" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="773" y="189.68" font-size="13" fill="#334155" text-anchor="middle" font-weight="600">요약문</text>
+<rect x="456" y="232" width="112" height="62" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="512" y="258.18" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">설명 지시문</text>
+<text x="512" y="277.18" font-size="13" fill="#9a3412" text-anchor="middle" font-weight="600">+ 코드</text>
+<line x1="571" y1="263" x2="599" y2="263" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<line x1="693" y1="263" x2="721" y2="263" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="724" y="232" width="98" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="773" y="258.18" font-size="13" fill="#334155" text-anchor="middle" font-weight="600">코드</text>
+<text x="773" y="277.18" font-size="13" fill="#334155" text-anchor="middle" font-weight="600">설명</text>
+<rect x="300" y="334" width="20" height="16" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="328" y="347" font-size="13" fill="#334155">사람이 준비한다</text>
+<rect x="470" y="334" width="20" height="16" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="498" y="347" font-size="13" fill="#334155">모델</text>
+</svg>

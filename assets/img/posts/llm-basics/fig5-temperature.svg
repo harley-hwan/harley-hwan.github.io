@@ -1,0 +1,78 @@
+<svg width="2580" height="1032" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 344" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><clipPath id="c1"><rect x="72" y="92" width="242" height="200"/></clipPath><clipPath id="c2"><rect x="334" y="92" width="242" height="200"/></clipPath><clipPath id="c3"><rect x="596" y="92" width="242" height="200"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="342.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">온도에 따라 달라지는 다음 토큰 확률</text>
+<rect x="72" y="92" width="242" height="200" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="72" y1="292" x2="314" y2="292" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="68" y1="292" x2="72" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="64" y="296.38" font-size="12.5" fill="#64748b" text-anchor="end">0</text>
+<line x1="72" y1="192" x2="314" y2="192" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="68" y1="192" x2="72" y2="192" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="64" y="196.38" font-size="12.5" fill="#64748b" text-anchor="end">0.5</text>
+<line x1="72" y1="92" x2="314" y2="92" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="68" y1="92" x2="72" y2="92" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="64" y="96.38" font-size="12.5" fill="#64748b" text-anchor="end">1</text>
+<line x1="72" y1="292" x2="314" y2="292" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="72" y1="92" x2="72" y2="292" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="35.25" y="192" font-size="13" fill="#334155" text-anchor="middle" transform="rotate(-90 35.25 192)">확률</text>
+<text x="193" y="82" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">T = 0.5</text>
+<rect x="81.2" y="105.24" width="30.01" height="186.76" rx="0" fill="#2563eb" stroke="none" stroke-width="1"/>
+<rect x="129.6" y="282.7" width="30.01" height="9.3" rx="0" fill="#93c5fd" stroke="none" stroke-width="1"/>
+<rect x="178" y="288.58" width="30.01" height="3.42" rx="0" fill="#93c5fd" stroke="none" stroke-width="1"/>
+<rect x="226.4" y="291.54" width="30.01" height="0.46" rx="0" fill="#93c5fd" stroke="none" stroke-width="1"/>
+<rect x="274.8" y="291.94" width="30.01" height="0.06" rx="0" fill="#93c5fd" stroke="none" stroke-width="1"/>
+<line x1="72" y1="292" x2="314" y2="292" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="96.2" y="311" font-size="12" fill="#0f172a" text-anchor="middle">도플러</text>
+<text x="144.6" y="311" font-size="12" fill="#0f172a" text-anchor="middle">모노펄스</text>
+<text x="193" y="311" font-size="12" fill="#0f172a" text-anchor="middle">펄스</text>
+<text x="241.4" y="311" font-size="12" fill="#0f172a" text-anchor="middle">위상</text>
+<text x="289.8" y="311" font-size="12" fill="#0f172a" text-anchor="middle">칼만</text>
+<rect x="334" y="92" width="242" height="200" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="334" y1="292" x2="576" y2="292" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="330" y1="292" x2="334" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="326" y="296.38" font-size="12.5" fill="#64748b" text-anchor="end"></text>
+<line x1="334" y1="192" x2="576" y2="192" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="330" y1="192" x2="334" y2="192" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="326" y="196.38" font-size="12.5" fill="#64748b" text-anchor="end"></text>
+<line x1="334" y1="92" x2="576" y2="92" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="330" y1="92" x2="334" y2="92" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="326" y="96.38" font-size="12.5" fill="#64748b" text-anchor="end"></text>
+<line x1="334" y1="292" x2="576" y2="292" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="334" y1="92" x2="334" y2="292" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="455" y="82" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">T = 1.0</text>
+<rect x="343.2" y="151.8" width="30.01" height="140.2" rx="0" fill="#2563eb" stroke="none" stroke-width="1"/>
+<rect x="391.6" y="260.72" width="30.01" height="31.28" rx="0" fill="#93c5fd" stroke="none" stroke-width="1"/>
+<rect x="440" y="273.03" width="30.01" height="18.97" rx="0" fill="#93c5fd" stroke="none" stroke-width="1"/>
+<rect x="488.4" y="285.02" width="30.01" height="6.98" rx="0" fill="#93c5fd" stroke="none" stroke-width="1"/>
+<rect x="536.8" y="289.43" width="30.01" height="2.57" rx="0" fill="#93c5fd" stroke="none" stroke-width="1"/>
+<line x1="334" y1="292" x2="576" y2="292" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="358.2" y="311" font-size="12" fill="#0f172a" text-anchor="middle">도플러</text>
+<text x="406.6" y="311" font-size="12" fill="#0f172a" text-anchor="middle">모노펄스</text>
+<text x="455" y="311" font-size="12" fill="#0f172a" text-anchor="middle">펄스</text>
+<text x="503.4" y="311" font-size="12" fill="#0f172a" text-anchor="middle">위상</text>
+<text x="551.8" y="311" font-size="12" fill="#0f172a" text-anchor="middle">칼만</text>
+<rect x="596" y="92" width="242" height="200" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="596" y1="292" x2="838" y2="292" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="592" y1="292" x2="596" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="588" y="296.38" font-size="12.5" fill="#64748b" text-anchor="end"></text>
+<line x1="596" y1="192" x2="838" y2="192" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="592" y1="192" x2="596" y2="192" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="588" y="196.38" font-size="12.5" fill="#64748b" text-anchor="end"></text>
+<line x1="596" y1="92" x2="838" y2="92" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="592" y1="92" x2="596" y2="92" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="588" y="96.38" font-size="12.5" fill="#64748b" text-anchor="end"></text>
+<line x1="596" y1="292" x2="838" y2="292" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="596" y1="92" x2="596" y2="292" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="717" y="82" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">T = 1.5</text>
+<rect x="605.2" y="183.09" width="30.01" height="108.91" rx="0" fill="#2563eb" stroke="none" stroke-width="1"/>
+<rect x="653.6" y="251.93" width="30.01" height="40.07" rx="0" fill="#93c5fd" stroke="none" stroke-width="1"/>
+<rect x="702" y="263.29" width="30.01" height="28.71" rx="0" fill="#93c5fd" stroke="none" stroke-width="1"/>
+<rect x="750.4" y="277.26" width="30.01" height="14.74" rx="0" fill="#93c5fd" stroke="none" stroke-width="1"/>
+<rect x="798.8" y="284.43" width="30.01" height="7.57" rx="0" fill="#93c5fd" stroke="none" stroke-width="1"/>
+<line x1="596" y1="292" x2="838" y2="292" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="620.2" y="311" font-size="12" fill="#0f172a" text-anchor="middle">도플러</text>
+<text x="668.6" y="311" font-size="12" fill="#0f172a" text-anchor="middle">모노펄스</text>
+<text x="717" y="311" font-size="12" fill="#0f172a" text-anchor="middle">펄스</text>
+<text x="765.4" y="311" font-size="12" fill="#0f172a" text-anchor="middle">위상</text>
+<text x="813.8" y="311" font-size="12" fill="#0f172a" text-anchor="middle">칼만</text>
+</svg>

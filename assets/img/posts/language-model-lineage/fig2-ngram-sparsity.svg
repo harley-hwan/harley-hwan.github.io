@@ -1,0 +1,48 @@
+<svg width="2580" height="1050" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><clipPath id="c1"><rect x="110" y="76" width="710" height="214"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="348.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">어휘 5만 개일 때 가능한 n-gram 수</text>
+<line x1="110" y1="290" x2="820" y2="290" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="106" y1="290" x2="110" y2="290" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="102" y="294.2" font-size="12" fill="#64748b" text-anchor="end">1</text>
+<line x1="110" y1="247.2" x2="820" y2="247.2" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="106" y1="247.2" x2="110" y2="247.2" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="102" y="251.4" font-size="12" fill="#64748b" text-anchor="end">10<tspan dy="-4.32" font-size="8.64">5</tspan></text>
+<line x1="110" y1="204.4" x2="820" y2="204.4" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="106" y1="204.4" x2="110" y2="204.4" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="102" y="208.6" font-size="12" fill="#64748b" text-anchor="end">10<tspan dy="-4.32" font-size="8.64">10</tspan></text>
+<line x1="110" y1="161.6" x2="820" y2="161.6" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="106" y1="161.6" x2="110" y2="161.6" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="102" y="165.8" font-size="12" fill="#64748b" text-anchor="end">10<tspan dy="-4.32" font-size="8.64">15</tspan></text>
+<line x1="110" y1="118.8" x2="820" y2="118.8" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="106" y1="118.8" x2="110" y2="118.8" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="102" y="123" font-size="12" fill="#64748b" text-anchor="end">10<tspan dy="-4.32" font-size="8.64">20</tspan></text>
+<line x1="110" y1="76" x2="820" y2="76" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="106" y1="76" x2="110" y2="76" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="102" y="80.2" font-size="12" fill="#64748b" text-anchor="end">10<tspan dy="-4.32" font-size="8.64">25</tspan></text>
+<line x1="110" y1="290" x2="820" y2="290" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="110" y1="76" x2="110" y2="290" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="110" y="62" font-size="12.5" fill="#64748b">가능한 조합 수 (로그 눈금)</text>
+<rect x="149" y="249.78" width="64" height="40.22" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="181" y="240.78" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">5×10<tspan dy="-4.68" font-size="9.36">4</tspan></text>
+<text x="181" y="310" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">unigram</text>
+<text x="181" y="328" font-size="12" fill="#64748b" text-anchor="middle">n = 1</text>
+<rect x="291" y="209.55" width="64" height="80.45" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="323" y="200.55" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">2.5×10<tspan dy="-4.68" font-size="9.36">9</tspan></text>
+<text x="323" y="310" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">bigram</text>
+<text x="323" y="328" font-size="12" fill="#64748b" text-anchor="middle">n = 2</text>
+<rect x="433" y="169.33" width="64" height="120.67" rx="3" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="465" y="160.33" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">1.25×10<tspan dy="-4.68" font-size="9.36">14</tspan></text>
+<text x="465" y="310" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">trigram</text>
+<text x="465" y="328" font-size="12" fill="#64748b" text-anchor="middle">n = 3</text>
+<rect x="575" y="129.11" width="64" height="160.89" rx="3" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="607" y="120.11" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">6.25×10<tspan dy="-4.68" font-size="9.36">18</tspan></text>
+<text x="607" y="310" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">4-gram</text>
+<text x="607" y="328" font-size="12" fill="#64748b" text-anchor="middle">n = 4</text>
+<rect x="717" y="88.88" width="64" height="201.12" rx="3" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="749" y="79.88" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">3.125×10<tspan dy="-4.68" font-size="9.36">23</tspan></text>
+<text x="749" y="310" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">5-gram</text>
+<text x="749" y="328" font-size="12" fill="#64748b" text-anchor="middle">n = 5</text>
+<line x1="110" y1="184.7" x2="820" y2="184.7" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="116" y="176.7" font-size="12.5" fill="#dc2626" font-weight="600" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">2조 토큰: Brants et al. (2007) 의 학습 데이터 크기</text>
+</svg>

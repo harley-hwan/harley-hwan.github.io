@@ -1,0 +1,116 @@
+<svg width="2580" height="1050" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><clipPath id="c1"><rect x="84" y="62" width="584" height="226"/></clipPath></defs>
+<rect x="0.75" y="0.75" width="858.5" height="348.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">모의 파일의 스캔별 검출 수</text>
+<rect x="84" y="62" width="584" height="226" rx="0" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="104.04" y1="62" x2="104.04" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="104.04" y1="288" x2="104.04" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="104.04" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">0</text>
+<line x1="132.67" y1="62" x2="132.67" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="132.67" y1="288" x2="132.67" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="132.67" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">1</text>
+<line x1="161.29" y1="62" x2="161.29" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="161.29" y1="288" x2="161.29" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="161.29" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">2</text>
+<line x1="189.92" y1="62" x2="189.92" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="189.92" y1="288" x2="189.92" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="189.92" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">3</text>
+<line x1="218.55" y1="62" x2="218.55" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="218.55" y1="288" x2="218.55" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="218.55" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">4</text>
+<line x1="247.18" y1="62" x2="247.18" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="247.18" y1="288" x2="247.18" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="247.18" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">5</text>
+<line x1="275.8" y1="62" x2="275.8" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="275.8" y1="288" x2="275.8" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="275.8" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">6</text>
+<line x1="304.43" y1="62" x2="304.43" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="304.43" y1="288" x2="304.43" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="304.43" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">7</text>
+<line x1="333.06" y1="62" x2="333.06" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="333.06" y1="288" x2="333.06" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="333.06" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">8</text>
+<line x1="361.69" y1="62" x2="361.69" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="361.69" y1="288" x2="361.69" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="361.69" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">9</text>
+<line x1="390.31" y1="62" x2="390.31" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="390.31" y1="288" x2="390.31" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="390.31" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">10</text>
+<line x1="418.94" y1="62" x2="418.94" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="418.94" y1="288" x2="418.94" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="418.94" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">11</text>
+<line x1="447.57" y1="62" x2="447.57" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="447.57" y1="288" x2="447.57" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="447.57" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">12</text>
+<line x1="476.2" y1="62" x2="476.2" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="476.2" y1="288" x2="476.2" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="476.2" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">13</text>
+<line x1="504.82" y1="62" x2="504.82" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="504.82" y1="288" x2="504.82" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="504.82" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">14</text>
+<line x1="533.45" y1="62" x2="533.45" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="533.45" y1="288" x2="533.45" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="533.45" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">15</text>
+<line x1="562.08" y1="62" x2="562.08" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="562.08" y1="288" x2="562.08" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="562.08" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">16</text>
+<line x1="590.71" y1="62" x2="590.71" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="590.71" y1="288" x2="590.71" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="590.71" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">17</text>
+<line x1="619.33" y1="62" x2="619.33" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="619.33" y1="288" x2="619.33" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="619.33" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">18</text>
+<line x1="647.96" y1="62" x2="647.96" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="647.96" y1="288" x2="647.96" y2="292" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="647.96" y="304.5" font-size="12.5" fill="#64748b" text-anchor="middle">19</text>
+<line x1="84" y1="288" x2="668" y2="288" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="288" x2="84" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="76" y="292.38" font-size="12.5" fill="#64748b" text-anchor="end">0</text>
+<line x1="84" y1="247.64" x2="668" y2="247.64" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="247.64" x2="84" y2="247.64" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="76" y="252.02" font-size="12.5" fill="#64748b" text-anchor="end">1</text>
+<line x1="84" y1="207.29" x2="668" y2="207.29" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="207.29" x2="84" y2="207.29" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="76" y="211.66" font-size="12.5" fill="#64748b" text-anchor="end">2</text>
+<line x1="84" y1="166.93" x2="668" y2="166.93" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="166.93" x2="84" y2="166.93" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="76" y="171.3" font-size="12.5" fill="#64748b" text-anchor="end">3</text>
+<line x1="84" y1="126.57" x2="668" y2="126.57" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="126.57" x2="84" y2="126.57" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="76" y="130.95" font-size="12.5" fill="#64748b" text-anchor="end">4</text>
+<line x1="84" y1="86.21" x2="668" y2="86.21" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="86.21" x2="84" y2="86.21" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="76" y="90.59" font-size="12.5" fill="#64748b" text-anchor="end">5</text>
+<line x1="84" y1="288" x2="668" y2="288" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="84" y1="62" x2="84" y2="288" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="376" y="323.88" font-size="13" fill="#334155" text-anchor="middle">스캔 번호</text>
+<text x="57" y="175" font-size="13" fill="#334155" text-anchor="middle" transform="rotate(-90 57 175)">검출 수</text>
+<rect x="95.16" y="166.93" width="17.75" height="121.07" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="123.79" y="126.57" width="17.75" height="161.43" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="181.05" y="166.93" width="17.75" height="121.07" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="209.67" y="207.29" width="17.75" height="80.71" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="238.3" y="126.57" width="17.75" height="161.43" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="266.93" y="166.93" width="17.75" height="121.07" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="324.18" y="86.21" width="17.75" height="201.79" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="352.81" y="166.93" width="17.75" height="121.07" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="381.44" y="166.93" width="17.75" height="121.07" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="410.07" y="126.57" width="17.75" height="161.43" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="438.69" y="207.29" width="17.75" height="80.71" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="495.95" y="126.57" width="17.75" height="161.43" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="524.58" y="166.93" width="17.75" height="121.07" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="553.2" y="247.64" width="17.75" height="40.36" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="581.83" y="86.21" width="17.75" height="201.79" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="610.46" y="126.57" width="17.75" height="161.43" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="639.09" y="126.57" width="17.75" height="161.43" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<rect x="149.27" y="62" width="24.05" height="226" rx="0" fill="#fee2e2" stroke="none" stroke-width="0" fill-opacity="0.9"/>
+<rect x="292.41" y="62" width="24.05" height="226" rx="0" fill="#fee2e2" stroke="none" stroke-width="0" fill-opacity="0.9"/>
+<rect x="464.17" y="62" width="24.05" height="226" rx="0" fill="#fee2e2" stroke="none" stroke-width="0" fill-opacity="0.9"/>
+<line x1="84" y1="152.68" x2="676" y2="152.68" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="7 4"/>
+<line x1="84" y1="172.98" x2="676" y2="172.98" stroke="#16a34a" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="682" y="136.68" font-size="13" fill="#b91c1c" font-weight="600">줄이 있는 스캔만</text>
+<text x="682" y="154.68" font-size="13" fill="#b91c1c" font-weight="600">평균 3.35</text>
+<text x="682" y="186.98" font-size="13" fill="#15803d" font-weight="600">스캔 20 개 전체</text>
+<text x="682" y="204.98" font-size="13" fill="#15803d" font-weight="600">평균 2.85</text>
+<rect x="682" y="256" width="16" height="20" rx="0" fill="#fee2e2" stroke="none" stroke-width="0" fill-opacity="0.9"/>
+<text x="706" y="271" font-size="13" fill="#334155">줄이 없는 스캔</text>
+</svg>

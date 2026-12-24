@@ -1,0 +1,40 @@
+<svg width="2580" height="1452" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 484" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="482.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">LoRA 의 구조</text>
+<rect x="124" y="262" width="406" height="202" rx="12" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4" stroke-dasharray="6 4" fill-opacity="0.35"/>
+<rect x="62" y="78" width="24" height="160" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="74" y="69" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="600" font-style="italic">x</text>
+<rect x="754" y="78" width="24" height="160" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="766" y="69" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="600" font-style="italic">h</text>
+<line x1="88" y1="158" x2="173" y2="158" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="176" y="78" width="160" height="160" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="256" y="155" font-size="19" fill="#1d4ed8" text-anchor="middle" font-weight="600" font-style="italic">W</text>
+<text x="256" y="179" font-size="13" fill="#334155" text-anchor="middle">학습하지 않는다</text>
+<text x="256" y="69" font-size="13.5" fill="#64748b" text-anchor="middle">d<tspan dy="3.38" font-size="9.72">in</tspan></text>
+<text x="345" y="94" font-size="13.5" fill="#64748b">d<tspan dy="3.38" font-size="9.72">out</tspan></text>
+<line x1="338" y1="158" x2="649" y2="158" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M74,240 L74,368 L173,368" fill="none" stroke="#ea580c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aea580c)"/>
+<rect x="176" y="356" width="160" height="24" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text x="256" y="373.8" font-size="16" fill="#c2410c" text-anchor="middle" font-weight="600" font-style="italic">A</text>
+<text x="256" y="348" font-size="13.5" fill="#64748b" text-anchor="middle">d<tspan dy="3.38" font-size="9.72">in</tspan></text>
+<text x="164" y="359" font-size="13.5" fill="#64748b" text-anchor="end" font-style="italic">r</text>
+<line x1="338" y1="368" x2="395" y2="368" stroke="#ea580c" stroke-width="1.8" marker-end="url(#aea580c)"/>
+<rect x="398" y="356" width="24" height="24" rx="3" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="410" y="399" font-size="13" fill="#334155" text-anchor="middle">길이 r</text>
+<line x1="424" y1="368" x2="475" y2="368" stroke="#ea580c" stroke-width="1.8" marker-end="url(#aea580c)"/>
+<rect x="478" y="288" width="24" height="160" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text x="490" y="373.8" font-size="16" fill="#c2410c" text-anchor="middle" font-weight="600" font-style="italic">B</text>
+<text x="490" y="280" font-size="13.5" fill="#64748b" text-anchor="middle" font-style="italic">r</text>
+<text x="471" y="304" font-size="13.5" fill="#64748b" text-anchor="end">d<tspan dy="3.38" font-size="9.72">out</tspan></text>
+<text x="138" y="283" font-size="13.5" fill="#c2410c" font-weight="600">학습하는 부분</text>
+<line x1="504" y1="368" x2="569" y2="368" stroke="#ea580c" stroke-width="1.8" marker-end="url(#aea580c)"/>
+<circle cx="596" cy="368" r="25" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<text x="596" y="373" font-size="14" fill="#c2410c" text-anchor="middle" font-weight="600">α/r</text>
+<text x="596" y="414" font-size="13" fill="#334155" text-anchor="middle">배율</text>
+<path d="M623,368 L668,368 L668,177" fill="none" stroke="#ea580c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aea580c)"/>
+<circle cx="668" cy="158" r="16" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="661" y1="158" x2="675" y2="158" stroke="#0f172a" stroke-width="2"/>
+<line x1="668" y1="151" x2="668" y2="165" stroke="#0f172a" stroke-width="2"/>
+<line x1="686" y1="158" x2="751" y2="158" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+</svg>

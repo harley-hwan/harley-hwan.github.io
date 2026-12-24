@@ -1,0 +1,48 @@
+<svg width="2580" height="1056" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 352" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<rect x="0.75" y="0.75" width="858.5" height="350.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">누가 다음 행동을 정하는가</text>
+<text x="306" y="72" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">대화형 도구</text>
+<text x="516" y="72" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">어시스턴트</text>
+<text x="726" y="72" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="600">에이전트</text>
+<text x="188" y="111" font-size="14" fill="#334155" text-anchor="end">목표를 정한다</text>
+<rect x="206" y="86" width="200" height="40" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="306" y="110.7" font-size="13.5" fill="#c2410c" text-anchor="middle" font-weight="600">사람</text>
+<rect x="416" y="86" width="200" height="40" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="516" y="110.7" font-size="13.5" fill="#c2410c" text-anchor="middle" font-weight="600">사람</text>
+<rect x="626" y="86" width="200" height="40" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="726" y="110.7" font-size="13.5" fill="#c2410c" text-anchor="middle" font-weight="600">사람</text>
+<text x="188" y="160" font-size="14" fill="#334155" text-anchor="end">초안을 만든다</text>
+<rect x="206" y="135" width="200" height="40" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="306" y="159.7" font-size="13.5" fill="#1d4ed8" text-anchor="middle" font-weight="600">모델</text>
+<rect x="416" y="135" width="200" height="40" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="516" y="159.7" font-size="13.5" fill="#1d4ed8" text-anchor="middle" font-weight="600">모델</text>
+<rect x="626" y="135" width="200" height="40" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="726" y="159.7" font-size="13.5" fill="#1d4ed8" text-anchor="middle" font-weight="600">모델</text>
+<text x="188" y="209" font-size="14" fill="#334155" text-anchor="end">다음 단계를 정한다</text>
+<rect x="206" y="184" width="200" height="40" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="306" y="208.7" font-size="13.5" fill="#c2410c" text-anchor="middle" font-weight="600">사람</text>
+<rect x="416" y="184" width="200" height="40" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="516" y="208.7" font-size="13.5" fill="#c2410c" text-anchor="middle" font-weight="600">사람</text>
+<rect x="626" y="184" width="200" height="40" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="726" y="208.7" font-size="13.5" fill="#1d4ed8" text-anchor="middle" font-weight="600">모델</text>
+<text x="188" y="258" font-size="14" fill="#334155" text-anchor="end">파일·도구에 반영한다</text>
+<rect x="206" y="233" width="200" height="40" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="306" y="257.7" font-size="13.5" fill="#c2410c" text-anchor="middle" font-weight="600">사람</text>
+<rect x="416" y="233" width="113.68" height="40" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="472.84" y="257.7" font-size="12" fill="#c2410c" text-anchor="middle" font-weight="600">사람이 받아들이면</text>
+<rect x="533.68" y="233" width="82.32" height="40" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="574.84" y="257.7" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="600">도구</text>
+<rect x="626" y="233" width="82.32" height="40" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="667.16" y="257.7" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="600">모델</text>
+<rect x="712.32" y="233" width="113.68" height="40" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="769.16" y="257.7" font-size="12" fill="#c2410c" text-anchor="middle" font-weight="600">위험하면 사람 승인</text>
+<text x="188" y="307" font-size="14" fill="#334155" text-anchor="end">결과를 확인한다</text>
+<rect x="206" y="282" width="200" height="40" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="306" y="306.7" font-size="13.5" fill="#c2410c" text-anchor="middle" font-weight="600">사람</text>
+<rect x="416" y="282" width="200" height="40" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="516" y="306.7" font-size="13.5" fill="#c2410c" text-anchor="middle" font-weight="600">사람</text>
+<rect x="626" y="282" width="98" height="40" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text x="675" y="306.7" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="600">모델이 시험</text>
+<rect x="728" y="282" width="98" height="40" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text x="777" y="306.7" font-size="12" fill="#c2410c" text-anchor="middle" font-weight="600">사람이 확정</text>
+</svg>

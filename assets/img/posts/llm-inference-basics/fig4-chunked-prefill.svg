@@ -1,0 +1,113 @@
+<svg width="2580" height="1176" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 392" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a94a3b8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><pattern id="hat" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#94a3b8" stroke-width="2" stroke-opacity="0.65"/></pattern></defs>
+<rect x="0.75" y="0.75" width="858.5" height="390.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">긴 입력을 통째로 넣을 때와 잘라 넣을 때</text>
+<line x1="224.6" y1="64" x2="224.6" y2="344" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="30" y="66" font-size="14.5" fill="#0f172a" font-weight="600">통째로</text>
+<text x="126" y="105" font-size="13" fill="#334155" text-anchor="end">요청 A</text>
+<text x="126" y="153" font-size="13" fill="#334155" text-anchor="end">요청 B</text>
+<rect x="141" y="86" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="169.2" y="86" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="197.4" y="86" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="225.6" y="86" width="336.4" height="28" rx="4" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3"/>
+<rect x="564" y="86" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="592.2" y="86" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="620.4" y="86" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="648.6" y="86" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="676.8" y="86" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="705" y="86" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="733.2" y="86" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="761.4" y="86" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="789.6" y="86" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="225.6" y="134" width="336.4" height="28" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<rect x="564" y="134" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="592.2" y="134" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="620.4" y="134" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="648.6" y="134" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="676.8" y="134" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="705" y="134" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="733.2" y="134" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="761.4" y="134" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="789.6" y="134" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="168.2" cy="77" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="196.4" cy="77" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="224.6" cy="77" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="591.2" cy="77" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="619.4" cy="77" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="647.6" cy="77" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="675.8" cy="77" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="704" cy="77" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="732.2" cy="77" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="760.4" cy="77" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="788.6" cy="77" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="816.8" cy="77" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="563" cy="125" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="591.2" cy="125" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="619.4" cy="125" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="647.6" cy="125" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="675.8" cy="125" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="704" cy="125" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="732.2" cy="125" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="760.4" cy="125" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="788.6" cy="125" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="816.8" cy="125" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M224.6,72 L224.6,67 L591.2,67 L591.2,72" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="407.9" y="61" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="600">ITL</text>
+<path d="M224.6,163 L224.6,168 L563,168 L563,163" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="393.8" y="183" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="600">TTFT</text>
+<text x="30" y="220" font-size="14.5" fill="#0f172a" font-weight="600">잘라서</text>
+<text x="126" y="259" font-size="13" fill="#334155" text-anchor="end">요청 A</text>
+<text x="126" y="307" font-size="13" fill="#334155" text-anchor="end">요청 B</text>
+<rect x="141" y="240" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="169.2" y="240" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="197.4" y="240" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="225.6" y="240" width="82.6" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="310.2" y="240" width="82.6" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="394.8" y="240" width="82.6" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="479.4" y="240" width="82.6" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="564" y="240" width="82.6" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="648.6" y="240" width="82.6" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="733.2" y="240" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="761.4" y="240" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="789.6" y="240" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="225.6" y="288" width="82.6" height="28" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<rect x="310.2" y="288" width="82.6" height="28" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<rect x="394.8" y="288" width="82.6" height="28" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<rect x="479.4" y="288" width="82.6" height="28" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<rect x="564" y="288" width="82.6" height="28" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<rect x="648.6" y="288" width="82.6" height="28" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<rect x="733.2" y="288" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="761.4" y="288" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="789.6" y="288" width="26.2" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="168.2" cy="231" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="196.4" cy="231" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="224.6" cy="231" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="309.2" cy="231" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="393.8" cy="231" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="478.4" cy="231" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="563" cy="231" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="647.6" cy="231" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="732.2" cy="231" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="760.4" cy="231" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="788.6" cy="231" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="816.8" cy="231" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="732.2" cy="279" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="760.4" cy="279" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="788.6" cy="279" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="816.8" cy="279" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M393.8,226 L393.8,221 L478.4,221 L478.4,226" fill="none" stroke="#16a34a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="436.1" y="215" font-size="12.5" fill="#16a34a" text-anchor="middle" font-weight="600">ITL</text>
+<path d="M224.6,317 L224.6,322 L732.2,322 L732.2,317" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="478.4" y="337" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="600">TTFT</text>
+<text x="218.6" y="62" font-size="12.5" fill="#64748b" text-anchor="end">B 도착</text>
+<line x1="140" y1="350" x2="826.8" y2="350" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#a94a3b8)"/>
+<text x="824.8" y="368" font-size="12.5" fill="#64748b" text-anchor="end">시간</text>
+<rect x="196" y="363" width="16" height="14" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<text x="219" y="374" font-size="12.5" fill="#334155">디코드</text>
+<rect x="282.5" y="363" width="16" height="14" rx="3" fill="#ffedd5" stroke="#ea580c" stroke-width="1.2"/>
+<text x="305.5" y="374" font-size="12.5" fill="#334155">프리필</text>
+<rect x="369" y="363" width="16" height="14" rx="3" fill="url(#hat)" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="392" y="374" font-size="12.5" fill="#334155">멈춤</text>
+<circle cx="449" cy="370" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="460" y="374" font-size="12.5" fill="#334155">토큰이 나온 때</text>
+</svg>
