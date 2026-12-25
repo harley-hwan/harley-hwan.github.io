@@ -6,7 +6,7 @@ slug: 'scaling-and-open-models'
 categories: [Dev, AI]
 series: ai
 series_order: 6
-tags: [ai, ax, llm, scaling-law, chinchilla, moe, distillation, open-weights, hugging-face, benchmark]
+tags: [ai, ai-theory, ax, llm, scaling-law, chinchilla, moe, distillation, open-weights, hugging-face, benchmark]
 math: true
 ---
 
@@ -70,6 +70,8 @@ $$
 Hoffmann et al.(2022)은 학습 토큰 수까지 바꿔 가며 모델을 400 개 넘게 학습해서 다시 맞췄다. 결론은 연산량이 늘면 모델 크기와 학습 토큰을 같은 비율로 늘려야 한다는 것이다. 주어진 연산량에서 손실이 가장 낮은 조합을 계산 최적(compute-optimal)이라 하며, 이때 파라미터 하나당 약 20 토큰을 학습한다.
 
 두 연구의 결론이 갈린 이유로 Hoffmann et al. 은 Kaplan et al. 이 모든 모델에 같은 학습 토큰 수와 학습률 스케줄을 쓴 점을 들었다. 뒤에 나온 분석(Pearce and Song, 2024)은 임베딩을 뺀 파라미터만 세고 작은 모델에서 잰 점을 주된 이유로 꼽는다.
+
+파라미터당 약 20 토큰이라는 비율은 상수가 아니라 학습 데이터와 설정에 따라 달라진다. Llama 3 보고서가 스케일링 법칙을 따로 맞춰 구한 계산 최적은 3.8×10²⁵ FLOP 에서 402B 파라미터와 16.55T 토큰으로, 파라미터당 약 41 토큰이다.
 
 Hoffmann et al. 은 손실을 세 항으로 나눠 맞췄다.
 
@@ -172,7 +174,7 @@ Qwen3-30B-A3B 는 메모리로는 30B 급 Dense 모델만큼 차지하지만 생
 
 여러 요청을 묶어 처리하면 읽는 바이트의 이점이 줄어든다. 토큰마다 고르는 전문가가 달라서 한 단계에서 읽는 전문가가 그 합집합이 되기 때문이다. 전문가 128 개 중 8 개를 고르게 무작위로 고른다고 가정하면, 토큰 8 개를 함께 처리할 때 한 층 전문가의 40 % 를, 32 개면 87 % 를 읽는다. 실제 라우터는 고르게 고르지 않으므로 어림값이다. 토큰당 연산이 적은 이점은 그대로 남는다.
 
-KV 캐시는 전문가 수가 아니라 어텐션 구성이 정한다. Qwen3-30B-A3B 는 총 파라미터가 Llama 3.1 8B 의 네 배 가까운데도 BF16 으로 둔 토큰당 KV 캐시는 96 KiB 로, 8B 의 128 KiB 보다 작다. 층은 더 많지만 키·값 헤드가 절반이기 때문이다. RTX A6000 서버에서 Qwen4-35B-A3B 를 어떻게 판단했는지는 [11장](/posts/llm-server-build/) 3절에 있다.
+KV 캐시는 전문가 수가 아니라 어텐션 구성이 정한다. Qwen3-30B-A3B 는 총 파라미터가 Llama 3.1 8B 의 네 배 가까운데도 BF16 으로 둔 토큰당 KV 캐시는 96 KiB 로, 8B 의 128 KiB 보다 작다. 층은 더 많지만 키·값 헤드가 절반이기 때문이다. RTX A6000 서버에서 Qwen4-35B-A3B 를 어떻게 판단했는지는 [실습 1장](/posts/llm-server-design/) 3절에 있다.
 
 * * *
 
@@ -195,7 +197,7 @@ KV 캐시는 전문가 수가 아니라 어텐션 구성이 정한다. Qwen3-30B
 | Instruct | 지시 튜닝과 선호 학습을 더함 | 채팅 템플릿에 맞춰 지시를 따른다. 서버의 기본 모델 |
 | Thinking | 답 전에 추론 과정을 길게 생성하도록 학습(추론 모델) | 수학, 코드, 계획 문제에 강하지만 답 하나에 드는 토큰과 시간이 크게 는다 |
 
-Qwen3 는 2025년 4월에 한 모델에 두 동작을 넣고 `enable_thinking` 으로 바꾸다가, 7월 갱신판에서 생각 블록을 내지 않는 `Instruct-2507` 과 생각 전용 `Thinking-2507` 로 나눴다. 서버에서 생각 모드를 어떻게 두는지는 [11장](/posts/llm-server-build/) 3절에 있다.
+Qwen3 는 2025년 4월에 한 모델에 두 동작을 넣고 `enable_thinking` 으로 바꾸다가, 7월 갱신판에서 생각 블록을 내지 않는 `Instruct-2507` 과 생각 전용 `Thinking-2507` 로 나눴다. 서버에서 생각 모드를 어떻게 두는지는 [실습 1장](/posts/llm-server-design/) 3절에 있다.
 
 * * *
 
@@ -225,6 +227,9 @@ OSI 가 살펴본 모델 가운데 OLMo, Pythia, Amber, CrystalCoder, T5 는 이
 | Mistral | Mistral AI | Mistral Large 3(2025), Small 4·Medium 3.5·Large 4(2026) | Large 3 와 Small 4 는 Apache 2.0, Medium 3.5 와 Large 4 는 MIT 를 고친 별도 라이선스 |
 | Gemma | Google DeepMind | Gemma 3(2025), Gemma 4(2026) | Gemma 3 은 Gemma 이용 약관, Gemma 4 는 Apache 2.0 |
 | DeepSeek | DeepSeek | R1·V3.2(2025), V4·V4.1-Flash(2026) | R1 이후 언어 모델은 MIT |
+| Kimi | Moonshot AI | K2.6·K3·K3.1-Pro(2026) | K2.6 은 MIT 를 고친 라이선스, K3 와 K3.1-Pro 는 별도 라이선스 |
+| GLM | Z.ai | GLM-5.2·5.3·5.3-Flash·5.4(2026) | 5.2 와 5.3-Flash 는 MIT, 5.3 과 5.4 는 별도 라이선스 |
+| Nemotron | NVIDIA | Nemotron 3 Ultra·3.5 Lightning(2026) | OpenMDW 1.1 |
 | gpt-oss | OpenAI | gpt-oss-120b·20b(2025) | Apache 2.0 |
 | Phi | Microsoft | Phi-4 14B(2024), Phi-4-reasoning-vision-15B(2026) | MIT |
 | OLMo | Ai2 | Olmo 3·3.1(2025) | Apache 2.0, 학습 데이터와 코드까지 공개 |
@@ -254,7 +259,7 @@ _그림 6. 30B 로는 메모리를, A3B 로는 생성 속도의 상한을 어림
 
 Llama 4 처럼 활성 파라미터만 이름에 쓴 계열도 있고, Qwen4-35B-A3B 처럼 따로 붙은 임베딩 20B 가 이름에 없는 모델도 있다. 메모리를 계산하기 전에 모델 카드나 config.json 으로 총 파라미터를 확인한다.
 
-`Q4_K_M` 의 K 는 llama.cpp 의 k-quant 방식이다. 기본이 되는 Q4_K 는 가중치당 4.5 비트고, M 은 `attn_v` 와 `ffn_down` 텐서의 절반을 6 비트 형식(Q6_K)으로 두는 혼합이다. 그래서 파일은 4 비트로 어림한 것보다 크다. Llama 3.1 8B 는 평균 4.89 비트, 4.91 GB 다. 블록 구조는 [7장](/posts/llm-inference-basics/) 4절에 있다.
+`Q4_K_M` 의 K 는 llama.cpp 의 k-quant 방식이다. 기본이 되는 Q4_K 는 가중치당 4.5 비트고, M 은 `attn_v` 와 `ffn_down` 텐서의 절반을 6 비트 형식(Q6_K)으로 두는 혼합이다. 그래서 파일은 4 비트로 어림한 것보다 크다. Llama 3.1 8B 는 가중치당 평균 4.89 비트이고, 토크나이저까지 든 파일은 4.92 GB 다. 블록 구조는 [7장](/posts/llm-inference-basics/) 4절에 있다.
 
 ### 저장소 파일
 
@@ -309,6 +314,8 @@ Qwen3 계열 MoE 모델의 config.json 에는 `num_experts`, `num_experts_per_to
 
 공개된 지 오래된 벤치마크일수록 문제와 정답이 웹에 퍼져 학습 데이터에 섞이는 오염(contamination)이 생기기 쉽다. Zhang et al.(2024)이 초등 수학 벤치마크 GSM8k 와 같은 형식의 새 문제 GSM1k 로 다시 재 보니 정답률이 최대 8 포인트 떨어졌고, 몇몇 모델 계열은 거의 모든 크기에서 과적합 징후를 보였다.
 
+공개 저장소의 이슈로 만든 SWE-bench 에서도 오염이 확인됐다. OpenAI 는 2026년 2월, SWE-bench 에서 500 문제를 추린 SWE-bench Verified 의 점수를 더는 발표하지 않겠다고 했다. 시험한 주요 모델이 모두 일부 문제에서 정답 수정본이나 문제 설명의 세부를 그대로 재현했기 때문이다. 문제 자체의 결함도 있었다. 자사 모델 o3 가 안정적으로 풀지 못한 138 문제를 검토해 보니 59.4 % 는 채점용 시험이나 문제 설명이 잘못돼 있었다. 대신 권했던 SWE-bench Pro 도 7월에 약 30 % 의 문제에 결함이 있다고 추정하고 권고를 거두었다.
+
 모델 카드의 점수는 예시 개수, 생각 모드, 샘플링 설정을 모델마다 다르게 잰 경우가 많아 표끼리 바로 비교하기 어렵다. 후보를 줄이는 데만 쓰고 최종 선택은 내 작업으로 만든 평가 세트로 한다. 평가 세트를 만드는 방법은 [10장](/posts/ax-pilot-evaluation/) 5절에 있다.
 
 * * *
@@ -336,7 +343,7 @@ Qwen3 계열 MoE 모델의 config.json 에는 `num_experts`, `num_experts_per_to
 - T. Brown et al., *Language Models are Few-Shot Learners*, NeurIPS, 2020 — GPT-3 의 학습 토큰과 연산량
 - H. Touvron et al., *LLaMA: Open and Efficient Foundation Language Models*, arXiv:2302.13971, 2023 — 학습 토큰과 추론 예산
 - Meta, *Llama 2·Llama 3 Model Card*, github.com/meta-llama — 학습 토큰
-- A. Grattafiori et al., *The Llama 3 Herd of Models*, arXiv:2407.21783, 2024 — 405B 의 연산량, 작은 모델의 학습 길이
+- A. Grattafiori et al., *The Llama 3 Herd of Models*, arXiv:2407.21783, 2024 — 405B 의 연산량과 계산 최적, 작은 모델의 학습 길이
 - Qwen Team, *Qwen2.5 Technical Report*, arXiv:2412.15115, 2024 — 학습 토큰 18T
 - Qwen Team, *Qwen3 Technical Report*, arXiv:2505.09388, 2025 — 학습 토큰, MoE 구성, 증류
 - DeepSeek-AI, *DeepSeek-V3 Technical Report*, arXiv:2412.19437, 2024 — 파라미터, 학습 토큰, 전문가 구성
@@ -359,4 +366,5 @@ Qwen3 계열 MoE 모델의 config.json 에는 `num_experts`, `num_experts_per_to
 - M. Chen et al., *Evaluating Large Language Models Trained on Code*, arXiv:2107.03374, 2021 — HumanEval
 - N. Jain et al., *LiveCodeBench*, arXiv:2403.07974, 2024 — 코드 벤치마크
 - C. Jimenez et al., *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?*, ICLR, 2024 — 저장소 이슈 해결 벤치마크
+- OpenAI, *Why SWE-bench Verified no longer measures frontier coding capabilities*, *Separating signal from noise in coding evaluations*, openai.com, 2026 — SWE-bench Verified 의 오염, Verified 와 Pro 의 문제 결함
 - H. Zhang et al., *A Careful Examination of Large Language Model Performance on Grade School Arithmetic*, arXiv:2405.00332, 2024 — GSM1k 와 오염

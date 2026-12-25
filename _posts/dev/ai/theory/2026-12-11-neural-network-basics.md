@@ -6,7 +6,7 @@ slug: 'neural-network-basics'
 categories: [Dev, AI]
 series: ai
 series_order: 2
-tags: [ai, ax, llm, neural-network, backpropagation, gradient-descent, activation-function, loss-function, overfitting]
+tags: [ai, ai-theory, ax, llm, neural-network, backpropagation, gradient-descent, activation-function, loss-function, overfitting]
 math: true
 ---
 
@@ -145,7 +145,7 @@ _그림 2. 왼쪽은 직선 하나로 가른 결과로, 어떻게 그어도 적�
 
 sigmoid 는 $\sigma(z) = 1/(1+e^{-z})$ 로 출력을 0 과 1 사이로 누르고, tanh 는 −1 과 1 사이로 누른다. 둘 다 오래 쓰였지만 입력이 크거나 작으면 그래프가 평평해져 미분값이 0 에 가까워진다. 6절에서 보듯 학습 신호는 층을 거꾸로 지나며 이 미분값을 곱해 가므로, 층이 깊을수록 앞쪽 층에 닿는 신호가 작아진다. 이것을 기울기 소실(vanishing gradient)이라 한다. sigmoid 의 미분은 가장 큰 $z=0$ 에서도 0.25 라서, 가중치를 빼고 미분값만 보면 열 층을 지나며 많아야 $0.25^{10} \approx 9.5 \times 10^{-7}$ 배로 줄어든다.
 
-ReLU(rectified linear unit)는 $\max(0, z)$ 다. 양수 쪽 미분이 늘 1 이라 활성화 함수 때문에 신호가 줄지는 않고, 계산이 비교 한 번으로 끝난다. 깊은 신경망에서 오랫동안 기본으로 쓰였다.
+ReLU(rectified linear unit)는 $\max(0, z)$ 다. 양수 쪽 미분이 늘 1 이라 가중합이 양수인 뉴런에서는 신호가 줄지 않고, 계산이 비교 한 번으로 끝난다. 깊은 신경망에서 오랫동안 기본으로 쓰였다. 대신 음수 쪽 미분은 0 이다. 모든 입력에서 가중합이 음수가 된 뉴런은 출력도 학습 신호도 0 이라 가중치가 더 고쳐지지 않는다. 이것을 dying ReLU 라 한다.
 
 LLM 은 ReLU 를 매끄럽게 만든 함수를 쓴다. GELU 는 $z \cdot \Phi(z)$ 이고 $\Phi$ 는 표준정규분포의 누적분포함수다. BERT 와 GPT 가 이것을 썼다. SiLU 는 $z \cdot \sigma(z)$ 이고 Swish 라고도 부른다. Llama 의 SwiGLU 는 SiLU 를 거친 값에 다른 행렬 곱의 결과를 원소끼리 곱해, 한쪽 출력이 다른 쪽을 얼마나 통과시킬지 정하게 한다. MLP 의 행렬이 셋인 이유가 이것이다.
 
@@ -232,7 +232,9 @@ $$
 m \leftarrow \beta_1 m + (1-\beta_1)\, g, \qquad v \leftarrow \beta_2 v + (1-\beta_2)\, g^2, \qquad w \leftarrow w - \eta \, \frac{\hat{m}}{\sqrt{\hat{v}} + \epsilon}
 $$
 
-$g$ 는 이번 스텝의 기울기이고, $\hat{m}$ 과 $\hat{v}$ 는 0 에서 출발한 초반 영향을 보정한 값이다. 논문의 기본값은 $\beta_1 = 0.9$, $\beta_2 = 0.999$ 다. 기울기를 그 파라미터의 평소 크기로 나누는 것이라, 기울기가 큰 파라미터와 작은 파라미터가 비슷한 보폭으로 움직인다. Llama 3 는 가중치 감쇠(weight decay)를 따로 떼어 처리하는 변형인 AdamW 로 학습했다.
+$g$ 는 이번 스텝의 기울기이고, $\hat{m}$ 과 $\hat{v}$ 는 0 에서 출발한 초반 영향을 보정한 값이다. 논문의 기본값은 $\beta_1 = 0.9$, $\beta_2 = 0.999$ 다. 기울기를 그 파라미터의 평소 크기로 나누는 것이라, 기울기가 큰 파라미터와 작은 파라미터가 비슷한 보폭으로 움직인다.
+
+Llama 3 는 Adam 의 변형인 AdamW 로 학습했다. 학습할 때는 가중치가 지나치게 커지지 않게 스텝마다 0 쪽으로 조금씩 줄이기도 하는데, 이것을 가중치 감쇠(weight decay)라 한다. 줄이는 몫을 기울기 $g$ 에 더해 넣으면 그 몫까지 $\sqrt{\hat{v}}$ 로 나뉘어, 기울기가 큰 파라미터일수록 덜 줄어든다. AdamW 는 줄이는 몫을 $g$ 에 넣지 않고 가중치에서 바로 뺀다(Loshchilov, Hutter, 2019).
 
 메모리 쪽에서 볼 점은 $m$ 과 $v$ 가 파라미터마다 하나씩 있다는 것이다. 파라미터가 $N$ 개면 상태는 $2N$ 개다. FP32 로 두면 8B 모델에서 Adam 상태만 $8.03 \times 10^9 \times 8$ 바이트, 64.24 GB 다.
 
@@ -308,7 +310,7 @@ $$
 | 파라미터당 메모리 | BF16 가중치 2 바이트 | 16 바이트 (BF16 가중치 2, 기울기 2, FP32 가중치 사본 4, Adam 상태 8) |
 | 중간값 | 층을 지나면 버리고, 다음 토큰에 다시 쓸 키와 값만 KV 캐시로 남긴다 | 역방향이 끝날 때까지 활성값을 남겨 둔다 |
 
-혼합 정밀도(mixed precision)에서는 순방향과 역방향을 16 비트로 계산하고, 갱신은 FP32 로 둔 가중치 사본에 한다. **같은 모델이라도 학습은 토큰당 연산이 세 배, 파라미터당 메모리가 여덟 배이고, 여기에 활성값이 따로 붙는다.** 70B 모델이면 BF16 추론의 가중치가 141.11 GB 이고, 전체 학습은 파라미터당 16 바이트만으로 1,128.9 GB 다.
+혼합 정밀도(mixed precision)에서는 순방향과 역방향을 16 비트로 계산하고, 갱신은 FP32 로 둔 가중치 사본에 한다. **같은 모델이라도 학습은 토큰당 연산이 세 배, 파라미터당 메모리가 여덟 배이고, 여기에 활성값이 따로 붙는다.** 파라미터가 705.5 억 개인 Llama 3.1 70B 면 BF16 추론의 가중치가 141.11 GB 이고, 전체 학습은 파라미터당 16 바이트만으로 1,128.9 GB 다.
 
 ![추론과 학습에 드는 메모리](/assets/img/posts/neural-network-basics/fig6-train-memory.svg){: width="860"}
 _그림 6. Llama 3.1 8B 를 돌리고 학습할 때 파라미터 때문에 드는 메모리. 전체 학습은 Adam 상태가 절반을 차지한다. 점선은 문맥 길이와 배치에 따라 달라지는 몫으로, 학습에서는 파라미터 몫만큼 커질 수 있다._
@@ -330,6 +332,8 @@ _그림 6. Llama 3.1 8B 를 돌리고 학습할 때 파라미터 때문에 드�
 - **시험 데이터(test set)** — 모든 선택이 끝난 뒤 마지막에 한 번 성능을 잰다
 
 시험 데이터를 따로 두는 이유는, 검증 점수를 보며 선택을 거듭하면 그 선택이 검증 데이터에 맞춰져 검증 점수가 새 데이터에서의 성능보다 좋게 나오기 때문이다.
+
+무엇을 단위로 나눌지도 정해야 한다. 2절의 표적 분류기라면 표적을 한 번 측정하는 동안 스펙트로그램이 여러 장 나오고, 이웃한 것끼리는 아주 비슷하다. 이것을 낱장으로 섞어 나누면 학습 데이터와 거의 같은 표본이 시험 데이터에도 들어가, 시험 점수가 새 측정에서의 성능보다 높게 나온다. 학습할 때 몰라야 할 정보가 이렇게 섞여 들어가는 것을 데이터 누수(data leakage)라 한다. 같은 측정에서 나온 스펙트로그램은 한데 묶어 셋 중 한쪽에만 넣는다.
 
 ### 다항식으로 본 과적합
 
@@ -377,7 +381,9 @@ _그림 7. 차수를 올리면 학습 오차는 계속 줄지만 검증 오차�
 - D. E. Rumelhart, G. E. Hinton, R. J. Williams, "Learning Representations by Back-Propagating Errors", *Nature*, 1986 — 역전파
 - K. He, X. Zhang, S. Ren, J. Sun, "Deep Residual Learning for Image Recognition", *CVPR*, 2016 — 잔차 연결
 - D. P. Kingma, J. Ba, "Adam: A Method for Stochastic Optimization", *ICLR*, 2015 — Adam 의 갱신 식과 기본값
+- I. Loshchilov, F. Hutter, "Decoupled Weight Decay Regularization", *ICLR*, 2019 — 가중치 감쇠를 기울기와 따로 적용하는 AdamW
 - V. Nair, G. E. Hinton, "Rectified Linear Units Improve Restricted Boltzmann Machines", *ICML*, 2010 — ReLU
+- L. Lu, Y. Shin, Y. Su, G. E. Karniadakis, "Dying ReLU and Initialization: Theory and Numerical Examples", arXiv:1903.06733, 2019 — 모든 입력에 0 만 내는 ReLU 뉴런
 - D. Hendrycks, K. Gimpel, "Gaussian Error Linear Units (GELUs)", arXiv:1606.08415, 2016 — GELU
 - S. Elfwing, E. Uchibe, K. Doya, "Sigmoid-Weighted Linear Units for Neural Network Function Approximation in Reinforcement Learning", *Neural Networks*, 2018 — SiLU
 - N. Shazeer, "GLU Variants Improve Transformer", arXiv:2002.05202, 2020 — SwiGLU
@@ -389,3 +395,4 @@ _그림 7. 차수를 올리면 학습 오차는 계속 줄지만 검증 오차�
 - T. Chen, B. Xu, C. Zhang, C. Guestrin, "Training Deep Nets with Sublinear Memory Cost", arXiv:1604.06174, 2016 — 활성값 재계산
 - V. Korthikanti et al., "Reducing Activation Recomputation in Large Transformer Models", arXiv:2205.05198, 2022 — 층마다 저장하는 활성값의 크기
 - P. Nakkiran et al., "Deep Double Descent: Where Bigger Models and More Data Hurt", arXiv:1912.02292, 2019 — 모델을 키우면 검증 오차가 다시 내려가는 현상
+- scikit-learn, *Cross-validation: evaluating estimator performance* 문서 — 같은 무리에서 나온 표본을 한쪽에만 넣는 분할

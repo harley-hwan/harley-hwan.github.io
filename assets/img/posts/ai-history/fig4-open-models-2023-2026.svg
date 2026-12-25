@@ -56,6 +56,8 @@
 <text x="586.67" y="246" font-size="12.5" fill="#0f172a" text-anchor="middle">gpt-oss</text>
 <path d="M703.1,251.5 A5.5,5.5 0 0 0 703.1,262.5 Z" fill="#2563eb"/><path d="M703.1,251.5 A5.5,5.5 0 0 1 703.1,262.5 Z" fill="#ea580c"/>
 <text x="703.1" y="246" font-size="12.5" fill="#0f172a" text-anchor="middle">Gemma 4</text>
+<circle cx="759.38" cy="257" r="5.2" fill="#ea580c" stroke="#ea580c" stroke-width="0.6"/>
+<text x="753.38" y="246" font-size="12.5" fill="#0f172a">Kimi K3</text>
 <line x1="20" y1="287" x2="840" y2="287" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4"/>
 <text x="22" y="307" font-size="12.5" fill="#64748b" font-weight="600">실행 도구</text>
 <text x="22" y="335" font-size="14" fill="#0f172a" font-weight="600">개인 PC</text>

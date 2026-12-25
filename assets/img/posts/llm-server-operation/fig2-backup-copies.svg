@@ -1,0 +1,66 @@
+<svg width="2580" height="1188" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 396" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs></defs>
+<rect x="0.75" y="0.75" width="858.5" height="394.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">사고마다 남는 사본이 다르다</text>
+<rect x="214" y="62" width="148" height="40" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="288.0" y="87" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">미러링한 디스크</text>
+<rect x="370" y="62" width="148" height="40" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="444.0" y="87" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">같은 디스크의 사본</text>
+<rect x="526" y="62" width="148" height="40" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="600.0" y="87" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">서버가 쓰는 NAS</text>
+<rect x="682" y="62" width="148" height="40" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="756.0" y="87" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">떼어 둔 매체</text>
+<text x="194" y="146" font-size="13.4" fill="#0f172a" text-anchor="end" font-weight="600">디스크 한 장 고장</text>
+<rect x="214" y="116" width="148" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.1"/>
+<circle cx="262.0" cy="140" r="7" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+<text x="278.0" y="144.5" font-size="13" fill="#0f172a">남는다</text>
+<rect x="370" y="116" width="148" height="48" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.1"/>
+<path d="M412.0,134 l12,12 m0,-12 l-12,12" stroke="#dc2626" stroke-width="2.4" fill="none"/>
+<text x="434.0" y="144.5" font-size="13" fill="#0f172a">잃는다</text>
+<rect x="526" y="116" width="148" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.1"/>
+<circle cx="574.0" cy="140" r="7" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+<text x="590.0" y="144.5" font-size="13" fill="#0f172a">남는다</text>
+<rect x="682" y="116" width="148" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.1"/>
+<circle cx="730.0" cy="140" r="7" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+<text x="746.0" y="144.5" font-size="13" fill="#0f172a">남는다</text>
+<text x="194" y="204" font-size="13.4" fill="#0f172a" text-anchor="end" font-weight="600">실수로 삭제</text>
+<rect x="214" y="174" width="148" height="48" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.1"/>
+<path d="M256.0,192 l12,12 m0,-12 l-12,12" stroke="#dc2626" stroke-width="2.4" fill="none"/>
+<text x="278.0" y="202.5" font-size="13" fill="#0f172a">잃는다</text>
+<rect x="370" y="174" width="148" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.1"/>
+<circle cx="418.0" cy="198" r="7" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+<text x="434.0" y="202.5" font-size="13" fill="#0f172a">남는다</text>
+<rect x="526" y="174" width="148" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.1"/>
+<circle cx="574.0" cy="198" r="7" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+<text x="590.0" y="202.5" font-size="13" fill="#0f172a">남는다</text>
+<rect x="682" y="174" width="148" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.1"/>
+<circle cx="730.0" cy="198" r="7" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+<text x="746.0" y="202.5" font-size="13" fill="#0f172a">남는다</text>
+<text x="194" y="262" font-size="13.4" fill="#0f172a" text-anchor="end" font-weight="600">침입자가 삭제</text>
+<rect x="214" y="232" width="148" height="48" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.1"/>
+<path d="M256.0,250 l12,12 m0,-12 l-12,12" stroke="#dc2626" stroke-width="2.4" fill="none"/>
+<text x="278.0" y="260.5" font-size="13" fill="#0f172a">잃는다</text>
+<rect x="370" y="232" width="148" height="48" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.1"/>
+<path d="M412.0,250 l12,12 m0,-12 l-12,12" stroke="#dc2626" stroke-width="2.4" fill="none"/>
+<text x="434.0" y="260.5" font-size="13" fill="#0f172a">잃는다</text>
+<rect x="526" y="232" width="148" height="48" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.1"/>
+<path d="M568.0,250 l12,12 m0,-12 l-12,12" stroke="#dc2626" stroke-width="2.4" fill="none"/>
+<text x="590.0" y="260.5" font-size="13" fill="#0f172a">잃는다</text>
+<rect x="682" y="232" width="148" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.1"/>
+<circle cx="730.0" cy="256" r="7" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+<text x="746.0" y="260.5" font-size="13" fill="#0f172a">남는다</text>
+<text x="194" y="320" font-size="13.4" fill="#0f172a" text-anchor="end" font-weight="600">서버 파손, 도난</text>
+<rect x="214" y="290" width="148" height="48" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.1"/>
+<path d="M256.0,308 l12,12 m0,-12 l-12,12" stroke="#dc2626" stroke-width="2.4" fill="none"/>
+<text x="278.0" y="318.5" font-size="13" fill="#0f172a">잃는다</text>
+<rect x="370" y="290" width="148" height="48" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.1"/>
+<path d="M412.0,308 l12,12 m0,-12 l-12,12" stroke="#dc2626" stroke-width="2.4" fill="none"/>
+<text x="434.0" y="318.5" font-size="13" fill="#0f172a">잃는다</text>
+<rect x="526" y="290" width="148" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.1"/>
+<circle cx="574.0" cy="314" r="7" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+<text x="590.0" y="318.5" font-size="13" fill="#0f172a">남는다</text>
+<rect x="682" y="290" width="148" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.1"/>
+<circle cx="730.0" cy="314" r="7" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+<text x="746.0" y="318.5" font-size="13" fill="#0f172a">남는다</text>
+<text x="430" y="374" font-size="12.4" fill="#64748b" text-anchor="middle">떼어 둔 매체는 다른 장소에 보관한 경우다</text>
+</svg>

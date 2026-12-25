@@ -6,7 +6,7 @@ slug: 'llm-basics'
 categories: [Dev, AI]
 series: ai
 series_order: 4
-tags: [ai, ax, llm, tokenizer, bpe, transformer, attention, sampling, kv-cache, hallucination]
+tags: [ai, ai-theory, ax, llm, tokenizer, bpe, transformer, attention, sampling, kv-cache, hallucination]
 math: true
 ---
 
@@ -111,7 +111,7 @@ Llama 3.1 8B 는 이런 층이 32 개다. 마지막 층을 지난 벡터를 한 
 | 출력 층 (어휘 점수) | 5.25 억 | 6.5 % |
 | 합계 | 80.30 억 | 100 % |
 
-파라미터의 70 % 가 MLP 에 있다. MLP 층은 특정 문구가 들어오면 그 뒤에 나올 법한 단어 쪽으로 출력을 미는 기억처럼 동작한다는 분석이 있고(Geva et al., 2021), 사실을 떠올릴 때는 가운데 층들의 MLP 가 큰 역할을 한다는 결과도 있다(Meng et al., 2022). 다만 사실이 출처와 함께 적혀 있는 것은 아니라서, 모델은 자기 답의 근거 문서를 댈 수 없다.
+파라미터의 70 % 가 MLP 에 있다. MLP 층은 특정 문구가 들어오면 그 뒤에 나올 법한 단어 쪽으로 출력을 미는 기억처럼 동작한다는 분석이 있고(Geva et al., 2021), 사실을 떠올릴 때는 가운데 층들의 MLP 가 큰 역할을 한다는 결과도 있다(Meng et al., 2022). 다만 사실이 출처와 함께 적혀 있는 것은 아니다. 근거 문서를 입력에 넣지 않고 출처를 물으면 없는 문서를 지어낼 수 있으므로, 이때 모델이 댄 출처는 원문을 찾아 확인해야 한다.
 
 * * *
 
@@ -150,7 +150,7 @@ $T=1.5$ 에서는 '칼만' 같은 엉뚱한 후보도 3.8 % 확률로 뽑힌다.
 
 코드, 표 추출, 형식이 정해진 문서처럼 정답에 가까운 출력이 필요하면 온도를 낮추고, 아이디어를 여러 개 받아 보고 싶을 때는 올린다. 출발점은 모델 제작자가 권하는 값이다. 이 값은 모델 저장소의 `generation_config.json` 에 들어 있다. 모델을 서버로 띄우는 프로그램인 vLLM 은 따로 정하지 않으면 이 값을 쓴다.
 
-답하기 전에 추론 과정을 길게 생성하는 모델(5절)은 따로 본다. Qwen3-8B 모델 카드는 이때 온도를 0 으로 두면 같은 말을 끝없이 되풀이할 수 있다고 경고한다. 권하는 값도 모드마다 달라서, Qwen3.8-27B 는 추론 과정을 생성할 때 1.0, 끄고 쓸 때 0.7 이다. 이 모델의 `generation_config.json` 에는 1.0 만 들어 있으므로 끄고 쓰는 서버에서는 0.7 로 바꿔 둔다.
+답하기 전에 추론 과정을 길게 생성하는 모델(5절)은 따로 본다. Qwen3-8B 모델 카드는 이때 온도를 0 으로 두면 같은 말을 끝없이 되풀이할 수 있다고 경고한다. 권하는 값도 모드마다 달라서, Qwen3.8-27B 는 추론 과정을 생성할 때 온도 1.0 과 top-p 0.95, 끄고 쓸 때 온도 0.7 과 top-p 0.80 이다. 끄고 쓸 때는 이미 나온 토큰의 점수를 깎아 되풀이를 줄이는 presence penalty 도 1.5 로 권한다. 이 모델의 `generation_config.json` 에는 추론 과정을 생성할 때의 값만 들어 있으므로, 끄고 쓰는 서버에서는 끌 때의 값으로 바꿔 둔다.
 
 ### 온도 0 과 재현성
 
@@ -182,6 +182,8 @@ $T=1.5$ 에서는 '칼만' 같은 엉뚱한 후보도 3.8 % 확률로 뽑힌다.
 
 추론 모델은 수학 문제의 답이나 코드의 시험 통과처럼 맞았는지를 프로그램이 채점할 수 있는 문제를 풀게 하고, 맞힌 풀이에 보상을 주는 강화학습으로 만든다(DeepSeek-AI, 2025). 여러 단계를 거쳐야 하는 수학, 코드, 계획 문제에서 정확도가 오른다. 중간 과정도 토큰이라서 답 하나에 드는 시간과 토큰은 크게 늘어난다. 요청마다 이 과정을 켜고 끌 수 있는 모델이 많고, 이것을 흔히 생각(thinking) 모드라 부른다. 간단한 요약이나 형식 변환에는 끄고 쓴다.
 
+중간 과정에 적힌 이유가 답을 낸 실제 이유와 같다는 보장은 없다. 프롬프트에 힌트를 넣은 실험에서는, 모델이 힌트를 써서 답하고도 중간 과정에 그 사실을 밝힌 비율이 20 % 를 밑도는 경우가 많았다(Chen et al., 2025). 중간 과정이 그럴듯해도 답은 따로 확인한다.
+
 ### 학습 시점 이후의 일
 
 모델은 학습 데이터를 모은 시점 이후의 일을 모른다. 공개된 적 없는 글은 처음부터 본 적이 없다. 비공개 규격, 우리 코드베이스의 함수 이름, 지난달 시험 결과는 어떤 모델도 학습하지 않았다. 이런 것을 물으려면 해당 자료를 입력에 함께 넣어 줘야 한다.
@@ -207,7 +209,7 @@ $$
 \text{토큰당 바이트} = 2 \times L \times n_{kv} \times d_{head} \times b
 $$
 
-$L$ 은 층 수, $n_{kv}$ 는 키·값 헤드 수, $d_{head}$ 는 헤드 하나의 차원, $b$ 는 값 하나의 바이트 수다. Llama 3.1 8B 는 $L=32$, $n_{kv}=8$, $d_{head}=128$ 이고, 값을 16 비트 부동소수점인 FP16 으로 저장하면 $b=2$ 라서 토큰당 131,072 바이트, 곧 128 KiB 다. 일부 층을 크기가 정해진 상태만 들고 가는 선형 어텐션(linear attention)으로 바꾼 모델은 이보다 적게 쌓이며, 그 계산은 [11장](/posts/llm-server-build/) 3절에 있다.
+$L$ 은 층 수, $n_{kv}$ 는 키·값 헤드 수, $d_{head}$ 는 헤드 하나의 차원, $b$ 는 값 하나의 바이트 수다. Llama 3.1 8B 는 $L=32$, $n_{kv}=8$, $d_{head}=128$ 이고, 값을 16 비트 부동소수점인 FP16 으로 저장하면 $b=2$ 라서 토큰당 131,072 바이트, 곧 128 KiB 다. 일부 층을 크기가 정해진 상태만 들고 가는 선형 어텐션(linear attention)으로 바꾼 모델은 이보다 적게 쌓이며, 그 계산은 [실습 1장](/posts/llm-server-design/) 3절에 있다.
 
 | 컨텍스트 길이 | KV 캐시 (GQA, 키·값 8 벌) | 키·값을 32 벌 다 만들 때 |
 | ---: | ---: | ---: |
@@ -251,7 +253,7 @@ $L$ 은 층 수, $n_{kv}$ 는 키·값 헤드 수, $d_{head}$ 는 헤드 하나�
 - 코드는 컴파일과 시험으로 확인한다. 없는 함수는 컴파일러가 바로 잡는다
 - 확인할 수 없는 숫자와 고유명사는 원문을 보기 전까지 쓰지 않는다
 
-**확인할 방법이 있는 출력만 그대로 쓴다.** 업무에 붙일 곳을 고를 때도 이 기준을 먼저 본다.
+**확인한 출력만 쓴다.** 업무에 붙일 곳을 고를 때도 결과를 확인할 방법이 있는지를 먼저 본다.
 
 * * *
 
@@ -285,7 +287,8 @@ $L$ 은 층 수, $n_{kv}$ 는 키·값 헤드 수, $d_{head}$ 는 헤드 하나�
 - L. Ouyang et al., "Training Language Models to Follow Instructions with Human Feedback", *NeurIPS*, 2022 — 지시 튜닝과 RLHF
 - R. Rafailov et al., "Direct Preference Optimization: Your Language Model is Secretly a Reward Model", *NeurIPS*, 2023 — DPO
 - DeepSeek-AI, "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning", arXiv:2501.12948, 2025 — 채점할 수 있는 문제로 하는 강화학습
-- Qwen Team, *Qwen3-8B*, *Qwen3.8-27B* 모델 카드, Hugging Face — 모드마다 권하는 온도
+- Y. Chen et al., "Reasoning Models Don't Always Say What They Think", arXiv:2505.05410, 2025 — 중간 추론 과정이 답의 실제 이유를 드러내는 비율
+- Qwen Team, *Qwen3-8B*, *Qwen3.8-27B* 모델 카드, Hugging Face — 모드마다 권하는 온도와 top-p, presence penalty
 - N. F. Liu et al., "Lost in the Middle: How Language Models Use Long Contexts", *TACL*, 2024 — 긴 입력의 가운데 정보를 덜 활용하는 현상
 - C. Zhang et al., "Positional Failures in Long-Context LLMs: A Blind Spot in Reasoning Benchmarks", arXiv:2605.23170, 2026 — 최근 모델의 가운데 위치 성능
 - A. Modarressi et al., "NoLiMa: Long-Context Evaluation Beyond Literal Matching", *ICML*, 2025 — 같은 낱말이 없을 때의 긴 문맥 성능

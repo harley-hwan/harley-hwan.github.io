@@ -6,7 +6,7 @@ slug: 'llm-inference-basics'
 categories: [Dev, AI]
 series: ai
 series_order: 7
-tags: [ai, ax, llm, gpu, cuda, roofline, quantization, fp8, kv-cache, continuous-batching, pagedattention, speculative-decoding, tensor-parallel, vllm, llama-cpp]
+tags: [ai, ai-theory, ax, llm, gpu, cuda, roofline, quantization, fp8, kv-cache, continuous-batching, pagedattention, speculative-decoding, tensor-parallel, vllm, llama-cpp]
 math: true
 ---
 
@@ -137,8 +137,9 @@ FP8 은 두 가지다. E4M3 은 정밀도를 더 남겨 가중치와 활성값�
 | Ampere | A100, RTX A6000 | TF32, BF16 |
 | Ada Lovelace, Hopper | RTX 6000 Ada, H100 | FP8 |
 | Blackwell | B200, RTX PRO 6000 | FP4 (NVFP4) |
+| Rubin | Rubin GPU | 가중치마다 3 비트 번호만 두고 값은 작은 표에서 찾아 쓰는 형식 |
 
-A6000 은 FP8 과 FP4 를 하드웨어로 계산하지 못한다. 가중치만 8 비트나 4 비트로 담아 두고 16 비트로 되돌려 계산하는 것은 된다. FP8 체크포인트를 돌리는 방법과 이 GPU 에서 쓸 형식은 [11장](/posts/llm-server-build/) 2절에 있다.
+A6000 은 FP8 과 FP4 를 하드웨어로 계산하지 못한다. 가중치만 8 비트나 4 비트로 담아 두고 16 비트로 되돌려 계산하는 것은 된다. FP8 체크포인트를 돌리는 방법과 이 GPU 에서 쓸 형식은 [실습 1장](/posts/llm-server-design/) 2절에 있다.
 
 * * *
 
@@ -146,7 +147,7 @@ A6000 은 FP8 과 FP4 를 하드웨어로 계산하지 못한다. 가중치만 8
 
 ### 스케일과 영점
 
-양자화(quantization)는 실수 값을 적은 비트의 정수 격자에 맞추는 것이다. 값 $w$ 를 스케일 $s$ 로 나눠 반올림해 정수 $q$ 로 저장하고, 계산할 때 $s$ 를 곱해 되돌린다.
+양자화(quantization)는 실수 값을 적은 비트로 나타낼 수 있는 값 가운데 가까운 것으로 바꾸는 것이다. FP8 이나 FP4 로 바꾸기도 하지만, 여기서는 간격이 일정한 정수 격자에 맞추는 방법으로 설명하겠다. 값 $w$ 를 스케일 $s$ 로 나눠 반올림해 정수 $q$ 로 저장하고, 계산할 때 $s$ 를 곱해 되돌린다.
 
 $$
 q = \mathrm{clip}\!\left(\mathrm{round}\!\left(\frac{w}{s}\right) + z,\ q_{\min},\ q_{\max}\right), \qquad \hat{w} = s\,(q - z)
@@ -189,6 +190,8 @@ LLM 에서 이 문제는 활성값에서 심하다. 은닉 상태의 몇몇 특�
 - **SmoothQuant** (Xiao et al., 2022) — 활성값의 이상값을 채널별 스케일로 눌러 가중치 쪽으로 옮긴 뒤 둘 다 INT8 로 만든다(W8A8). 최대 1.56 배 빠르고 메모리는 절반이었다
 - **FP8** — 가중치와 활성값을 모두 FP8 로 둔다. 연산이 빨라지는 것은 Ada, Hopper 부터다
 
+가중치는 값이 정해져 있어 스케일을 바로 구할 수 있지만, 활성값은 입력마다 다르다. 그래서 실행할 때마다 범위를 재거나(dynamic), 대표 입력 수백 개를 미리 모델에 넣어 잰 범위로 스케일을 정해 둔다(static). 이 대표 입력을 보정(calibration) 데이터라 하고, 서버에 실제로 들어올 글과 비슷한 것으로 고른다. GPTQ 와 AWQ 는 가중치만 줄이지만, 2차 미분 정보를 어림하거나 활성값이 큰 채널을 찾을 때 보정 데이터를 쓴다.
+
 가중치 4 비트, 활성값 16 비트를 W4A16 이라 쓴다. 읽는 바이트가 4 분의 1 이라, 2절의 행렬이면 배치 215 가 아니라 54 에서 꺾이는 지점에 닿는다. 그보다 큰 배치에서는 되돌리는 계산까지 더해져 이점이 줄어든다.
 
 ### KV 캐시 양자화
@@ -216,6 +219,12 @@ _그림 4. 요청 A 가 답을 만드는 동안 요청 B 의 긴 입력이 들�
 
 vLLM 은 가능하면 이를 기본으로 켜고, 반복마다 디코드를 먼저 넣은 뒤 남는 토큰 예산을 프리필로 채운다. 예산 `max_num_batched_tokens` 를 작게 잡으면 ITL 이, 크게 잡으면 TTFT 가 좋아진다.
 
+### 프리필·디코드 분리
+
+프리필과 디코드를 서로 다른 GPU 에 맡기고, 프리필이 끝나면 KV 캐시를 디코드 쪽 GPU 로 넘기는 방법도 있다. 이것을 프리필·디코드 분리(prefill-decode disaggregation)라 한다(Zhong et al., 2024). 긴 프리필이 들어와도 다른 요청의 디코드가 멈추지 않고, 단계마다 GPU 수를 따로 정해 TTFT 와 ITL 을 따로 조정할 수 있다. 대신 요청마다 KV 캐시를 옮겨야 하므로 GPU 사이 연결이 빨라야 한다.
+
+이 방법으로 늘어나는 것은 지연 목표를 지키면서 받을 수 있는 요청 수다. vLLM 문서는 처리량 자체가 늘지는 않는다고 적어 두었고, 아직 실험 기능으로 분류한다. GPU 를 많이 묶는 큰 서비스에서 주로 쓴다.
+
 * * *
 
 ## 6. 배치와 KV 캐시 관리
@@ -240,7 +249,7 @@ _그림 6. 같은 메모리에 같은 요청 셋을 담았다. 최대 길이로 
 
 미리 예약하지 않으므로 처리 중에 블록이 모자랄 수 있다. 이때 vLLM 은 일부 요청을 밀어내고(preemption), 자리가 나면 그 요청의 KV 캐시를 다시 계산한다. 로그에 이 경고가 잦으면 `max_num_seqs` 로 동시 요청 수를 줄이거나 KV 캐시에 돌아가는 메모리를 늘린다.
 
-블록은 여러 요청이 함께 가리킬 수도 있다. 시스템 프롬프트나 같은 문서처럼 앞부분이 같은 요청은 앞 요청이 계산해 둔 KV 블록을 그대로 쓰고 나머지만 계산한다. 이것이 앞부분 캐시(prefix caching)이고, 엔진별 구현 차이는 [11장](/posts/llm-server-build/) 4절에 있다.
+블록은 여러 요청이 함께 가리킬 수도 있다. 시스템 프롬프트나 같은 문서처럼 앞부분이 같은 요청은 앞 요청이 계산해 둔 KV 블록을 그대로 쓰고 나머지만 계산한다. 이것이 앞부분 캐시(prefix caching)이고, 엔진별 구현 차이는 [실습 1장](/posts/llm-server-design/) 4절에 있다.
 
 ### FlashAttention
 
@@ -265,7 +274,7 @@ $$
 | 0.8 | 2.44 | 3.36 | 4.33 |
 | 0.9 | 2.71 | 4.10 | 6.13 |
 
-수락률이 낮으면 $k$ 를 늘려도 기댓값이 거의 늘지 않는다. 초안 모델을 돌리는 시간은 세지 않은 값이라 실제 향상은 이보다 작고, 배치가 커서 이미 연산에 묶여 있으면 이득이 줄어든다. 모델에 붙은 예측 층을 초안으로 쓰는 MTP 방식은 [11장](/posts/llm-server-build/) 2절에 있다.
+수락률이 낮으면 $k$ 를 늘려도 기댓값이 거의 늘지 않는다. 초안 모델을 돌리는 시간은 세지 않은 값이라 실제 향상은 이보다 작고, 배치가 커서 이미 연산에 묶여 있으면 이득이 줄어든다. 모델에 붙은 예측 층을 초안으로 쓰는 MTP 방식은 [실습 1장](/posts/llm-server-design/) 2절에 있다.
 
 * * *
 
@@ -286,7 +295,7 @@ _그림 8. 텐서 병렬은 층마다 모든 GPU 가 결과를 합친다. 파이
 
 ### 통신 경로
 
-GPU 사이 연결은 VRAM 보다 훨씬 느리다. A6000 두 장을 잇는 NVLink 브리지는 양방향 112.5 GB/s, PCIe 4.0 x16 은 양방향 64 GB/s 로 VRAM 대역폭의 7 분의 1 과 12 분의 1 이다. 다만 디코드에서 합치는 데이터는 요청 하나면 은닉 벡터 하나, 4,096 차원 BF16 으로 8 KiB 뿐이다. 그래서 대역폭보다 한 번 주고받는 지연이 문제가 되고, 층마다 되풀이되므로 가장 느린 연결이 전체 속도를 정한다. A6000 네 장의 소켓·NVLink 배치와 텐서·데이터 병렬 선택은 [11장](/posts/llm-server-build/) 5절에 있다.
+GPU 사이 연결은 VRAM 보다 훨씬 느리다. A6000 두 장을 잇는 NVLink 브리지는 양방향 112.5 GB/s, PCIe 4.0 x16 은 양방향 64 GB/s 로 VRAM 대역폭의 7 분의 1 과 12 분의 1 이다. 다만 디코드에서 합치는 데이터는 요청 하나면 은닉 벡터 하나, 4,096 차원 BF16 으로 8 KiB 뿐이다. 그래서 대역폭보다 한 번 주고받는 지연이 문제가 되고, 층마다 되풀이되므로 가장 느린 연결이 전체 속도를 정한다. A6000 네 장의 소켓·NVLink 배치와 텐서·데이터 병렬 선택은 [실습 1장](/posts/llm-server-design/) 5절에 있다.
 
 * * *
 
@@ -294,14 +303,14 @@ GPU 사이 연결은 VRAM 보다 훨씬 느리다. A6000 두 장을 잇는 NVLin
 
 ### OpenAI 호환 API
 
-실행 도구 대부분은 OpenAI 호환 API(`/v1/chat/completions` 등)를 연다. 그래서 개인 PC 의 Ollama 로 시험하던 채팅 화면, IDE 확장, 스크립트를 주소만 바꿔 서버의 vLLM 에 붙일 수 있다.
+실행 도구 대부분은 OpenAI 호환 API(`/v1/chat/completions` 등)를 연다. 그래서 개인 PC 의 Ollama 로 시험하던 채팅 화면, IDE 확장, 스크립트를 주소와 모델 이름, API 키만 바꿔 서버의 vLLM 에 붙일 수 있다. 요청에 적은 모델 이름이 서버에 등록된 이름과 다르면 vLLM 은 404 오류를 돌려준다.
 
 ### 도구별 특징
 
 | 도구 | 특징 | 맞는 경우 |
 | :--- | :--- | :--- |
 | llama.cpp | ggml 위의 C/C++ 엔진. 텐서와 메타데이터를 파일 하나에 담는 GGUF 를 쓴다. VRAM 에 들어가는 만큼 층을 올리고(`-ngl`, 기본값 auto) 나머지는 CPU 로 돌린다. `llama-server` 가 연속 배치를 한다 | 한 사람이 쓰는 서버, VRAM 이 모자란 PC |
-| Ollama | 모델 내려받기, 실행, API 를 하나로 묶었다. 127.0.0.1:11434 에서 열리고, 모델 하나의 동시 요청 수 기본값은 1 이다(MLX 제외) | 개인 PC, 한 사람이 쓰는 서버 |
+| Ollama | 모델 내려받기, 실행, API 를 하나로 묶었다. 127.0.0.1:11434 에서 열린다. 컨텍스트 길이 기본값은 VRAM 이 24 GiB 보다 작으면 4,096 토큰이고 `OLLAMA_CONTEXT_LENGTH` 로 늘린다. Apple Silicon 의 MLX 엔진이 아니면 모델 하나의 동시 요청 수 기본값이 1 이고, 컨텍스트를 넘친 대화는 오래된 메시지부터 오류 없이 빠진다 | 개인 PC, 한 사람이 쓰는 서버 |
 | LM Studio | 데스크톱 앱. llama.cpp 엔진과 Apple Silicon 의 MLX 엔진을 쓴다 | 개인 PC |
 | vLLM | 연속 배치, 블록 단위 KV 캐시, chunked prefill, 앞부분 캐시, 여러 병렬화 | 여러 사람이 쓰는 서버 |
 | SGLang | 연속 배치, 블록 단위 KV 캐시. 요청의 앞부분을 트리로 관리해 재사용한다(RadixAttention) | 여러 사람이 쓰는 서버, 앞부분이 반복되는 에이전트 |
@@ -309,7 +318,7 @@ GPU 사이 연결은 VRAM 보다 훨씬 느리다. A6000 두 장을 잇는 NVLin
 
 Hugging Face TGI 는 2026년 3월 저장소가 보관(archived) 처리돼 새로 고르지 않는다.
 
-**여러 사람이 쓰는 서버에는 연속 배치와 블록 단위 KV 캐시를 갖춘 엔진을 쓴다.** A6000 서버를 기준으로 한 엔진 비교는 [11장](/posts/llm-server-build/) 4절에 있다.
+**여러 사람이 쓰는 서버에는 연속 배치와 블록 단위 KV 캐시를 갖춘 엔진을 쓴다.** A6000 서버를 기준으로 한 엔진 비교는 [실습 1장](/posts/llm-server-design/) 4절에 있다.
 
 * * *
 
@@ -331,7 +340,7 @@ Hugging Face TGI 는 2026년 3월 저장소가 보관(archived) 처리돼 새로
 - NVIDIA, *NVIDIA Ampere GA102 GPU Architecture*, 백서 — A6000 의 코어 수, 텐서 성능, 메모리 계층, 세대별 텐서 코어 형식
 - NVIDIA, *NVIDIA RTX A6000 Datasheet*; *NVIDIA A100 Tensor Core GPU Datasheet* — 메모리·NVLink·PCIe 대역폭, 희소성 각주
 - NVIDIA, *CUDA Programming Guide*, CUDA·Volta 발표 자료 — 워프와 SIMT, CUDA 공개 시점, 첫 텐서 코어
-- NVIDIA, *NVIDIA Ada Lovelace Architecture*; *Introducing NVFP4 for Efficient and Accurate Low-Precision Inference* — FP8 지원, NVFP4·MXFP4 구조
+- NVIDIA, *NVIDIA Ada Lovelace Architecture*; *Introducing NVFP4 for Efficient and Accurate Low-Precision Inference*; *Inside NVIDIA Rubin GPU Architecture* — FP8 지원, NVFP4·MXFP4 구조, Rubin 의 3 비트 형식
 - S. Williams et al., *Roofline: An Insightful Visual Performance Model for Multicore Architectures*, CACM, 2009 — 루프라인과 꺾이는 지점
 - P. Micikevicius et al., *FP8 Formats for Deep Learning*, arXiv:2209.05433, 2022 — E4M3·E5M2 정의와 용도
 - P. Micikevicius et al., *Mixed Precision Training*, ICLR, 2018 — 손실 스케일링
@@ -341,10 +350,12 @@ Hugging Face TGI 는 2026년 3월 저장소가 보관(archived) 처리돼 새로
 - G.-I. Yu et al., *Orca*, OSDI, 2022 — 반복 단위 스케줄링
 - W. Kwon et al., *Efficient Memory Management for Large Language Model Serving with PagedAttention*, SOSP, 2023 — KV 메모리 사용률과 블록 할당
 - A. Agrawal et al., *Sarathi-Serve*, OSDI, 2024 — chunked prefill
-- vLLM, *Optimization and Tuning*, *Quantized KV Cache*, *Attention Backend Feature Support* 문서, v0.34.0 릴리스 노트 — chunked prefill, preemption, FP8 KV 캐시, FlashAttention 버전, 블록 크기
+- Y. Zhong et al., *DistServe*, OSDI, 2024; vLLM, *Disaggregated Prefilling* 문서; NVIDIA, *Dynamo Disaggregated Serving* 문서 — 프리필과 디코드를 다른 GPU 로 나누는 방법과 효과의 범위, KV 캐시 전송 조건
+- vLLM, *Optimization and Tuning*, *Quantized KV Cache*, *Attention Backend Feature Support*, *OpenAI-Compatible Server* 문서, v0.34.0 릴리스 노트 — chunked prefill, preemption, FP8 KV 캐시, FlashAttention 버전, 블록 크기, 모델 이름 오류와 API 키
+- vLLM, *LLM Compressor* 문서 — 활성값 스케일을 정하는 방법과 보정 데이터의 양
 - T. Dao et al., *FlashAttention*, NeurIPS, 2022 — 타일 단위 어텐션
 - Y. Leviathan et al., *Fast Inference from Transformers via Speculative Decoding*, ICML, 2023; C. Chen et al., *Accelerating Large Language Model Decoding with Speculative Sampling*, arXiv:2302.01318, 2023 — 투기적 디코딩과 기대 토큰 수
 - M. Shoeybi et al., *Megatron-LM*, arXiv:1909.08053, 2019 — 텐서 병렬 분할과 all-reduce 횟수
 - Y. Huang et al., *GPipe*, NeurIPS, 2019 — 파이프라인 버블
 - D. Lepikhin et al., *GShard*, arXiv:2006.16668, 2020 — 전문가 병렬과 all-to-all
-- llama.cpp *llama-server* README; Ollama *FAQ*; LM Studio, SGLang, TensorRT-LLM 문서; Hugging Face *text-generation-inference* 저장소 — 도구별 기능과 기본값, TGI 보관 시점
+- llama.cpp *llama-server* README; Ollama *FAQ*, *Context length* 문서와 소스 코드 `server/prompt.go`; LM Studio, SGLang, TensorRT-LLM 문서; Hugging Face *text-generation-inference* 저장소 — 도구별 기능과 기본값, TGI 보관 시점

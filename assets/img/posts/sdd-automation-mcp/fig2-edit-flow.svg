@@ -1,0 +1,37 @@
+<svg width="2580" height="1176" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 392" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="390.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">수정 요청을 문서에 반영하는 순서</text>
+<rect x="24" y="78" width="150" height="68" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="99.0" y="108.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">요청 해석</text>
+<text x="99.0" y="125.8" font-size="12.2" fill="#334155" text-anchor="middle">규칙 먼저, 다음 모델</text>
+<rect x="214" y="78" width="150" height="68" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="289.0" y="108.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">대상 확인</text>
+<text x="289.0" y="125.8" font-size="12.2" fill="#334155" text-anchor="middle">문서에 실제로 있는가</text>
+<rect x="404" y="78" width="170" height="68" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="489.0" y="108.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">임시 파일에서 수정</text>
+<text x="489.0" y="125.8" font-size="12.2" fill="#334155" text-anchor="middle">문장은 모델이 다시 쓴다</text>
+<rect x="614" y="78" width="222" height="68" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="725.0" y="108.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">나머지 절 비교</text>
+<text x="725.0" y="125.8" font-size="12.2" fill="#334155" text-anchor="middle">요청하지 않은 곳이 같은가</text>
+<rect x="614" y="230" width="222" height="68" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="725.0" y="260.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">교체하고 버전 보관</text>
+<text x="725.0" y="277.8" font-size="12.2" fill="#334155" text-anchor="middle">되돌리기에 쓴다</text>
+<rect x="214" y="230" width="150" height="68" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="289.0" y="260.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">되묻기</text>
+<text x="289.0" y="277.8" font-size="12.2" fill="#334155" text-anchor="middle">아무것도 안 바꾼다</text>
+<rect x="404" y="230" width="170" height="68" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="489.0" y="260.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">버리기</text>
+<text x="489.0" y="277.8" font-size="12.2" fill="#334155" text-anchor="middle">저장하지 않는다</text>
+<path d="M176,112 L210,112" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M366,112 L400,112" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M576,112 L610,112" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M725,148 L725,226" fill="none" stroke="#16a34a" stroke-width="2.2" marker-end="url(#a16a34a)"/>
+<text x="736" y="192" font-size="13" fill="#16a34a" font-weight="600">같다</text>
+<path d="M289,148 L289,226" fill="none" stroke="#ea580c" stroke-width="1.8" marker-end="url(#aea580c)"/>
+<text x="300" y="192" font-size="12.8" fill="#ea580c" font-weight="600">없거나 여러 개다</text>
+<path d="M650,148 L650,188 L489,188 L489,226" fill="none" stroke="#ea580c" stroke-width="1.8" marker-end="url(#aea580c)"/>
+<text x="560" y="180" font-size="12.8" fill="#ea580c" text-anchor="middle" font-weight="600">다르다</text>
+<text x="430" y="344" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">모델이 고른 대상도 문서에서 다시 찾아 확인한다</text>
+<text x="430" y="367" font-size="12.6" fill="#64748b" text-anchor="middle">확인하지 못한 요청은 추측해서 고치지 않는다</text>
+</svg>

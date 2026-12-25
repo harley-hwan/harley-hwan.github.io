@@ -6,7 +6,7 @@ slug: 'language-model-lineage'
 categories: [Dev, AI]
 series: ai
 series_order: 3
-tags: [ai, ax, llm, language-model, n-gram, word2vec, rnn, lstm, seq2seq, attention, transformer, bert]
+tags: [ai, ai-theory, ax, llm, language-model, n-gram, word2vec, rnn, lstm, seq2seq, attention, transformer, bert]
 math: true
 ---
 
@@ -71,7 +71,7 @@ $$
 P(w_t \mid w_{<t}) \approx \frac{C(w_{t-2}, w_{t-1}, w_t)}{C(w_{t-2}, w_{t-1})}
 $$
 
-'표적 속도를 잰다', '표적 거리를 잰다', '표적 속도를 추정한다' 세 문장으로 bigram 을 세면 $P(\text{속도를} \mid \text{표적}) = 2/3$, $P(\text{거리를} \mid \text{표적}) = 1/3$ 이다. '표적 방위를 잰다' 는 멀쩡한 문장이지만 '표적 방위를' 을 센 적이 없으므로 확률이 0 이다.
+'표적 속도를 잰다', '표적 거리를 잰다', '표적 속도를 추정한다' 세 문장으로 바로 앞 한 단어만 보는 bigram($n=2$) 확률을 구하면 $P(\text{속도를} \mid \text{표적}) = 2/3$, $P(\text{거리를} \mid \text{표적}) = 1/3$ 이다. '표적 방위를 잰다' 는 멀쩡한 문장이지만 '표적 방위를' 을 센 적이 없으므로 확률이 0 이다.
 
 ### 희소성
 
@@ -84,11 +84,11 @@ _그림 2. n 이 하나 늘 때마다 조합 수가 5만 배가 된다. trigram 
 
 ### 평활화와 백오프
 
-본 단어열의 확률을 조금씩 깎아 본 적 없는 단어열에 나눠 주는 것을 평활화(smoothing)라 한다. 많이 쓰인 백오프(backoff)는 trigram 을 본 적이 없으면 bigram 으로, 그것도 없으면 unigram 으로 물러난다.
+본 단어열의 확률을 조금씩 깎아 본 적 없는 단어열에 나눠 주는 것을 평활화(smoothing)라 한다. 많이 쓰인 백오프(backoff)는 trigram 을 본 적이 없으면 bigram 으로, 그것도 없으면 앞을 보지 않고 단어의 빈도만 쓰는 unigram($n=1$)으로 물러난다.
 
 Kneser 와 Ney(1995)는 물러날 때 쓰는 확률을 단어가 나온 횟수가 아니라 몇 가지 서로 다른 단어 뒤에 나왔는지로 매겼다. 영어의 Francisco 는 자주 나오지만 거의 San 뒤에만 나오므로, 처음 보는 문맥 뒤에서는 낮은 확률을 받아야 한다. 이를 고친 modified Kneser–Ney 는 Chen 과 Goodman(1998)의 비교에서 다른 평활화 방법들보다 좋았고 n-gram 의 기본 설정이 됐다.
 
-n-gram 은 음성 인식과 통계적 번역에서 여러 후보 가운데 문장으로 자연스러운 쪽을 고르는 데 쓰였고, 휴대폰 자판의 다음 단어 제안에도 들어갔다. 구글 자판에서 비교한 결과를 보면 첫 제안이 맞은 비율은 n-gram 이 13.0 %, 신경망(LSTM 변형)이 16.5 % 였다(Hard et al., 2018).
+n-gram 은 음성 인식과 통계적 번역에서 여러 후보 가운데 문장으로 자연스러운 쪽을 고르는 데 쓰였고, 휴대폰 자판의 다음 단어 제안에도 들어갔다. 구글 자판의 서버에 모인 입력 기록으로 비교한 결과를 보면 첫 제안이 맞은 비율은 n-gram 이 13.0 %, 신경망(LSTM 변형)이 16.5 % 였다(Hard et al., 2018).
 
 ### 한계
 
@@ -220,7 +220,9 @@ Luong 등(2015)은 점수를 매기는 식과 한 번에 참고하는 범위를 
 
 ### 순환을 없앴다
 
-2017년 Vaswani 등의 「Attention Is All You Need」는 RNN 을 빼고 어텐션만으로 인코더와 디코더를 만들었다. 이것이 트랜스포머(Transformer)다. 한 문장 안의 위치끼리 하는 어텐션을 셀프 어텐션(self-attention)이라 하며, 식과 층 구성은 [4장](/posts/llm-basics/) 3절에 있다. 논문은 층 종류를 이렇게 비교했다. $n$ 은 문장 길이, $d$ 는 벡터 차원이다.
+2017년 Vaswani 등의 「Attention Is All You Need」는 RNN 을 빼고 어텐션만으로 인코더와 디코더를 만들었다. 이것이 트랜스포머(Transformer)다. 한 문장 안의 위치끼리 하는 어텐션을 셀프 어텐션(self-attention)이라 한다. 위치마다 무엇을 찾는지를 나타내는 질의(query), 자신이 무엇인지를 나타내는 키(key), 넘겨줄 내용인 값(value) 벡터를 만든다. 한 위치의 질의를 각 위치의 키와 내적해 점수를 매기고, softmax 로 합이 1 인 비율로 바꿔 값을 섞는다. 이 계산을 여러 벌 나란히 돌리며, 그 한 벌을 헤드(head)라 한다. 식과 층 구성은 [4장](/posts/llm-basics/) 3절에 있다.
+
+논문은 층 종류를 이렇게 비교했다. $n$ 은 문장 길이, $d$ 는 벡터 차원이다.
 
 | 층 종류 | 층당 계산량 | 차례로 해야 하는 연산 수 | 두 위치 사이 최대 경로 길이 |
 | :--- | :--- | :--- | :--- |
@@ -270,7 +272,7 @@ _그림 7. 점선은 돌리기 전 방향이다. 질의 q 와 키 k 를 각자 �
 
 모든 위치가 모든 위치를 보므로 어텐션 점수 행렬은 $n \times n$ 이고, 길이가 두 배면 점수 계산은 네 배다. 헤드 하나, 층 하나의 점수 행렬을 FP16 으로 그대로 저장하면 4,096 토큰에서 34 MB 지만 131,072 토큰에서는 34.4 GB 다. FlashAttention(Dao et al., 2022)은 행렬을 조각으로 나눠 계산해 이 메모리를 쓰지 않지만, 곱셈 횟수는 여전히 $n^2$ 에 비례한다. 계산 방법은 [7장](/posts/llm-inference-basics/) 6절에 있다.
 
-그래서 일부 층을 길이에 비례하는 연산으로 바꾼 하이브리드 모델이 나왔다. 선형 어텐션(linear attention)과 Mamba 같은 상태 공간 모델(state space model)은 RNN 처럼 지나간 토큰을 크기가 정해진 상태에 담지만, 학습할 때 여러 위치를 병렬로 계산할 수 있다. 대신 앞에 나온 내용을 그대로 찾아오는 일에는 어텐션보다 약해서(Yang et al., 2025), 어텐션 층을 사이사이에 섞는다. Qwen3.8-27B 는 네 층 가운데 세 층이 선형 어텐션이고, 그 구조와 KV 캐시 계산은 [11장](/posts/llm-server-build/) 3절에 있다.
+그래서 일부 층을 길이에 비례하는 연산으로 바꾼 하이브리드 모델이 나왔다. 선형 어텐션(linear attention)과 Mamba 같은 상태 공간 모델(state space model)은 RNN 처럼 지나간 토큰을 크기가 정해진 상태에 담지만, 학습할 때 여러 위치를 병렬로 계산할 수 있다. 대신 앞에 나온 내용을 그대로 찾아오는 일에는 어텐션보다 약해서(Yang et al., 2025), 어텐션 층을 사이사이에 섞는다. Qwen3.8-27B 는 네 층 가운데 세 층이 선형 어텐션이고, 그 구조와 KV 캐시 계산은 [실습 1장](/posts/llm-server-design/) 3절에 있다.
 
 * * *
 
@@ -287,11 +289,11 @@ BERT(Devlin et al., 2018)는 인코더만 쌓았다. 양방향 어텐션에서�
 
 양방향으로 만든 벡터는 문장 전체를 보고 판단하는 일에 강하지만 왼쪽부터 이어 쓰는 생성에는 맞지 않는다. 지금 인코더 전용 모델은 주로 문서를 찾아 함께 넣는 RAG 의 임베딩과 재순위에 쓰인다. 임베딩 모델은 문장마다 벡터를 미리 계산해 두고 코사인 유사도로 비교한다. 재순위 모델은 질문과 문서를 한 입력으로 넣어 서로의 토큰을 직접 보게 하고 점수 하나를 낸다. 이 구조를 cross-encoder 라 하며, 더 정확하지만 문서마다 다시 계산해야 하므로 후보를 좁힌 뒤에 쓴다.
 
-bge-m3 는 다국어 BERT 계열 인코더인 XLM-RoBERTa large 의 위치 길이를 8,192 로 늘려 더 학습한 임베딩 모델이고, bge-reranker-v2-m3 는 bge-m3 를 바탕으로 만든 cross-encoder 다. 두 모델을 서버에 띄우는 구성은 [11장](/posts/llm-server-build/) 8절에 있다. 디코더로 만든 것도 있다. Qwen3-Embedding 은 디코더에 글을 한 번 통과시켜 마지막 토큰의 벡터를 쓰고, Qwen3-Reranker 는 질문과 문서를 넣은 뒤 다음 토큰이 yes 와 no 가운데 yes 일 확률을 점수로 쓴다.
+bge-m3 는 다국어 BERT 계열 인코더인 XLM-RoBERTa large 의 위치 길이를 8,192 로 늘려 더 학습한 임베딩 모델이고, bge-reranker-v2-m3 는 bge-m3 를 바탕으로 만든 cross-encoder 다. 두 모델을 서버에 띄우는 구성은 [실습 2장](/posts/llm-server-build/) 5절에 있다. 디코더로 만든 것도 있다. Qwen3-Embedding 은 디코더에 글을 한 번 통과시켜 마지막 토큰의 벡터를 쓰고, Qwen3-Reranker 는 질문과 문서를 넣은 뒤 다음 토큰이 yes 와 no 가운데 yes 일 확률을 점수로 쓴다.
 
 ### 디코더 전용
 
-GPT(Radford et al., 2018)는 디코더만 쌓았다. 원 디코더에서 교차 어텐션을 빼고 인과 마스크를 건 셀프 어텐션만 남긴 12 층 모델로, 학습 목표는 1절의 다음 단어 예측 그대로다. 인과 마스크 아래에서는 모든 위치가 학습 신호가 된다. 512 토큰짜리 글 하나에서 디코더는 511 곳의 손실을 얻고, 15 % 만 가리는 MLM 은 약 77 곳의 손실을 얻는다. GPT-2(2019)는 거의 같은 구조를 15.4억 파라미터까지 키웠다. GPT-3 가 지시문과 예시만으로 작업을 바꾼 이야기는 [0장](/posts/ai-and-ax/) 2절에 있다.
+GPT(Radford et al., 2018)는 디코더만 쌓았다. 원 디코더에서 교차 어텐션을 빼고 인과 마스크를 건 셀프 어텐션만 남긴 12 층 모델로, 학습 목표는 1절의 다음 단어 예측 그대로다. 인과 마스크 아래에서는 모든 위치가 학습 신호가 된다. 512 토큰짜리 글 하나에서 디코더는 511 곳의 손실을 얻고, 15 % 만 가리는 MLM 은 약 77 곳의 손실을 얻는다. GPT-2(2019)는 거의 같은 구조를 15.6억 파라미터까지 키웠다. GPT-3 가 지시문과 예시만으로 작업을 바꾼 이야기는 [0장](/posts/ai-and-ax/) 2절에 있다.
 
 ### 인코더–디코더
 
@@ -364,7 +366,7 @@ Local LLM 서버에서도 맡는 일에 따라 갈래가 나뉜다.
 - Qwen, Qwen3-8B 와 Qwen3.8-27B 모델 카드, Hugging Face — 기본 문맥 길이와 YaRN 설정, 층 구성
 - Y. Zhang et al., "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models", arXiv:2506.05176, 2025 — 디코더로 만든 임베딩·재순위 모델
 - A. Radford et al., "Improving Language Understanding by Generative Pre-Training", OpenAI, 2018 — GPT
-- A. Radford et al., "Language Models are Unsupervised Multitask Learners", OpenAI, 2019 — GPT-2
+- A. Radford et al., "Language Models are Unsupervised Multitask Learners", OpenAI, 2019 — GPT-2. 파라미터 수는 논문의 1,542M 이 아니라 OpenAI 가 GitHub 저장소에서 바로잡은 1,558M 을 썼다
 - J. Devlin et al., "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding", *NAACL*, 2019 — MLM 과 모델 크기
 - J. Chen et al., "BGE M3-Embedding", arXiv:2402.03216, 2024 — bge-m3 의 바탕 모델
 - BAAI, bge-m3 와 bge-reranker-v2-m3 모델 카드, Hugging Face — 위치 길이와 재순위 모델의 바탕 모델

@@ -6,7 +6,7 @@ slug: 'ax-air-gapped'
 categories: [Dev, AI]
 series: ai
 series_order: 8
-tags: [ai, ax, llm, air-gapped, on-premise, quantization, kv-cache, gpu, llm-security, license]
+tags: [ai, ai-theory, ax, llm, air-gapped, on-premise, quantization, kv-cache, gpu, llm-security, license]
 math: true
 ---
 
@@ -54,7 +54,7 @@ _그림 1. 주황색이 직접 맡을 일이다. 클라우드에서는 성능 �
 
 내려받는 4 비트 파일은 표보다 크다. 임베딩과 출력층을 16 비트로 남겨 두는 경우가 많아서, 많이 쓰는 AWQ 배포본은 8B 가 5.73 GB, 70B 가 39.77 GB 다.
 
-70B 모델은 FP16 그대로면 가중치가 80 GB GPU 두 장의 80 % 를 넘게 차지해 KV 캐시를 둘 자리가 빠듯하다. 8 비트로 줄이면 80 GB 한 장에, 4 비트로 줄이면 48 GB 한 장에 가중치가 들어간다.
+70B 모델은 FP16 그대로면 가중치가 80 GB GPU 두 장의 80 % 를 넘게 차지한다. 그러면 답을 만드는 동안 요청마다 따로 쓰는 메모리인 KV 캐시(3절)를 둘 자리가 빠듯하다. 8 비트로 줄이면 80 GB 한 장에, 4 비트로 줄이면 48 GB 한 장에 가중치가 들어간다.
 
 품질은 8 비트에서 거의 그대로라는 결과가 있다(Dettmers et al., 2022). 4 비트는 방법에 따라 조금 떨어지는데, Llama 3.1 의 세 크기를 비교한 실험에서는 가중치만 4 비트로 줄인 모델이 8 비트와 비슷한 점수를 냈다(Kurtic et al., 2024). GPTQ, AWQ 가 4 비트에서 품질을 지키려고 나온 방법이고, 원리는 [7장](/posts/llm-inference-basics/) 4절에 있다. 내 작업에서 얼마나 떨어지는지는 평가 세트로 직접 비교해야 안다.
 
@@ -103,6 +103,7 @@ MoE 모델은 토큰마다 전문가(expert) 일부만 계산하므로, 가중�
 | RTX 4090 (24 GB, 1,008 GB/s) | 62.8 | 243.4 | 안 들어감 | 안 들어감 |
 | RTX A6000 (48 GB, 768 GB/s) | 47.8 | 185.5 | 21.1 | 안 들어감 |
 | RTX 6000 Ada (48 GB, 960 GB/s) | 59.8 | 231.9 | 26.4 | 안 들어감 |
+| RTX PRO 6000 Blackwell Workstation (96 GB, 1,792 GB/s) | 111.6 | 432.8 | 49.3 | 25.4 |
 | A100 SXM (80 GB, 2,039 GB/s) | 127.0 | 492.4 | 56.0 | 28.9 |
 | H100 SXM (80 GB, 3,350 GB/s) | 208.6 | 809.1 | 92.1 | 47.5 |
 
@@ -147,14 +148,14 @@ python3 -m pip install --no-index --find-links wheels/ -r requirements.txt
 
 `SHA256SUMS` 는 파일과 다른 경로로 옮긴다. 같은 매체에 담으면 파일과 해시가 함께 바뀌어도 알 수 없다. 다른 운영체제용 wheel 을 받는 pip 의 `--platform` 옵션은 쓰지 않는다. 운영체제에 따라 갈리는 의존 패키지를 명령을 돌린 PC 기준으로 고르기 때문에 몇 개가 조용히 빠진다.
 
-컨테이너 이미지로 묶어 파일로 저장하고 분리망에서 불러오는 방법도 있다. 이 경우에도 이미지 안에 무엇이 들었는지 목록을 남기고 해시를 확인한다. 저장하고 불러오는 명령은 [11장](/posts/llm-server-build/) 8절에 있다.
+컨테이너 이미지로 묶어 파일로 저장하고 분리망에서 불러오는 방법도 있다. 이 경우에도 이미지 안에 무엇이 들었는지 목록을 남기고 해시를 확인한다. 저장하고 불러오는 명령은 [실습 2장](/posts/llm-server-build/) 3절에 있다.
 
 ![모델과 소프트웨어를 들여오는 순서](/assets/img/posts/ax-air-gapped/fig3-import-flow.svg){: width="860"}
 _그림 3. 인터넷 쪽에서 기록한 해시를 파일과 다른 경로로 옮겨 분리망 쪽에서 다시 확인하고, 운영 서버에 올리기 전에 시험 서버에서 평가 세트를 한 번 돌린다._
 
 ### 공급망 점검
 
-- **파일 형식** — 가중치는 safetensors 형식을 고른다. PyTorch 의 옛 형식(.bin, .pt)은 Python 의 pickle 을 써서 파일을 불러오는 순간 그 안에 숨겨 둔 코드가 실행될 수 있다. PyTorch 2.6 부터는 `torch.load` 가 기본으로 텐서 같은 데이터만 읽지만, 그 전 버전은 그렇지 않다. safetensors 는 숫자 배열만 담는 형식이라 그런 경로가 없다. safetensors 판이 없는 모델이라면 텐서만 읽는 방식으로 여는 소프트웨어를 쓴다
+- **파일 형식** — 가중치는 safetensors 형식을 고른다. PyTorch 의 옛 형식(.bin, .pt)은 Python 의 pickle 을 써서 파일을 불러오는 순간 그 안에 숨겨 둔 코드가 실행될 수 있다. safetensors 는 숫자 배열만 담는 형식이라 그런 경로가 없다. PyTorch 2.6 부터는 `torch.load` 가 기본으로 텐서 같은 데이터만 읽지만(`weights_only=True`), 그 전 버전은 그렇지 않다. 이 방식에서도 조작한 파일로 코드를 실행할 수 있는 취약점이 2.6 과 2.10 에서 한 번씩 고쳐졌다(CVE-2025-32434, CVE-2026-24747). 그래서 safetensors 판이 없는 모델이라면 PyTorch 2.10 이상에서 이 방식으로 연다
 - **사용자 정의 코드** — 일부 모델은 저장소에 든 Python 코드를 함께 실행해야 돌아간다. Hugging Face 의 `trust_remote_code` 옵션이 그 경우다. 그런 모델은 그 코드까지 읽어 보고 들여오거나, 표준 구조로 도는 모델을 고른다
 - **출처와 해시** — 개발사의 공식 저장소에서 받는다. Hugging Face 저장소는 가중치 파일마다 SHA256 값을 보여 주므로 내려받은 직후 그 값과 대조한다. 이름이 비슷한 다른 사람의 재업로드 파일은 받지 않는다. 양자화본은 개발사가 아닌 곳에서 만든 것이 많으므로 누가 어떤 방법으로 만들었는지 본다
 - **의존 패키지 목록** — 무엇을 어느 버전으로 들여왔는지 남겨 둬야 나중에 특정 패키지에 취약점이 알려졌을 때 영향 여부를 바로 확인할 수 있다
@@ -162,6 +163,8 @@ _그림 3. 인터넷 쪽에서 기록한 해시를 파일과 다른 경로로 �
 ### 갱신 주기
 
 새 모델은 몇 달 간격으로 계속 나온다. 분리망에서는 저절로 바뀌지 않으므로 갱신을 일정으로 잡는다. 분기마다 후보 모델을 골라 들여오고, 지금 쓰는 모델과 같은 평가 세트로 비교해서 나을 때만 바꾼다. 평가 세트 없이 바꾸면 무엇이 나아졌고 무엇이 나빠졌는지 알 수 없다.
+
+서빙 소프트웨어와 의존 패키지는 보안 패치 때문에도 갱신한다. vLLM 만 해도 2026년에 서버에서 공격자의 코드가 실행될 수 있는 취약점이 여러 번 공개됐다. 영상을 받는 모델에 조작한 영상 링크를 보내는 공격은 0.14.1 에서, 일부 모델에서 `trust_remote_code` 를 꺼 두어도 모델에 딸린 코드가 실행되던 문제는 0.28.0 에서 고쳐졌다(CVE-2026-22778, CVE-2026-90553). 분리망에는 이런 공지가 저절로 들어오지 않는다. 그래서 인터넷 쪽에서 의존 패키지 목록을 취약점 공지와 정기적으로 대조하고, 해당하는 것이 있으면 분기 일정을 기다리지 않고 들여온다.
 
 * * *
 
@@ -207,7 +210,7 @@ _그림 4. 위처럼 답을 만들 때 거르면 권한 없는 문서가 이미 
 | 질문과 답의 원문 | 정해 둔 기간만 남긴다 | 권한을 따로 받은 소수 |
 | 에이전트가 실행한 명령과 바꾼 파일 | 계속 남긴다 | 운영자, 해당 작업자 |
 
-에이전트의 기록은 빠뜨리지 않는다. 문제가 생겼을 때 사람이 한 일과 모델이 한 일을 가를 수 있어야 한다.
+에이전트의 기록은 빠뜨리지 않는다. 문제가 생겼을 때 사람이 한 일과 모델이 한 일을 가를 수 있어야 한다. 서버의 구성 요소마다 본문이 로그에 남지 않게 하는 설정은 [실습 3장](/posts/llm-server-access/) 6절에 있다.
 
 * * *
 
@@ -226,6 +229,7 @@ _그림 4. 위처럼 답을 만들 때 거르면 권한 없는 문서가 이미 
 | 자원 소모 | 긴 입력이나 되풀이 호출 하나가 GPU 를 차지해 다른 요청이 밀린다 | 요청당 토큰 상한, 사용자별 동시 요청 수 제한 |
 | 잘못된 정보 | 그럴듯한 오답이 문서나 코드에 들어간다 | 출처 표시, 숫자는 코드로, 사람 검토 |
 | 벡터·임베딩 약점 | 색인에 잘못된 문서가 섞여 검색 결과를 오염시킨다 | 색인 대상 저장소를 정해 두고 추가 이력을 남긴다 |
+| 검사하지 않은 출력 | 모델이 만든 셸 명령, SQL, HTML 이 그대로 서버나 브라우저에서 실행된다 | 모델 출력을 외부 입력처럼 검사하고, 채팅 화면에서는 HTML 태그가 실행되지 않게 바꿔서 보여 준다 |
 
 ### 사용 지침에 넣을 것
 
@@ -269,8 +273,10 @@ _그림 4. 위처럼 답을 만들 때 거르면 권한 없는 문서가 이미 
 - J. Lin et al., "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration", *MLSys*, 2024 — 4 비트 양자화
 - Hugging Face, `hugging-quants` 의 Llama 3.1 8B·70B AWQ INT4 저장소와 Qwen3.8 저장소 — 4 비트 배포본의 실제 파일 크기, 라이선스 표기
 - W. Kwon et al., "Efficient Memory Management for Large Language Model Serving with PagedAttention", *SOSP*, 2023 — KV 캐시를 블록으로 관리하는 vLLM
-- NVIDIA, GeForce RTX 4090, RTX A6000, RTX 6000 Ada, A100, H100 제품 사양 — 메모리 용량과 대역폭
+- NVIDIA, GeForce RTX 4090, RTX A6000, RTX 6000 Ada, RTX PRO 6000 Blackwell Workstation Edition, A100, H100 제품 사양 — 메모리 용량과 대역폭
 - pip, *pip download* 문서 — wheel 내려받기와 `--platform` 옵션
 - Hugging Face, *safetensors* 문서, PyTorch 2.6 릴리스 노트 — pickle 형식과의 차이, `torch.load` 의 기본값 변경
+- OSV, [*CVE-2025-32434*](https://osv.dev/vulnerability/CVE-2025-32434), [*CVE-2026-24747*](https://osv.dev/GHSA-63cw-57p8-fm3p), [*CVE-2026-90553*](https://osv.dev/vulnerability/CVE-2026-90553) — PyTorch 의 `weights_only=True` 와 vLLM 에서 코드가 실행될 수 있던 버전
+- OX Security, [*CVE-2026-22778*](https://www.ox.security/blog/cve-2026-22778-vllm-rce-vulnerability/), 2026 — 조작한 영상 링크로 vLLM 서버에서 코드를 실행하는 취약점
 - N. Carlini et al., "Extracting Training Data from Large Language Models", *USENIX Security*, 2021 — 학습 데이터 추출
 - OWASP, *Top 10 for LLM Applications 2026*, 2026 — LLM 애플리케이션의 위험 분류

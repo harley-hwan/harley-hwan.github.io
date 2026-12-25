@@ -1,0 +1,37 @@
+<svg width="2580" height="1164" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 388" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="386.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">조건부 컴파일을 갈래마다 따로 읽고 합친다</text>
+<rect x="24" y="66" width="250" height="236" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="42.0" y="94" font-size="13" fill="#0f172a" font-family="Consolas, D2Coding, monospace">int read_frame(void)</text>
+<text x="42.0" y="117" font-size="13" fill="#0f172a" font-family="Consolas, D2Coding, monospace">{</text>
+<text x="42.0" y="140" font-size="13" fill="#64748b" font-family="Consolas, D2Coding, monospace">#if USE_DMA</text>
+<text x="70.0" y="163" font-size="13" fill="#2563eb" font-family="Consolas, D2Coding, monospace">start_dma();</text>
+<text x="42.0" y="186" font-size="13" fill="#64748b" font-family="Consolas, D2Coding, monospace">#else</text>
+<text x="70.0" y="209" font-size="13" fill="#ea580c" font-family="Consolas, D2Coding, monospace">poll_uart();</text>
+<text x="42.0" y="232" font-size="13" fill="#64748b" font-family="Consolas, D2Coding, monospace">#endif</text>
+<text x="70.0" y="255" font-size="13" fill="#0f172a" font-family="Consolas, D2Coding, monospace">return check_crc();</text>
+<text x="42.0" y="278" font-size="13" fill="#0f172a" font-family="Consolas, D2Coding, monospace">}</text>
+<rect x="326" y="84" width="210" height="80" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="431.0" y="120.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">USE_DMA 를 켠 소스</text>
+<text x="431.0" y="137.8" font-size="12.2" fill="#334155" text-anchor="middle">start_dma, check_crc</text>
+<rect x="326" y="206" width="210" height="80" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="431.0" y="242.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">USE_DMA 를 끈 소스</text>
+<text x="431.0" y="259.8" font-size="12.2" fill="#334155" text-anchor="middle">poll_uart, check_crc</text>
+<path d="M278,150 L300,150 L300,124 L322,124" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M278,218 L300,218 L300,246 L322,246" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="590" y="84" width="246" height="202" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="713" y="112" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">합친 처리 목록</text>
+<text x="608" y="150" font-size="13" fill="#0f172a" font-family="Consolas, D2Coding, monospace">start_dma</text>
+<text x="822" y="150" font-size="12.4" fill="#2563eb" text-anchor="end" font-weight="600">USE_DMA 일 때</text>
+<line x1="606" y1="167" x2="822" y2="167" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="608" y="196" font-size="13" fill="#0f172a" font-family="Consolas, D2Coding, monospace">poll_uart</text>
+<text x="822" y="196" font-size="12.4" fill="#ea580c" text-anchor="end" font-weight="600">USE_DMA 가 아닐 때</text>
+<line x1="606" y1="213" x2="822" y2="213" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="608" y="242" font-size="13" fill="#0f172a" font-family="Consolas, D2Coding, monospace">check_crc</text>
+<text x="822" y="242" font-size="12.4" fill="#334155" text-anchor="end" font-weight="600">항상</text>
+<path d="M540,124 L586,150" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M540,246 L586,220" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="430" y="338" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">한 갈래만 읽으면 다른 갈래의 함수와 처리가 문서에서 빠진다</text>
+<text x="430" y="361" font-size="12.6" fill="#64748b" text-anchor="middle">합칠 때는 어느 조건의 처리인지 함께 적는다</text>
+</svg>

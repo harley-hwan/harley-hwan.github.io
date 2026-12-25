@@ -6,7 +6,7 @@ slug: 'ai-history'
 categories: [Dev, AI]
 series: ai
 series_order: 1
-tags: [ai, ax, llm, ai-history, expert-system, neural-network, deep-learning, imagenet, gpu, transformer, open-weight]
+tags: [ai, ai-theory, ax, llm, ai-history, expert-system, neural-network, deep-learning, imagenet, gpu, transformer, open-weight]
 ---
 
 이번 장에서는 1940년대부터 2026년까지 AI 연구의 흐름을 다루겠다. 시기마다 무엇이 막혔고 무엇이 그것을 풀었는지를 중심으로 본다. 푼 것은 대개 알고리즘, 데이터, 연산 장치 가운데 하나였고, 셋이 함께 갖춰졌을 때 큰 변화가 왔다. Local LLM 서버를 세우면서 알고 싶은 것은 세 가지다. 신경망은 왜 다른 방법들을 이겼는가, 학습과 추론(inference, 학습이 끝난 모델로 답을 내는 일)은 왜 GPU 에서 하는가, 2023년부터는 왜 로컬에서 쓸 만한 모델을 돌릴 수 있게 됐는가.
@@ -112,7 +112,7 @@ LeCun 등은 1989년 역전파로 학습한 합성곱 신경망(convolutional ne
 
 ### 깊은 신경망의 학습
 
-2006년 Hinton, Osindero, Teh 는 층을 하나씩 라벨 없이 먼저 학습시킨 뒤 전체를 파인튜닝(fine-tuning)하는 심층 신뢰망(deep belief network)을 발표했다. 깊은 신경망도 학습시킬 수 있다는 것을 보였고, 이후 깊은 신경망 연구를 딥러닝이라 부르는 흐름이 이어졌다.
+2006년 Hinton, Osindero, Teh 는 층을 하나씩 라벨 없이 먼저 학습시킨 뒤 전체를 파인튜닝하는 심층 신뢰망(deep belief network)을 발표했다. 파인튜닝(fine-tuning)은 이미 학습한 가중치에서 출발해 목적에 맞는 데이터로 조금 더 학습시키는 일이다. 깊은 신경망도 학습시킬 수 있다는 것을 보였고, 이후 깊은 신경망 연구를 딥러닝이라 부르는 흐름이 이어졌다.
 
 ### GPU 와 CUDA
 
@@ -141,7 +141,7 @@ _그림 2. CNN 이 1위를 한 2012년부터 오류율이 해마다 크게 떨�
 
 2016년 3월 서울에서 DeepMind 의 AlphaGo 가 이세돌 9단을 4 대 1 로 이겼다. 바둑은 수가 너무 많아 탐색만으로는 감당할 수 없다. AlphaGo 는 다음 수를 고르는 정책망(policy network)과 국면의 승률을 매기는 가치망(value network)을 사람 기보와 자기 대국으로 학습하고, 이것을 몬테카를로 트리 탐색에 붙였다. Deep Blue 에서 사람이 짜 넣던 평가 함수를 신경망이 데이터에서 배운 것이다.
 
-이 시기에 푼 것은 데이터(ImageNet)와 연산 장치(GPU, CUDA)였다. **신경망이 이긴 것은 데이터와 계산을 늘리는 만큼 성능이 계속 오르는 방법이었기 때문이다.** 사람이 설계한 특징은 설계하는 사람의 능력에서 성능이 멈추지만, 특징까지 배우는 신경망은 그 상한이 데이터와 계산 쪽으로 옮겨 간다.
+이 시기에 푼 것은 데이터(ImageNet)와 연산 장치(GPU, CUDA)였다. **신경망이 이긴 것은 데이터와 계산을 늘리는 만큼 성능이 계속 오르는 방법이었기 때문이다.** 사람이 설계한 특징은 설계하는 사람의 능력에서 성능이 멈추지만, 특징까지 배우는 신경망은 그 상한이 데이터와 계산 쪽으로 옮겨 간다. 다만 행과 열로 된 표 데이터에서는 달랐다. 2022년에 1만 건 안팎의 데이터셋 45 개로 비교했을 때도 결정 트리를 여러 개 합친 모델이 신경망보다 정확했다(Grinsztajn et al., 2022). 인공으로 만든 표 데이터를 대량으로 먼저 학습한 신경망 TabPFN 이 1만 건 이하에서 트리 모델을 앞섰다는 보고는 2025년에 나왔다(Hollmann et al., 2025).
 
 * * *
 
@@ -151,9 +151,9 @@ _그림 2. CNN 이 1위를 한 2012년부터 오류율이 해마다 크게 떨�
 
 순환 신경망에는 연산 장치 쪽 제약이 있었다. 토큰을 첫 토큰부터 차례로 처리해야 해서 학습할 때도 한 문장 안의 계산을 병렬로 돌리기 어렵고, GPU 의 연산기를 다 쓰지 못한다. 2017년 Vaswani 등의 트랜스포머(Transformer)는 순환 구조를 빼고, 위치 사이의 정보를 어텐션만으로 주고받게 했다. 학습할 때 문장의 모든 위치를 한꺼번에 계산할 수 있어 GPU 에 맞는다.
 
-그다음은 규모를 키우는 일이었다. 2018년 GPT 와 BERT 는 라벨 없는 대량의 글로 먼저 학습한 뒤 작업마다 파인튜닝하는 방식을 보였다. GPT 는 다음 단어를 맞히는 디코더, BERT 는 가린 단어를 맞히는 인코더다. 2019년의 GPT-2 는 파라미터 15억 개였고, 2020년의 GPT-3 은 1,750억 개로 키웠다. GPT-3 은 따로 학습하지 않아도 입력에 예시 몇 개를 넣으면 새 작업을 해냈다. 가중치는 공개되지 않았고 API 로만 쓸 수 있었다. 이렇게 대량의 글로 학습한 큰 언어 모델을 LLM(large language model, 대규모 언어 모델)이라 부른다.
+그다음은 규모를 키우는 일이었다. 2018년 GPT 와 BERT 는 라벨 없는 대량의 글로 먼저 학습한 뒤 작업마다 파인튜닝하는 방식을 보였다. GPT 는 다음 단어를 맞히는 디코더, BERT 는 가린 단어를 맞히는 인코더다. 2019년의 GPT-2 는 파라미터 15.6억 개였고, 2020년의 GPT-3 은 1,750억 개로 키웠다. GPT-3 은 따로 학습하지 않아도 입력에 예시 몇 개를 넣으면 새 작업을 해냈다. 가중치는 공개되지 않았고 API 로만 쓸 수 있었다. 이렇게 대량의 글로 학습한 큰 언어 모델을 LLM(large language model, 대규모 언어 모델)이라 부른다.
 
-남은 문제는 모델이 사람의 지시를 따르게 하는 일이었다. 2022년 InstructGPT 는 사람이 쓴 모범 답으로 지시 튜닝을 하고, 사람이 고른 선호로 강화학습(RLHF)을 했다. 사람 평가에서 파라미터 13억 개인 InstructGPT 의 답이 1,750억 개인 GPT-3 의 답보다 선호됐다. 같은 방식으로 만든 ChatGPT 가 2022년 11월 30일 공개됐다.
+남은 문제는 모델이 사람의 지시를 따르게 하는 일이었다. 2022년 InstructGPT 는 먼저 사람이 쓴 모범 답으로 파인튜닝했다. 이것을 지시 튜닝(instruction tuning)이라 한다. 그다음 사람이 어느 답을 더 낫다고 고르는지를 배운 보상 모델(reward model)을 따로 만들고, 이 모델이 매긴 점수가 높아지는 쪽으로 가중치를 고치는 강화학습(reinforcement learning)을 했다. 사람의 선호를 보상으로 쓰는 이 방법을 RLHF(reinforcement learning from human feedback)라 한다. 사람 평가에서 파라미터 13억 개인 InstructGPT 의 답이 1,750억 개인 GPT-3 의 답보다 선호됐다. 같은 방식으로 만든 ChatGPT 가 2022년 11월 30일 공개됐다.
 
 계보는 [3장](/posts/language-model-lineage/), 토큰과 어텐션과 학습 단계는 [4장](/posts/llm-basics/) 2~5절, 모델과 데이터를 키울 때 성능이 오르는 규칙은 [6장](/posts/scaling-and-open-models/) 2절에 있다. 규칙을 누가 만드는가로 지금까지를 묶으면 그림 3 과 같다.
 
@@ -189,7 +189,7 @@ QLoRA 의 바탕인 LoRA 는 [5장](/posts/llm-integration/) 4절, KV 캐시는 
 
 1. 가중치가 풀렸다. LLaMA 는 연구용이었지만, Llama 2 와 Mistral 7B 가 상업적 이용을 허용하면서 실제 서비스에 쓸 수 있게 됐다
 2. 작은 모델이 쓸 만해졌다. LLaMA 는 학습이 빨리 끝나는 큰 모델보다 추론이 싼 작은 모델에 토큰을 더 많이 넣는 쪽을 골랐다. 자세한 비교는 [6장](/posts/scaling-and-open-models/) 3절에 있다
-3. 가중치를 줄였다. 7B 모델의 가중치는 FP16 으로 14 GB 지만 4 비트로 줄이면 묶음마다 붙는 배율(scale)을 더해도 4 GB 안팎이라 노트북 메모리에 들어간다. 65B 도 130 GB 에서 40 GB 안팎으로 줄어 48 GB GPU 한 장에 올라간다
+3. 가중치를 더 적은 비트로 담는 양자화(quantization)로 크기를 줄였다. 7B 모델의 가중치는 FP16 으로 14 GB 지만 4 비트로 줄이면 묶음마다 붙는 배율(scale)을 더해도 4 GB 안팎이라 노트북 메모리에 들어간다. 65B 도 130 GB 에서 40 GB 안팎으로 줄어 48 GB GPU 한 장에 올라간다
 4. 실행 도구가 나왔다. 개인 PC 에는 llama.cpp 와 Ollama 가, 여러 사람이 함께 쓰는 서버에는 vLLM 이 자리를 잡았다
 
 ### 2024~2026년
@@ -206,15 +206,16 @@ QLoRA 의 바탕인 LoRA 는 [5장](/posts/llm-integration/) 4절, KV 캐시는 
 | 2025.08 | gpt-oss | MoE | 21B, 117B | 3.6B, 5.1B | Apache 2.0 |
 | 2026.04 | Gemma 4 | Dense, MoE | Dense 31B 등, MoE 26B | MoE 4B | Apache 2.0 |
 | 2026.04 | DeepSeek-V4 | MoE | 284B, 1.6T | 13B, 49B | MIT |
+| 2026.07 | Kimi K3 | MoE | 2.8T | 104B | Kimi K3 라이선스 |
 | 2026.08 | Qwen3.8 | Dense, MoE | Dense 27B, MoE 2.4T | MoE 95B | 27B 는 Apache 2.0, 2.4T 는 별도 |
 | 2026.10 | Muse Spark Open | MoE | 816B | 42B | Muse 모델 라이선스 |
 | 2026.12 | Qwen4-35B-A3B | MoE | 35B, n-gram 임베딩 20B 별도 | 3B | Apache 2.0 |
 
 2024년 말부터는 전체는 크고 활성은 작은 MoE 가 늘었다. 표의 MoE 모델은 활성 파라미터가 전체의 3~17 % 다. 요청 하나를 처리할 때 생성 속도는 토큰마다 읽는 가중치 바이트 수에 묶이므로, 메모리에 다 올릴 수만 있으면 전체 크기에 비해 빠르다. 그 상한을 구하는 식은 [8장](/posts/ax-air-gapped/) 4절에 있다.
 
-모델이 답하는 방식도 달라졌다. 2024년 9월 OpenAI 의 o1-preview 와 2025년 1월 DeepSeek-R1 은 답하기 전에 풀이 과정을 길게 쓰도록 학습한 추론 모델(reasoning model)이다. DeepSeek-R1 은 수학과 코드처럼 답을 자동으로 채점할 수 있는 문제로 강화학습하는 방법을 가중치와 함께 공개했다. 추론 모델의 이점과 늘어나는 시간은 [4장](/posts/llm-basics/) 5절에 있다.
+모델이 답하는 방식도 달라졌다. 2024년 9월 OpenAI 의 o1-preview 와 2025년 1월 DeepSeek-R1 은 답하기 전에 풀이 과정을 길게 쓰도록 학습한 추론 모델(reasoning model)이다. 여기서 추론은 단계를 밟아 따지는 것(reasoning)이고, 모델을 돌려 답을 내는 추론(inference)과는 다른 말이다. DeepSeek-R1 은 수학과 코드처럼 답을 자동으로 채점할 수 있는 문제로 강화학습하는 방법을 가중치와 함께 공개했다. 추론 모델의 이점과 늘어나는 시간은 [4장](/posts/llm-basics/) 5절에 있다.
 
-라이선스는 Apache 2.0 과 MIT 가 늘었지만, 2026년에 나온 가장 큰 모델 가운데 Qwen3.8 2.4T 와 Muse Spark Open 은 별도 라이선스다. 망분리 환경에서 가중치 공개 모델만이 선택지인 이유는 [8장](/posts/ax-air-gapped/) 1절에 있다.
+라이선스는 Apache 2.0 과 MIT 가 늘었지만, 2026년에 나온 가장 큰 모델 가운데 Kimi K3, Qwen3.8 2.4T, Muse Spark Open 은 별도 라이선스다. 망분리 환경에서 가중치 공개 모델만이 선택지인 이유는 [8장](/posts/ax-air-gapped/) 1절에 있다.
 
 실행 도구 쪽에서는 2024년 1월 또 다른 서빙 엔진인 SGLang, 2025년 1월 구조를 새로 짠 vLLM V1, 2026년 11월 llama.cpp 1.0 이 나왔다.
 
@@ -234,8 +235,9 @@ AlexNet 이 쓴 GTX 580 은 게임용 그래픽 카드였다. 그 뒤 NVIDIA 는
 | 2020.10 | Ampere | RTX A6000 | A100 과 같은 세대. 48 GB GDDR6, 768 GB/s |
 | 2022.03 | Hopper | H100 | FP8 을 쓰는 Transformer Engine |
 | 2024.03 | Blackwell | B200 | FP4. 다이 두 개를 묶은 칩 |
+| 2026.01 | Rubin | Rubin GPU | 가중치마다 3 비트 번호만 두고 값은 작은 표에서 찾아 쓰는 형식. HBM4 메모리를 써서 대역폭이 Blackwell 의 8 TB/s 에서 최대 22 TB/s 로 늘었다 |
 
-**서버에 쓸 RTX A6000 은 A100 과 같은 Ampere 세대라서 BF16 텐서 코어는 있지만 FP8 과 FP4 연산기는 없다.** 가중치만 작은 형식으로 담아 두고 16 비트로 되돌려 계산하는 것은 된다. 이 GPU 에서 쓸 수 있는 형식은 [11장](/posts/llm-server-build/) 2절에 있다. LLM 의 답을 한 토큰씩 만드는 단계는 연산량보다 메모리 대역폭에 묶이는 경우가 많은데, 그 이유와 숫자 형식, 양자화는 [7장](/posts/llm-inference-basics/) 2~4절에 있다.
+**서버에 쓸 RTX A6000 은 A100 과 같은 Ampere 세대라서 BF16 텐서 코어는 있지만 FP8 과 FP4 연산기는 없다.** 가중치만 작은 형식으로 담아 두고 16 비트로 되돌려 계산하는 것은 된다. 이 GPU 에서 쓸 수 있는 형식은 [실습 1장](/posts/llm-server-design/) 2절에 있다. LLM 의 답을 한 토큰씩 만드는 단계는 연산량보다 메모리 대역폭에 묶이는 경우가 많은데, 그 이유와 숫자 형식, 양자화는 [7장](/posts/llm-inference-basics/) 2~4절에 있다.
 
 * * *
 
@@ -289,6 +291,8 @@ AlexNet 이 쓴 GTX 580 은 게임용 그래픽 카드였다. 그 뒤 NVIDIA 는
 - A. Krizhevsky, I. Sutskever, G. E. Hinton, "ImageNet Classification with Deep Convolutional Neural Networks", *NeurIPS*, 2012 — AlexNet
 - K. He et al., "Deep Residual Learning for Image Recognition", *CVPR*, 2016 — ResNet
 - J. Hu et al., "Squeeze-and-Excitation Networks", *CVPR*, 2018 — 2016~2017년 기록
+- L. Grinsztajn, E. Oyallon, G. Varoquaux, "Why Do Tree-Based Models Still Outperform Deep Learning on Tabular Data?", arXiv:2207.08815, 2022 — 표 데이터에서 트리 모델과 신경망의 비교
+- N. Hollmann et al., "Accurate Predictions on Small Data with a Tabular Foundation Model", *Nature*, 2025 — TabPFN
 - D. Silver et al., "Mastering the Game of Go with Deep Neural Networks and Tree Search", *Nature*, 2016 — AlphaGo
 - T. Mikolov et al., 2013, I. Sutskever et al., 2014, D. Bahdanau et al., 2015 — word2vec, seq2seq, 어텐션
 - A. Vaswani et al., "Attention Is All You Need", *NeurIPS*, 2017 — 트랜스포머
@@ -298,6 +302,6 @@ AlexNet 이 쓴 GTX 580 은 게임용 그래픽 카드였다. 그 뒤 NVIDIA 는
 - H. Touvron et al., LLaMA(arXiv:2302.13971)와 Llama 2(arXiv:2307.09288), 2023 — 크기, 작은 모델을 오래 학습하는 이유, 라이선스
 - T. Dettmers et al., *QLoRA*; vLLM 블로그, 2023 — 파인튜닝 메모리, 메모리 낭비
 - DeepSeek-AI, "DeepSeek-R1", arXiv:2501.12948, 2025 — 추론 모델의 강화학습
-- IBM, Google, OpenAI, Meta, Mistral AI, Qwen Team, DeepSeek 의 공식 블로그와 모델 카드 — Deep Blue, 신경망 번역, GPT-2, o1-preview, 2023~2026년 공개 모델의 날짜, 구조, 라이선스
+- IBM, Google, OpenAI, Meta, Mistral AI, Qwen Team, DeepSeek, Moonshot AI 의 공식 블로그와 모델 카드 — Deep Blue, 신경망 번역, GPT-2, o1-preview, 2023~2026년 공개 모델의 날짜, 구조, 라이선스
 - ggml-org, [*llama.cpp v1.0.0*](https://github.com/ggml-org/llama.cpp/releases/tag/v1.0.0), GitHub, 2026 — 1.0 의 날짜와 바뀐 점
-- NVIDIA, CUDA 1.0 릴리스 노트와 V100, A100, RTX A6000, H100, Blackwell 발표 자료 — 발표 시점과 숫자 형식
+- NVIDIA, CUDA 1.0 릴리스 노트와 V100, A100, RTX A6000, H100, Blackwell, Rubin 발표 자료, Rubin 구조를 설명한 기술 블로그 — 발표 시점, 숫자 형식, 메모리 대역폭

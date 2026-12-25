@@ -1,0 +1,38 @@
+<svg width="2580" height="1212" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 404" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="402.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">추론과 학습을 바꾸는 순서</text>
+<rect x="30" y="72" width="170" height="70" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="115.0" y="103.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">서비스 중</text>
+<text x="115.0" y="120.8" font-size="12.2" fill="#334155" text-anchor="middle">사용자에게 열림</text>
+<rect x="240" y="72" width="170" height="70" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="325.0" y="103.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">새 요청 차단</text>
+<text x="325.0" y="120.8" font-size="12.2" fill="#334155" text-anchor="middle">안내를 보낸다</text>
+<rect x="450" y="72" width="170" height="70" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="535.0" y="103.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">남은 답 기다리기</text>
+<text x="535.0" y="120.8" font-size="12.2" fill="#334155" text-anchor="middle">처리 중인 요청 0</text>
+<rect x="660" y="72" width="170" height="70" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="745.0" y="103.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">추론 종료</text>
+<text x="745.0" y="120.8" font-size="12.2" fill="#334155" text-anchor="middle">GPU 가 비었는지 확인</text>
+<rect x="660" y="236" width="170" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="745.0" y="267.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">학습</text>
+<text x="745.0" y="284.8" font-size="12.2" fill="#334155" text-anchor="middle">재부팅해도 추론 안 켬</text>
+<rect x="450" y="236" width="170" height="70" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="535.0" y="267.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">추론 기동</text>
+<text x="535.0" y="284.8" font-size="12.2" fill="#334155" text-anchor="middle">아직 닫혀 있음</text>
+<rect x="240" y="236" width="170" height="70" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="325.0" y="267.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">생성 확인</text>
+<text x="325.0" y="284.8" font-size="12.2" fill="#334155" text-anchor="middle">짧은 질문에 맞는 답</text>
+<path d="M202,107 L236,107" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M412,107 L446,107" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M622,107 L656,107" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M745,144 L745,232" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M656,271 L624,271" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M446,271 L414,271" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M236,271 L115,271 L115,146" fill="none" stroke="#16a34a" stroke-width="2.2" marker-end="url(#a16a34a)"/>
+<text x="120" y="292" font-size="13" fill="#16a34a" font-weight="600">연다</text>
+<path d="M535,146 L535,180 L155,180 L155,146" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a64748b)"/>
+<text x="345" y="197" font-size="12.6" fill="#64748b" text-anchor="middle">시간 안에 안 끝나면 학습으로 가지 않고 되돌린다</text>
+<line x1="240" y1="340" x2="830" y2="340" stroke="#ea580c" stroke-width="2"/>
+<text x="535" y="362" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">이 구간에서는 사용자에게 닫혀 있다</text>
+</svg>

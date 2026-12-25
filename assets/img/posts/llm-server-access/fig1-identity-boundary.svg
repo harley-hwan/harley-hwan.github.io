@@ -1,0 +1,40 @@
+<svg width="2580" height="1200" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="398.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">사용자를 구분할 수 있는 구간</text>
+<rect x="20" y="58" width="520" height="262" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="20" y="58" width="520" height="262" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="none"/>
+<text x="38" y="82" font-size="13.5" fill="#2563eb" font-weight="600">사람마다 다른 계정과 키</text>
+<rect x="556" y="58" width="284" height="262" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="574" y="82" font-size="13.5" fill="#64748b" font-weight="600">모두 같은 내부 키</text>
+<rect x="40" y="104" width="128" height="76" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="104.0" y="138.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">브라우저</text>
+<text x="104.0" y="155.8" font-size="12.2" fill="#334155" text-anchor="middle">계정으로 로그인</text>
+<rect x="40" y="216" width="128" height="76" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="104.0" y="250.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">개발 도구</text>
+<text x="104.0" y="267.8" font-size="12.2" fill="#334155" text-anchor="middle">사람마다 다른 키</text>
+<rect x="214" y="104" width="92" height="188" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="260.0" y="185.5" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">Nginx</text>
+<text x="260.0" y="203.0" font-size="12.2" fill="#334155" text-anchor="middle">HTTPS</text>
+<text x="260.0" y="220.5" font-size="12.2" fill="#334155" text-anchor="middle">정한 경로만</text>
+<rect x="352" y="104" width="168" height="76" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="436.0" y="138.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">Open WebUI</text>
+<text x="436.0" y="155.8" font-size="12.2" fill="#334155" text-anchor="middle">계정, 그룹 권한</text>
+<rect x="352" y="216" width="168" height="76" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="436.0" y="250.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">LiteLLM</text>
+<text x="436.0" y="267.8" font-size="12.2" fill="#334155" text-anchor="middle">키, 한도, 사용 기록</text>
+<rect x="640" y="150" width="180" height="96" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="730.0" y="185.5" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">vLLM</text>
+<text x="730.0" y="203.0" font-size="12.2" fill="#334155" text-anchor="middle">누가 보냈는지</text>
+<text x="730.0" y="220.5" font-size="12.2" fill="#334155" text-anchor="middle">알 수 없다</text>
+<path d="M170,142 L210,142" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M308,142 L348,142" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M170,254 L210,254" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M308,254 L348,254" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M522,142 L580,142 L580,184 L636,184" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M522,254 L580,254 L580,214 L636,214" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="280" y="350" font-size="13.5" fill="#0f172a" text-anchor="middle" font-weight="600">권한 확인, 요청 제한, 기록은 여기서 끝낸다</text>
+<text x="698" y="350" font-size="13.5" fill="#64748b" text-anchor="middle" font-weight="600">여기서는 한 사용자로 보인다</text>
+<line x1="40" y1="332" x2="520" y2="332" stroke="#2563eb" stroke-width="2"/>
+<line x1="574" y1="332" x2="822" y2="332" stroke="#94a3b8" stroke-width="2"/>
+</svg>

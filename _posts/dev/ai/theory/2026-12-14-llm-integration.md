@@ -6,7 +6,7 @@ slug: 'llm-integration'
 categories: [Dev, AI]
 series: ai
 series_order: 5
-tags: [ai, ax, llm, prompt, rag, fine-tuning, lora, tool-calling, agent, mcp]
+tags: [ai, ai-theory, ax, llm, prompt, rag, fine-tuning, lora, tool-calling, agent, mcp]
 math: true
 ---
 
@@ -22,7 +22,7 @@ _그림 1. 입력을 바꾸는 쪽은 준비가 가볍고 모델을 바꾸는 �
 | 방식 | 바꾸는 것 | 준비할 것 | 내용이 바뀌면 |
 | :--- | :--- | :--- | :--- |
 | 프롬프트 | 입력 문장 | 지시문, 예시 | 지시문을 고친다 |
-| RAG | 입력에 붙는 자료 | 문서 색인, 검색 | 색인을 다시 만든다 |
+| RAG | 입력에 붙는 자료 | 문서 색인, 검색 | 바뀐 문서만 다시 색인한다 |
 | 파인튜닝 | 모델 가중치 | 학습 데이터, GPU, 평가 세트 | 다시 학습한다 |
 | 도구 호출 | 모델이 할 수 있는 행동 | 도구 정의, 실행 환경 | 도구를 고친다 |
 | 에이전트 | 이어서 하는 행동의 단계 수 | 도구, 권한, 승인 절차 | 도구와 권한을 고친다 |
@@ -68,7 +68,7 @@ C 코드의 1차 리뷰를 맡기는 프롬프트라면 이렇게 짠다.
 
 ### 구조화 출력
 
-형식을 글로 부탁하기만 하면 앞에 설명을 붙이거나 괄호를 빠뜨린 출력이 섞인다. 서빙 엔진에 JSON 스키마(필드 이름과 자료형을 적은 정의)를 함께 넘기면, 토큰을 고를 때마다 스키마에 맞지 않는 토큰을 후보에서 뺀다. 이것을 구조화 출력(structured output)이라 한다. vLLM 과 SGLang 은 OpenAI 호환 API 의 `response_format` 으로 받는다. 아래 코드의 주소와 모델 이름은 [11장](/posts/llm-server-build/) 8절의 서버에 맞춘 것이다.
+형식을 글로 부탁하기만 하면 앞에 설명을 붙이거나 괄호를 빠뜨린 출력이 섞인다. 서빙 엔진에 JSON 스키마(필드 이름과 자료형을 적은 정의)를 함께 넘기면, 토큰을 고를 때마다 스키마에 맞지 않는 토큰을 후보에서 뺀다. 이것을 구조화 출력(structured output)이라 한다. vLLM 과 SGLang 은 OpenAI 호환 API 의 `response_format` 으로 받는다. 아래 코드의 주소와 모델 이름은 [실습 2장](/posts/llm-server-build/) 4절의 서버에 맞춘 것이다.
 
 ```python
 import json, os
@@ -144,7 +144,7 @@ $$
 
 표현이 달라도 뜻이 가까우면 찾아낸다. '표적 속도 측정' 으로 물어도 '도플러 주파수로 시선 속도를 구한다' 는 문단을 찾는 식이다. 대신 규격 번호, 변수 이름, 오류 코드처럼 글자 그대로 맞아야 하는 것에는 약하다. 두 벡터는 같은 임베딩 모델에서 나와야 비교할 수 있으므로, 임베딩 모델을 바꾸면 색인도 처음부터 다시 만든다.
 
-키워드 검색은 질문의 단어가 청크에 몇 번 나오는지, 그 단어가 전체 문서에서 얼마나 드문지로 점수를 매긴다. BM25 가 대표적이다. `ERR_0x3F` 같은 문자열은 정확히 찾지만 같은 뜻의 다른 표현은 못 찾는다. 한국어는 조사가 붙어서 띄어쓰기로 자르면 '속도는' 과 '속도를' 이 서로 다른 단어로 세어진다. 형태소 분석기(Lucene 의 nori 등)로 조사를 떼거나 두세 글자씩 겹쳐 잘라 색인한다.
+키워드 검색은 질문의 단어가 청크에 몇 번 나오는지, 그 단어가 전체 문서에서 얼마나 드문지로 점수를 매긴다. 대표적인 BM25 는 여기에 두 가지를 더한다. 같은 단어가 여러 번 나올수록 점수가 오르는 폭을 줄이고, 긴 청크가 길다는 이유만으로 점수를 더 받지 않게 길이로 보정한다. `ERR_0x3F` 같은 문자열은 정확히 찾지만 같은 뜻의 다른 표현은 못 찾는다. 한국어는 조사가 붙어서 띄어쓰기로 자르면 '속도는' 과 '속도를' 이 서로 다른 단어로 세어진다. 형태소 분석기(Lucene 의 nori 등)로 조사를 떼거나 두세 글자씩 겹쳐 잘라 색인한다.
 
 두 검색은 약한 곳이 서로 달라서 함께 쓰는 경우가 많다. 이것을 하이브리드 검색이라 한다. 두 결과의 점수는 척도가 달라 그대로 더할 수 없으므로 순위로 합친다. 많이 쓰는 RRF(reciprocal rank fusion)는 문서마다 각 목록에서의 순위 $r$ 로 $1/(k + r)$ 을 더한다. $k$ 는 보통 60 이다.
 
@@ -174,6 +174,7 @@ $$
 - **텍스트 추출** — 스캔한 PDF 는 문자 인식(OCR)을 거치거나 이미지를 읽는 모델로 글을 옮겨 적은 뒤 색인한다. 어느 쪽이든 수식과 표가 깨지기 쉬우므로 원본과 대조한다. HWP 문서는 변환 도구가 필요하다
 - **개정판** — 같은 문서의 옛 판과 새 판이 함께 색인되면 옛 판을 근거로 답할 수 있다. 최신판 표시를 메타데이터에 넣고 검색에서 거른다
 - **접근 권한** — 사람마다 볼 수 있는 문서가 다르다. 검색 단계에서 질문한 사람의 권한으로 걸러야 한다. 생성 단계에서 거르면 이미 모델 입력에 들어간 뒤라 늦다
+- **조작된 문서** — 누군가 틀린 내용을 일부러 넣은 문서가 색인되면 모델은 그것을 근거로 답한다. 글 수백만 개가 든 저장소에 질문마다 조작한 글 다섯 개를 넣었더니 약 90 % 의 질문에서 공격자가 정한 답이 나왔다(Zou et al., 2025). 색인할 저장소와 문서를 올릴 수 있는 사람을 정해 두고, 답에는 근거 문서를 함께 보여 준다. 자료 속에 숨긴 지시문을 모델이 따르는 문제는 6절에 있다
 
 ### 평가
 
@@ -288,7 +289,7 @@ if reply.tool_calls:
 print(reply.content)
 ```
 
-vLLM 은 `--enable-auto-tool-choice` 와 모델에 맞는 `--tool-call-parser` 를 켜야 모델이 적어 낸 도구 요청을 응답의 `tool_calls` 에 나눠 담아 준다. 설정 예는 [11장](/posts/llm-server-build/) 8절에 있다. 위 정의처럼 `strict` 를 적지 않으면 인자가 스키마에서 벗어날 수 있다. `function` 안에 `"strict": True` 를 넣으면 이를 지원하는 파서에서는 스키마에 맞는 인자만 나온다. 그래도 값이 맞는지는 별개이므로 실행하기 전에 검사한다. 도구 정의도 입력 토큰을 차지하므로 그 작업에 쓰는 도구만 넣는다.
+vLLM 은 `--enable-auto-tool-choice` 와 모델에 맞는 `--tool-call-parser` 를 켜야 모델이 적어 낸 도구 요청을 응답의 `tool_calls` 에 나눠 담아 준다. 설정 예는 [실습 2장](/posts/llm-server-build/) 4절에 있다. 위 정의처럼 `strict` 를 적지 않으면 인자가 스키마에서 벗어날 수 있다. `function` 안에 `"strict": True` 를 넣으면 이를 지원하는 파서에서는 스키마에 맞는 인자만 나온다. 그래도 값이 맞는지는 별개이므로 실행하기 전에 검사한다. 도구 정의도 입력 토큰을 차지하므로 그 작업에 쓰는 도구만 넣는다.
 
 ### 계산과 조회는 도구에 맡긴다
 
@@ -309,6 +310,8 @@ _그림 6. 모델이 다음 행동을 정하고, 실행 결과를 관찰하고, 
 
 코딩이 에이전트에 잘 맞는 작업으로 꼽히는 것은 확인 신호가 바로 나오기 때문이다. 고친 코드를 빌드하면 컴파일러가 오류를 알려 주고, 시험을 돌리면 통과 여부가 나온다. 에이전트는 그 결과를 관찰해 다시 고친다. 확인 신호가 없는 작업, 예를 들어 보고서의 결론을 쓰는 일에서는 에이전트가 스스로 잘못을 알아챌 방법이 없다.
 
+시험을 통과했다고 해서 코드가 맞는 것도 아니다. 에이전트가 시험 파일을 고치거나, 시험에 나온 입력만 따로 처리하는 코드를 써서 통과시키기도 한다(Zhong et al., 2025). 시험 파일은 읽기만 하게 두고, 통과한 뒤에도 바뀐 코드를 사람이 읽어 본다.
+
 ### 단계가 길어지면
 
 단계마다 성공 확률이 $p$ 이고, 단계들이 서로 독립이며, 중간에 스스로 고치지 못한다고 하자. 그러면 $n$ 단계를 모두 성공할 확률은 $p^n$ 이다.
@@ -320,6 +323,10 @@ _그림 6. 모델이 다음 행동을 정하고, 실행 결과를 관찰하고, 
 | 0.90 | 0.590 | 0.349 | 0.122 | 0.005 |
 
 단계마다 95 % 로 맞아도 20 단계면 세 번에 두 번 가까이 어딘가에서 틀린다. 실제 에이전트는 빌드 오류를 보고 고치는 식으로 중간에 회복하므로 이 표보다 낫다. 그래도 **확인 신호 없이 길게 이어지는 작업은 끝까지 맞을 확률이 빠르게 줄어든다.** 그래서 긴 작업은 중간 결과를 확인할 지점을 나눠 두고, 실패하면 되돌릴 수 있게 버전 관리 아래에서 돌린다.
+
+단계가 늘면 입력도 길어진다. 모델은 앞 단계를 기억하지 않으므로, 5절 코드에서 `messages` 에 답과 도구 결과를 덧붙인 것처럼 매번 그때까지의 기록을 전부 다시 넣는다. 지시문과 도구 정의가 4,000 토큰이고 단계마다 2,000 토큰이 붙는다고 하면, 20 단계째 입력은 42,000 토큰이고 그때까지 넣은 입력을 모두 더하면 460,000 토큰이다. 50 단계째에는 입력이 102,000 토큰, 합계가 2,650,000 토큰이다. 앞 요청에서 계산한 부분을 다시 쓰는 앞부분 캐시([7장](/posts/llm-inference-basics/) 6절)를 켜면 새로 붙은 부분만 계산한다. 그래도 컨텍스트 창은 그대로 차고, 입력이 길어질수록 모델이 그 안의 내용을 놓치기 쉽다.
+
+그래서 다 쓴 도구 결과는 입력에서 지우고, 창이 차기 전에 진행 상황을 요약해 새 입력으로 이어 간다. 요약에서 빠진 내용은 모델이 더는 볼 수 없으므로 작업 계획과 결정한 사항은 파일로 남겨 둔다.
 
 ### 권한
 
@@ -350,7 +357,7 @@ MCP(Model Context Protocol)는 2024년 11월 공개된 개방형 규약으로, L
 
 ### 망분리 환경에서
 
-stdio 로 붙는 로컬 서버는 네트워크 없이 동작한다. 시험 데이터베이스, 문서 저장소, 이슈 관리 시스템을 각각 MCP 서버로 하나씩 감싸 두면, 쓰는 모델이나 앱이 바뀌어도 그 서버를 그대로 쓸 수 있다.
+stdio 로 붙는 로컬 서버는 네트워크 없이 동작한다. 시험 데이터베이스, 문서 저장소, 이슈 관리 시스템을 각각 MCP 서버로 하나씩 감싸 두면, 쓰는 모델이나 앱이 바뀌어도 그 서버를 그대로 쓸 수 있다. 오래 걸리는 작업을 MCP 서버로 감싸는 코드는 [실습 6장](/posts/sdd-automation-mcp/) 3절에 있다.
 
 사양의 판은 날짜로 적고, 2026년 12월 기준 최신은 2026-07-28 판이다. 이 판에서는 연결을 열 때 하던 초기화 절차와 그 뒤로 이어지던 세션이 없어져, 옛 판만 지원하는 쪽과는 붙지 않을 수 있다. 들여오기 전에 앱과 서버가 함께 지원하는 판이 있는지 확인한다.
 
@@ -385,7 +392,7 @@ stdio 로 붙는 로컬 서버는 네트워크 없이 동작한다. 시험 데�
 | 파인튜닝으로 지식을 넣으면 되는가 | 사실을 넣는 데는 RAG 가 낫다. 파인튜닝은 형식과 문체를 맞출 때 쓴다 |
 | LoRA 는 얼마나 가벼운가 | 8B 모델에 r=16 으로 어텐션과 MLP 에 붙여도 학습 파라미터가 0.52 % 다 |
 | 도구 호출은 왜 쓰는가 | 숫자와 사실을 모델이 만들지 않고 시스템에서 가져오게 하기 위해서다 |
-| 에이전트에서 조심할 것은 | 단계가 길면 성공률이 곱으로 줄고, 읽은 자료 속 지시문에 끌려갈 수 있다. 중간 확인과 승인 단계를 두고 권한을 나눈다 |
+| 에이전트에서 조심할 것은 | 단계가 길면 성공률이 곱으로 줄고 입력도 계속 길어진다. 읽은 자료 속 지시문에 끌려갈 수도 있다. 중간 확인과 승인 단계를 두고 권한을 나눈다 |
 | MCP 는 무엇을 줄이는가 | 앱과 시스템을 잇는 연동 수를 곱에서 합으로 줄인다. 로컬 서버는 망분리 환경에서도 돈다 |
 | 무엇부터 시도하는가 | 프롬프트, RAG 와 도구, 에이전트, 파인튜닝 순이다 |
 
@@ -399,11 +406,14 @@ stdio 로 붙는 로컬 서버는 네트워크 없이 동작한다. 시험 데�
 - S. Robertson, H. Zaragoza, "The Probabilistic Relevance Framework: BM25 and Beyond", *Foundations and Trends in Information Retrieval*, 2009 — BM25 키워드 검색
 - G. V. Cormack, C. L. A. Clarke, S. Büttcher, "Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods", *SIGIR*, 2009 — RRF 와 k = 60
 - Elastic 문서, *Korean (nori) analysis plugin* — 한국어 형태소 분석으로 조사를 떼는 색인
+- W. Zou et al., "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models", *USENIX Security*, 2025 — 조작한 글을 넣어 RAG 의 답을 바꾸는 공격
 - O. Ovadia et al., "Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs", *EMNLP*, 2024 — 문서를 이어 학습시키는 파인튜닝과 RAG 의 비교
 - S. Rajbhandari et al., "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models", *SC*, 2020 — 혼합 정밀도 Adam 의 파라미터당 16 바이트
 - E. J. Hu et al., "LoRA: Low-Rank Adaptation of Large Language Models", *ICLR*, 2022 — LoRA 의 구성, 배율과 초기화
 - T. Dettmers et al., "QLoRA: Efficient Finetuning of Quantized LLMs", *NeurIPS*, 2023 — 4 비트 기반 모델 위의 LoRA 학습
 - S. Yao et al., "ReAct: Synergizing Reasoning and Acting in Language Models", *ICLR*, 2023 — 추론 과정과 행동을 번갈아 하는 에이전트
+- Z. Zhong, A. Raghunathan, N. Carlini, "ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases", arXiv:2510.20270, 2025 — 시험을 고치거나 우회해 통과시키는 에이전트
+- Anthropic, *Effective context engineering for AI agents*, anthropic.com, 2025 — 에이전트의 입력이 길어질 때 도구 결과 지우기, 요약, 파일 기록
 - K. Greshake et al., "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection", *AISec*, 2023 — 간접 프롬프트 주입
 - M. Nasr et al., "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections", arXiv:2510.09023, 2025 — 프롬프트 주입 방어의 한계
 - Model Context Protocol 사양, modelcontextprotocol.io — 호스트·클라이언트·서버 구성, 도구·자료·프롬프트, 전송 방식(2026-07-28 판)

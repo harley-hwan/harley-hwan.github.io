@@ -1,0 +1,48 @@
+<svg width="2580" height="1260" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="418.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">프로그램이 정하는 것과 모델이 쓰는 것</text>
+<rect x="24" y="80" width="132" height="66" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="90.0" y="109.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">C/C++ 소스</text>
+<text x="90.0" y="126.8" font-size="11.8" fill="#334155" text-anchor="middle">빌드하지 않고 읽는다</text>
+<rect x="196" y="80" width="160" height="66" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="276.0" y="109.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">소스 분석</text>
+<text x="276.0" y="126.8" font-size="12.2" fill="#334155" text-anchor="middle">함수, 인자, 호출 관계</text>
+<rect x="396" y="80" width="160" height="66" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="476.0" y="109.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">사실 목록</text>
+<text x="476.0" y="126.8" font-size="12.2" fill="#334155" text-anchor="middle">이름과 수치의 근거</text>
+<rect x="396" y="212" width="160" height="66" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="476.0" y="241.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">문장 쓰기</text>
+<text x="476.0" y="258.8" font-size="12.2" fill="#334155" text-anchor="middle">LLM</text>
+<rect x="610" y="212" width="214" height="66" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="717.0" y="241.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">대조 검사</text>
+<text x="717.0" y="258.8" font-size="12.2" fill="#334155" text-anchor="middle">근거에 없는 이름과 수치 찾기</text>
+<rect x="610" y="80" width="214" height="66" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="717.0" y="109.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">문서 조립</text>
+<text x="717.0" y="126.8" font-size="12.2" fill="#334155" text-anchor="middle">양식을 복제해 채운다</text>
+<rect x="196" y="212" width="160" height="66" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="276.0" y="241.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">한글 양식</text>
+<text x="276.0" y="258.8" font-size="12.2" fill="#334155" text-anchor="middle">HWPX</text>
+<path d="M158,113 L192,113" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M358,113 L392,113" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M476,148 L476,208" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M558,236 L606,236" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M606,262 L562,262" fill="none" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#aea580c)"/>
+<path d="M717,208 L717,150" fill="none" stroke="#16a34a" stroke-width="2.2" marker-end="url(#a16a34a)"/>
+<path d="M558,113 L606,113" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<path d="M276,208 L276,178 L582,178 L582,132 L606,132" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="584" y="300" font-size="12.6" fill="#ea580c" text-anchor="middle">이유를 알려 주고 다시 쓰게 한다</text>
+<text x="727" y="184" font-size="12.6" fill="#16a34a">통과한 문장만</text>
+<rect x="610" y="326" width="214" height="60" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="717.0" y="352.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">사람의 검토</text>
+<text x="717.0" y="369.8" font-size="12.2" fill="#334155" text-anchor="middle">문장의 뜻, 빈칸 채우기</text>
+<path d="M826,113 L842,113 L842,356 L828,356" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="30" y="348" width="16" height="16" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="53" y="361" font-size="12.8" fill="#334155">프로그램</text>
+<rect x="134" y="348" width="16" height="16" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="157" y="361" font-size="12.8" fill="#334155">모델</text>
+<rect x="212" y="348" width="16" height="16" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="235" y="361" font-size="12.8" fill="#334155">사람</text>
+<rect x="290" y="348" width="16" height="16" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="313" y="361" font-size="12.8" fill="#334155">입력 자료</text>
+</svg>

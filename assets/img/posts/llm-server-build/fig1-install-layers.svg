@@ -1,0 +1,45 @@
+<svg width="2580" height="1290" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="428.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">아래층부터 설치하고 층마다 확인한다</text>
+<text x="250" y="66" font-size="13" fill="#64748b" text-anchor="middle" font-weight="600">설치하는 것</text>
+<text x="655" y="66" font-size="13" fill="#64748b" text-anchor="middle" font-weight="600">확인하는 방법</text>
+<rect x="72" y="80" width="356" height="44" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="94" y="107.5" font-size="14.5" fill="#64748b" font-weight="600">6</text>
+<text x="120" y="107.5" font-size="14.5" fill="#0f172a" font-weight="600">Nginx, 방화벽</text>
+<path d="M432,102 L504,102" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="510" y="80" width="290" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="655" y="107" font-size="13" fill="#334155" text-anchor="middle">다른 PC 에서 HTTPS 접속</text>
+<rect x="72" y="134" width="356" height="44" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="94" y="161.5" font-size="14.5" fill="#64748b" font-weight="600">5</text>
+<text x="120" y="161.5" font-size="14.5" fill="#0f172a" font-weight="600">임베딩, 재순위, 채팅 화면</text>
+<path d="M432,156 L504,156" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="510" y="134" width="290" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="655" y="161" font-size="13" fill="#334155" text-anchor="middle">문서를 올리고 질문</text>
+<rect x="72" y="188" width="356" height="44" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="94" y="215.5" font-size="14.5" fill="#64748b" font-weight="600">4</text>
+<text x="120" y="215.5" font-size="14.5" fill="#0f172a" font-weight="600">vLLM 서비스</text>
+<path d="M432,210 L504,210" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="510" y="188" width="290" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="655" y="215" font-size="13" fill="#334155" text-anchor="middle">/health 와 짧은 질문</text>
+<rect x="72" y="242" width="356" height="44" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="94" y="269.5" font-size="14.5" fill="#64748b" font-weight="600">3</text>
+<text x="120" y="269.5" font-size="14.5" fill="#0f172a" font-weight="600">Podman, CDI, 모델과 이미지</text>
+<path d="M432,264 L504,264" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="510" y="242" width="290" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="655" y="269" font-size="13" fill="#334155" text-anchor="middle">컨테이너 안에서 nvidia-smi</text>
+<rect x="72" y="296" width="356" height="44" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="94" y="323.5" font-size="14.5" fill="#64748b" font-weight="600">2</text>
+<text x="120" y="323.5" font-size="14.5" fill="#0f172a" font-weight="600">NVIDIA 드라이버</text>
+<path d="M432,318 L504,318" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="510" y="296" width="290" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="655" y="323" font-size="13" fill="#334155" text-anchor="middle">nvidia-smi</text>
+<rect x="72" y="350" width="356" height="44" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="94" y="377.5" font-size="14.5" fill="#64748b" font-weight="600">1</text>
+<text x="120" y="377.5" font-size="14.5" fill="#0f172a" font-weight="600">BIOS, RHEL, 데이터 디스크</text>
+<path d="M432,372 L504,372" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="510" y="350" width="290" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="655" y="377" font-size="13" fill="#334155" text-anchor="middle">podman info 의 저장 위치</text>
+<path d="M42,392 L42,84" fill="none" stroke="#2563eb" stroke-width="2.4" marker-end="url(#a2563eb)"/>
+<text x="72" y="418" font-size="12.8" fill="#64748b">설치는 아래에서 위로, 문제가 생기면 확인도 아래에서 위로</text>
+</svg>
