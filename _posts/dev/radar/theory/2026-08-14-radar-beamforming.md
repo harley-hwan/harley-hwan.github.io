@@ -6,7 +6,7 @@ slug: 'radar-beamforming'
 categories: [Dev, Radar]
 series: radar
 series_order: 9
-tags: [radar, beamforming, phased-array, grating-lobe, sidelobe-blanking, array-weighting, digital-beamforming, adaptive-nulling, aesa, calibration, signal-processing, radar-sensor]
+tags: [radar, radar-theory, beamforming, phased-array, grating-lobe, sidelobe-blanking, array-weighting, digital-beamforming, adaptive-nulling, aesa, calibration, signal-processing, radar-sensor]
 math: true
 ---
 

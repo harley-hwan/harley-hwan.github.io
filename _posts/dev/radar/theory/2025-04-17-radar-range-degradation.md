@@ -6,7 +6,7 @@ slug: 'radar-range-degradation'
 categories: [Dev, Radar]
 series: radar
 series_order: 3
-tags: [radar, detection-range, rcs, swerling, system-loss, cfar, propagation, multipath, clutter]
+tags: [radar, radar-theory, detection-range, rcs, swerling, system-loss, cfar, propagation, multipath, clutter]
 math: true
 ---
 

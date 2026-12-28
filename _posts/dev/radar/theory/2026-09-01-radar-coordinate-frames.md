@@ -6,7 +6,7 @@ slug: 'radar-coordinate-frames'
 categories: [Dev, Radar]
 series: radar
 series_order: 12
-tags: [radar, coordinate-frames, coordinate-transform, ned-ecef, wgs84, ins, rotation-matrix, geodesy, radar-sensor]
+tags: [radar, radar-theory, coordinate-frames, coordinate-transform, ned-ecef, wgs84, ins, rotation-matrix, geodesy, radar-sensor]
 math: true
 ---
 

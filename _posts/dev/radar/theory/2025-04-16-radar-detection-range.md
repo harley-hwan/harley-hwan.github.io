@@ -6,7 +6,7 @@ slug: 'radar-detection-range'
 categories: [Dev, Radar]
 series: radar
 series_order: 2
-tags: [radar, detection-range, snr, probability-of-detection, false-alarm, noise-figure, integration, signal-processing]
+tags: [radar, radar-theory, detection-range, snr, probability-of-detection, false-alarm, noise-figure, integration, signal-processing]
 math: true
 ---
 

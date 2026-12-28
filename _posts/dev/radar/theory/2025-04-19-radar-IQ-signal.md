@@ -6,7 +6,7 @@ slug: 'radar-IQ-signal'
 categories: [Dev, Radar]
 series: radar
 series_order: 5
-tags: [radar, iq-signal, quadrature, doppler, cw-radar, fmcw, phase, signal-processing, sensor, radar-sensor]
+tags: [radar, radar-theory, iq-signal, quadrature, doppler, cw-radar, fmcw, phase, signal-processing, sensor, radar-sensor]
 math: true
 ---
 

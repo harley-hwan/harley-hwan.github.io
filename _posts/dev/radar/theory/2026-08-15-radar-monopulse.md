@@ -6,7 +6,7 @@ slug: 'radar-monopulse'
 categories: [Dev, Radar]
 series: radar
 series_order: 10
-tags: [radar, monopulse, angle-tracking, sum-difference, glint, multipath, phased-array, signal-processing, radar-sensor]
+tags: [radar, radar-theory, monopulse, angle-tracking, sum-difference, glint, multipath, phased-array, signal-processing, radar-sensor]
 math: true
 ---
 

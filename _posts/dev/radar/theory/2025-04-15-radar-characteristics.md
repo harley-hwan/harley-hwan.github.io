@@ -6,7 +6,7 @@ slug: 'radar-characteristics'
 categories: [Dev, Radar]
 series: radar
 series_order: 1
-tags: [radar, radar-equation, rcs, frequency-band, snr, ppi, a-scope, detection-range, signal-processing]
+tags: [radar, radar-theory, radar-equation, rcs, frequency-band, snr, ppi, a-scope, detection-range, signal-processing]
 math: true
 ---
 

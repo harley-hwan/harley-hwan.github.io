@@ -6,7 +6,7 @@ slug: 'radar-multibeam'
 categories: [Dev, Radar]
 series: radar
 series_order: 11
-tags: [radar, multibeam, beamforming, direction-cosine, beam-grid, digital-array, monopulse, signal-processing, radar-sensor]
+tags: [radar, radar-theory, multibeam, beamforming, direction-cosine, beam-grid, digital-array, monopulse, signal-processing, radar-sensor]
 math: true
 ---
 

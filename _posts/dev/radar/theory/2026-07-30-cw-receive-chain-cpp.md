@@ -6,7 +6,7 @@ slug: 'cw-receive-chain-cpp'
 categories: [Dev, Radar]
 series: radar
 series_order: 6.1
-tags: [radar, cw-radar, cpp, python, fft, dsp, doppler, windowing, signal-processing, radar-sensor]
+tags: [radar, radar-theory, cw-radar, cpp, python, fft, dsp, doppler, windowing, signal-processing, radar-sensor]
 math: true
 ---
 

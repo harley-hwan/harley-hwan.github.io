@@ -6,7 +6,7 @@ slug: 'cw-fmcw-pw-radar'
 categories: [Dev, Radar]
 series: radar
 series_order: 6
-tags: [radar, cw-radar, fmcw, pulse-radar, waveform, doppler, range-resolution, ambiguity, signal-processing, radar-sensor]
+tags: [radar, radar-theory, cw-radar, fmcw, pulse-radar, waveform, doppler, range-resolution, ambiguity, signal-processing, radar-sensor]
 math: true
 ---
 

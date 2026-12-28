@@ -6,7 +6,7 @@ slug: 'antenna-basics'
 categories: [Dev, Radar]
 series: radar
 series_order: 7
-tags: [radar, antenna, radiation-pattern, beamwidth, sidelobe, aperture, phased-array, aesa, polarization, radar-sensor]
+tags: [radar, radar-theory, antenna, radiation-pattern, beamwidth, sidelobe, aperture, phased-array, aesa, polarization, radar-sensor]
 math: true
 ---
 

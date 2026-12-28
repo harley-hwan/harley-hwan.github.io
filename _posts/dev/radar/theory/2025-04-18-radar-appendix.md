@@ -6,7 +6,7 @@ slug: 'radar-appendix'
 categories: [Dev, Radar]
 series: radar
 series_order: 4
-tags: [radar, glossary, rcs, calibration, corner-reflector, test-and-evaluation, defense-rnd]
+tags: [radar, radar-theory, glossary, rcs, calibration, corner-reflector, test-and-evaluation, defense-rnd]
 math: true
 ---
 
@@ -46,7 +46,7 @@ DTED 는 레벨이 높을수록 격자가 촘촘하다. 동서 방향의 실제 
 
 - **코시컨트 제곱 빔**(cosecant-squared beam) — 앙각 $\theta$ 가 커질수록 이득이 $\csc^2\theta$ 로 줄어들게 만든 빔이다. 감시 레이다가 고도 방향을 넓게 보는 고전적인 방법이다.
 - **침묵 원뿔**(cone of silence) — 레이다 바로 위에 생기는 원뿔 모양의 사각지대다. 안테나가 다루는 최대 앙각보다 위쪽은 볼 수 없다. 표적이 높이 날수록 빈 구간이 넓어지므로 이웃한 레이다의 커버리지로 메운다.
-- **모노펄스**(monopulse) — 여러 수신 빔을 동시에 만들어 그 합과 차를 비교해 각도를 재는 방법이다. mono 는 펄스 하나로 각도가 나온다는 뜻이다. 원리는 [9장](/posts/radar-monopulse/)에 있다.
+- **모노펄스**(monopulse) — 여러 수신 빔을 동시에 만들어 그 합과 차를 비교해 각도를 재는 방법이다. mono 는 펄스 하나로 각도가 나온다는 뜻이다. 원리는 [10장](/posts/radar-monopulse/)에 있다.
 
 이득을 $\csc^2\theta$ 로 주는 이유는 일정한 고도로 다가오는 표적을 생각하면 알 수 있다. 고도가 $h$ 이면 표적까지의 거리는 $R = h/\sin\theta$ 이고, 수신 전력은 $G^2/R^4$ 에 비례한다. $G \propto 1/\sin^2\theta$ 로 두면 앙각이 식에서 지워져, 표적이 다가오는 동안 수신 전력이 일정하다. 앙각 5° 의 이득을 기준으로 10° 에서는 6.0 dB, 40° 에서는 17.4 dB 낮으면 된다.
 

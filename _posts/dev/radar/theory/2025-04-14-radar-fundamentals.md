@@ -6,7 +6,7 @@ slug: 'radar-fundamentals'
 categories: [Dev, Radar]
 series: radar
 series_order: 0
-tags: [radar, fundamentals, wavelength, frequency, spectrum, decibel, duty-cycle, doppler, signal-processing, radar-sensor]
+tags: [radar, radar-theory, fundamentals, wavelength, frequency, spectrum, decibel, duty-cycle, doppler, signal-processing, radar-sensor]
 math: true
 ---
 
