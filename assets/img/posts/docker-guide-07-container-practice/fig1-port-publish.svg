@@ -1,0 +1,46 @@
+<svg width="2580" height="1344" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 448" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="446.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">포트 표기와 접속할 수 있는 범위</text>
+<text x="168" y="90" font-size="19" fill="#334155" font-weight="600" font-family="Consolas, D2Coding, monospace">-p</text>
+<rect x="204" y="62" width="170" height="42" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="289.0" y="90" font-size="19" fill="#0f172a" text-anchor="middle" font-weight="600" font-family="Consolas, D2Coding, monospace">127.0.0.1</text>
+<text x="289.0" y="124" font-size="13" fill="#334155" text-anchor="middle">호스트의 주소</text>
+<rect x="398" y="62" width="116" height="42" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="456.0" y="90" font-size="19" fill="#0f172a" text-anchor="middle" font-weight="600" font-family="Consolas, D2Coding, monospace">8080</text>
+<text x="456.0" y="124" font-size="13" fill="#334155" text-anchor="middle">호스트의 포트</text>
+<rect x="538" y="62" width="116" height="42" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="596.0" y="90" font-size="19" fill="#0f172a" text-anchor="middle" font-weight="600" font-family="Consolas, D2Coding, monospace">80</text>
+<text x="596.0" y="124" font-size="13" fill="#334155" text-anchor="middle">컨테이너의 포트</text>
+<text x="386" y="90" font-size="19" fill="#334155" text-anchor="middle" font-weight="600">:</text>
+<text x="526" y="90" font-size="19" fill="#334155" text-anchor="middle" font-weight="600">:</text>
+<rect x="24" y="148" width="394" height="280" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="42" y="174" font-size="14.5" fill="#0f172a" font-weight="600" font-family="Consolas, D2Coding, monospace">-p 127.0.0.1:8080:80</text>
+<text x="42" y="196" font-size="13.2" fill="#16a34a" font-weight="600">같은 PC 에서만 접속된다</text>
+<rect x="176" y="210" width="226" height="202" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="192" y="232" font-size="13" fill="#64748b" font-weight="600">호스트</text>
+<rect x="196" y="244" width="186" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="289.0" y="273.0" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">이 PC 의 브라우저</text>
+<rect x="196" y="340" width="186" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="289.0" y="364.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">컨테이너 web</text>
+<text x="289.0" y="381.8" font-size="12.2" fill="#334155" text-anchor="middle">Nginx</text>
+<path d="M289,294 L289,336" fill="none" stroke="#16a34a" stroke-width="2.4" marker-end="url(#a16a34a)"/>
+<rect x="42" y="344" width="92" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="88.0" y="373.0" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">다른 PC</text>
+<line x1="136" y1="368" x2="164" y2="368" stroke="#dc2626" stroke-width="2.4"/>
+<path d="M169,361 L183,375 M183,361 L169,375" stroke="#dc2626" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+<rect x="442" y="148" width="394" height="280" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="460" y="174" font-size="14.5" fill="#0f172a" font-weight="600" font-family="Consolas, D2Coding, monospace">-p 8080:80</text>
+<text x="460" y="196" font-size="13.2" fill="#ea580c" font-weight="600">다른 PC 에서도 접속된다</text>
+<rect x="594" y="210" width="226" height="202" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="610" y="232" font-size="13" fill="#64748b" font-weight="600">호스트</text>
+<rect x="614" y="244" width="186" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="707.0" y="273.0" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">이 PC 의 브라우저</text>
+<rect x="614" y="340" width="186" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="707.0" y="364.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">컨테이너 web</text>
+<text x="707.0" y="381.8" font-size="12.2" fill="#334155" text-anchor="middle">Nginx</text>
+<path d="M707,294 L707,336" fill="none" stroke="#16a34a" stroke-width="2.4" marker-end="url(#a16a34a)"/>
+<rect x="460" y="344" width="92" height="48" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="506.0" y="373.0" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">다른 PC</text>
+<path d="M554,368 L610,368" fill="none" stroke="#16a34a" stroke-width="2.4" marker-end="url(#a16a34a)"/>
+</svg>

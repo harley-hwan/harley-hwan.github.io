@@ -1,0 +1,38 @@
+<svg width="2580" height="1248" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 416" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="414.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">소스만 고치고 다시 빌드할 때</text>
+<text x="221" y="72" font-size="14.8" fill="#0f172a" text-anchor="middle" font-weight="600">소스를 먼저 복사</text>
+<rect x="24" y="90" width="394" height="50" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="40" y="120" font-size="13.2" fill="#0f172a" font-weight="600" font-family="Consolas, D2Coding, monospace">FROM python:3.14-slim</text>
+<text x="404" y="120" font-size="12.8" fill="#16a34a" text-anchor="end" font-weight="600">그대로 쓴다</text>
+<rect x="24" y="156" width="394" height="50" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="40" y="186" font-size="13.2" fill="#0f172a" font-weight="600" font-family="Consolas, D2Coding, monospace">COPY . .</text>
+<text x="404" y="186" font-size="12.8" fill="#ea580c" text-anchor="end" font-weight="600">소스가 바뀌었다</text>
+<path d="M221,141 L221,154" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<rect x="24" y="222" width="394" height="50" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="40" y="252" font-size="13.2" fill="#0f172a" font-weight="600" font-family="Consolas, D2Coding, monospace">RUN pip install -r requirements.txt</text>
+<text x="404" y="252" font-size="12.8" fill="#ea580c" text-anchor="end" font-weight="600">다시 설치한다</text>
+<path d="M221,207 L221,220" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<text x="639" y="72" font-size="14.8" fill="#0f172a" text-anchor="middle" font-weight="600">패키지 목록을 먼저 복사</text>
+<rect x="442" y="90" width="394" height="50" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="458" y="120" font-size="13.2" fill="#0f172a" font-weight="600" font-family="Consolas, D2Coding, monospace">FROM python:3.14-slim</text>
+<text x="822" y="120" font-size="12.8" fill="#16a34a" text-anchor="end" font-weight="600">그대로 쓴다</text>
+<rect x="442" y="156" width="394" height="50" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="458" y="186" font-size="13.2" fill="#0f172a" font-weight="600" font-family="Consolas, D2Coding, monospace">COPY requirements.txt .</text>
+<text x="822" y="186" font-size="12.8" fill="#16a34a" text-anchor="end" font-weight="600">그대로 쓴다</text>
+<path d="M639,141 L639,154" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<rect x="442" y="222" width="394" height="50" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="458" y="252" font-size="13.2" fill="#0f172a" font-weight="600" font-family="Consolas, D2Coding, monospace">RUN pip install -r requirements.txt</text>
+<text x="822" y="252" font-size="12.8" fill="#16a34a" text-anchor="end" font-weight="600">그대로 쓴다</text>
+<path d="M639,207 L639,220" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<rect x="442" y="288" width="394" height="50" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="458" y="318" font-size="13.2" fill="#0f172a" font-weight="600" font-family="Consolas, D2Coding, monospace">COPY app.py .</text>
+<text x="822" y="318" font-size="12.8" fill="#ea580c" text-anchor="end" font-weight="600">소스가 바뀌었다</text>
+<path d="M639,273 L639,286" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#a64748b)"/>
+<text x="221" y="316" font-size="13" fill="#334155" text-anchor="middle">달라진 단계부터 아래는 모두 다시 실행한다</text>
+<rect x="232" y="374" width="16" height="16" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="256" y="387" font-size="12.6" fill="#334155">저장해 둔 결과를 쓰는 단계</text>
+<rect x="462" y="374" width="16" height="16" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="486" y="387" font-size="12.6" fill="#334155">다시 실행하는 단계</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg width="2580" height="1500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="498.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">docker 명령에서 컨테이너까지</text>
+<rect x="272" y="58" width="564" height="420" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="290" y="82" font-size="13.5" fill="#64748b" font-weight="600">Docker Engine 이 도는 Linux</text>
+<rect x="24" y="98" width="152" height="72" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="100.0" y="130.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">docker CLI</text>
+<text x="100.0" y="147.8" font-size="12.2" fill="#334155" text-anchor="middle">buildx, compose</text>
+<rect x="24" y="200" width="152" height="60" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="100.0" y="226.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">레지스트리</text>
+<text x="100.0" y="243.8" font-size="12.2" fill="#334155" text-anchor="middle">이미지 보관 서버</text>
+<rect x="290" y="98" width="230" height="72" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="405.0" y="130.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">dockerd</text>
+<text x="405.0" y="147.8" font-size="12.2" fill="#334155" text-anchor="middle">이미지, 네트워크, 볼륨, 빌드</text>
+<rect x="592" y="98" width="226" height="72" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="705.0" y="130.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">containerd</text>
+<text x="705.0" y="147.8" font-size="12.2" fill="#334155" text-anchor="middle">컨테이너의 시작과 종료 관리</text>
+<path d="M180,134 L286,134" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#a7c3aed)"/>
+<text x="226" y="124" font-size="12.6" fill="#7c3aed" text-anchor="middle" font-weight="600">Engine API</text>
+<path d="M524,134 L588,134" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#a7c3aed)"/>
+<path d="M316,174 L316,230 L180,230" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<text x="226" y="220" font-size="12.4" fill="#64748b" text-anchor="middle" font-weight="600">이미지 받기</text>
+<rect x="468" y="222" width="162" height="44" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="549.0" y="249.0" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">shim</text>
+<rect x="468" y="318" width="162" height="58" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="549.0" y="343.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">컨테이너 A</text>
+<text x="549.0" y="360.8" font-size="12.2" fill="#334155" text-anchor="middle">프로그램의 프로세스</text>
+<path d="M549,270 L549,314" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#a7c3aed)"/>
+<text x="559" y="297" font-size="12.4" fill="#7c3aed" font-weight="600">부모로 남는다</text>
+<line x1="549" y1="378" x2="549" y2="408" stroke="#94a3b8" stroke-width="1.6"/>
+<rect x="656" y="222" width="162" height="44" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="737.0" y="249.0" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">shim</text>
+<rect x="656" y="318" width="162" height="58" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="737.0" y="343.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">컨테이너 B</text>
+<text x="737.0" y="360.8" font-size="12.2" fill="#334155" text-anchor="middle">프로그램의 프로세스</text>
+<path d="M737,270 L737,314" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#a7c3aed)"/>
+<text x="747" y="297" font-size="12.4" fill="#7c3aed" font-weight="600">부모로 남는다</text>
+<line x1="737" y1="378" x2="737" y2="408" stroke="#94a3b8" stroke-width="1.6"/>
+<path d="M690,174 L690,198 L549,198 L549,218" fill="none" stroke="#7c3aed" stroke-width="2.0" marker-end="url(#a7c3aed)"/>
+<path d="M737,174 L737,218" fill="none" stroke="#7c3aed" stroke-width="2.0" marker-end="url(#a7c3aed)"/>
+<rect x="296" y="268" width="120" height="48" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="356" y="297" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">runc</text>
+<path d="M464,244 L356,244 L356,264" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-dasharray="6 4" marker-end="url(#aea580c)"/>
+<path d="M356,320 L356,347 L464,347" fill="none" stroke="#ea580c" stroke-width="1.9" stroke-dasharray="6 4" marker-end="url(#aea580c)"/>
+<text x="374" y="238" font-size="12.4" fill="#ea580c" font-weight="600">부른다</text>
+<text x="374" y="365" font-size="12.4" fill="#ea580c" font-weight="600">시작하고</text>
+<text x="374" y="381" font-size="12.4" fill="#ea580c" font-weight="600">끝난다</text>
+<rect x="290" y="410" width="528" height="50" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="554.0" y="431.1" font-size="13.6" fill="#0f172a" text-anchor="middle" font-weight="600">Linux 커널</text>
+<text x="554.0" y="448.6" font-size="12.2" fill="#334155" text-anchor="middle">모든 컨테이너가 함께 쓴다</text>
+<rect x="26" y="330" width="22" height="16" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<text x="58" y="342.6" font-size="12.4" fill="#334155">계속 떠 있는 Docker 프로세스</text>
+<rect x="26" y="362" width="22" height="16" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="58" y="374.6" font-size="12.4" fill="#334155">부를 때만 도는 프로세스</text>
+<rect x="26" y="394" width="22" height="16" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<text x="58" y="406.6" font-size="12.4" fill="#334155">컨테이너의 프로세스</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg width="2580" height="1098" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 366" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="364.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">멀티 스테이지 빌드에서 최종 이미지에 들어가는 것</text>
+<rect x="24" y="58" width="392" height="244" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="42" y="84" font-size="14.5" fill="#0f172a" font-weight="600">빌드 단계</text>
+<text x="398" y="84" font-size="12.6" fill="#64748b" text-anchor="end" font-family="Consolas, D2Coding, monospace">FROM alpine:3.25 AS build</text>
+<rect x="44" y="100" width="352" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="220.0" y="127.0" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">Alpine 의 파일과 셸</text>
+<rect x="44" y="154" width="352" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="220.0" y="181.0" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">g++ 컴파일러와 라이브러리</text>
+<rect x="44" y="208" width="168" height="74" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="128.0" y="241.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">main.cpp</text>
+<text x="128.0" y="258.8" font-size="12.2" fill="#334155" text-anchor="middle">소스</text>
+<rect x="258" y="208" width="138" height="74" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="327.0" y="241.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">/hello</text>
+<text x="327.0" y="258.8" font-size="12.2" fill="#334155" text-anchor="middle">실행 파일</text>
+<path d="M216,245 L254,245" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a64748b)"/>
+<rect x="584" y="58" width="252" height="244" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="602" y="84" font-size="14.5" fill="#0f172a" font-weight="600">마지막 단계</text>
+<text x="818" y="84" font-size="12.6" fill="#64748b" text-anchor="end" font-family="Consolas, D2Coding, monospace">FROM scratch</text>
+<rect x="640" y="208" width="140" height="74" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="710.0" y="241.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">/hello</text>
+<text x="710.0" y="258.8" font-size="12.2" fill="#334155" text-anchor="middle">실행 파일</text>
+<text x="710" y="150" font-size="13" fill="#334155" text-anchor="middle">다른 파일은 없다</text>
+<path d="M400,245 L636,245" fill="none" stroke="#2563eb" stroke-width="2.6" marker-end="url(#a2563eb)"/>
+<text x="500" y="232" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600" font-family="Consolas, D2Coding, monospace">COPY --from=build</text>
+<text x="220" y="332" font-size="13.4" fill="#64748b" text-anchor="middle" font-weight="600">빌드 캐시에만 남는다</text>
+<text x="710" y="332" font-size="13.4" fill="#2563eb" text-anchor="middle" font-weight="600">태그가 붙고 레지스트리로 올라간다</text>
+</svg>

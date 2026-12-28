@@ -1,0 +1,41 @@
+<svg width="2580" height="1236" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 412" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="410.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">컨테이너가 쓰고 있는 이미지와 볼륨</text>
+<text x="134.0" y="72" font-size="13.4" fill="#64748b" text-anchor="middle" font-weight="600">이미지</text>
+<text x="430.0" y="72" font-size="13.4" fill="#64748b" text-anchor="middle" font-weight="600">컨테이너</text>
+<text x="726.0" y="72" font-size="13.4" fill="#64748b" text-anchor="middle" font-weight="600">볼륨</text>
+<rect x="24" y="88" width="220" height="64" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="134.0" y="116.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">nginx</text>
+<text x="134.0" y="133.8" font-size="12.2" fill="#334155" text-anchor="middle">지워지지 않는다</text>
+<rect x="320" y="88" width="220" height="64" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="430.0" y="116.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">web</text>
+<text x="430.0" y="133.8" font-size="12.2" fill="#334155" text-anchor="middle">실행 중</text>
+<rect x="616" y="88" width="220" height="64" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="726.0" y="116.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">web-data</text>
+<text x="726.0" y="133.8" font-size="12.2" fill="#334155" text-anchor="middle">이름 있는 볼륨</text>
+<path d="M316,120.0 L248,120.0" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<path d="M544,120.0 L612,120.0" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<rect x="24" y="180" width="220" height="64" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="134.0" y="208.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">app</text>
+<text x="134.0" y="225.8" font-size="12.2" fill="#334155" text-anchor="middle">지워지지 않는다</text>
+<rect x="320" y="180" width="220" height="64" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="430.0" y="208.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">old</text>
+<text x="430.0" y="225.8" font-size="12.2" fill="#334155" text-anchor="middle">멈춤</text>
+<rect x="616" y="180" width="220" height="64" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="726.0" y="208.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">익명 볼륨</text>
+<text x="726.0" y="225.8" font-size="12.2" fill="#334155" text-anchor="middle">old 가 만든 것</text>
+<path d="M316,212.0 L248,212.0" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<path d="M544,212.0 L612,212.0" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<rect x="24" y="290" width="220" height="64" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="134.0" y="318.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">hello-world</text>
+<text x="134.0" y="335.8" font-size="12.2" fill="#334155" text-anchor="middle">쓰는 컨테이너가 없다</text>
+<rect x="616" y="290" width="220" height="64" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="726.0" y="318.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">익명 볼륨</text>
+<text x="726.0" y="335.8" font-size="12.2" fill="#334155" text-anchor="middle">쓰던 컨테이너를 지웠다</text>
+<text x="134" y="380" font-size="12.8" fill="#dc2626" text-anchor="middle" font-weight="600" font-family="Consolas, D2Coding, monospace">docker image prune -a</text>
+<text x="726" y="380" font-size="12.8" fill="#dc2626" text-anchor="middle" font-weight="600" font-family="Consolas, D2Coding, monospace">docker volume prune</text>
+<text x="430" y="312" font-size="13" fill="#334155" text-anchor="middle">old 를 지우면</text>
+<text x="430" y="332" font-size="13" fill="#334155" text-anchor="middle">app 이미지와 그 익명 볼륨도</text>
+<text x="430" y="352" font-size="13" fill="#334155" text-anchor="middle">정리 대상이 된다</text>
+</svg>

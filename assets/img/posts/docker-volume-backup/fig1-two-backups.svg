@@ -1,0 +1,41 @@
+<svg width="2580" height="990" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a0f172a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="328.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">두 가지 백업과 되돌릴 수 있는 곳</text>
+<text x="133" y="68" font-size="13" fill="#64748b" text-anchor="middle" font-weight="600">원본</text>
+<text x="430" y="68" font-size="13" fill="#64748b" text-anchor="middle" font-weight="600">백업 파일</text>
+<text x="731" y="68" font-size="13" fill="#64748b" text-anchor="middle" font-weight="600">되돌릴 곳</text>
+<rect x="24" y="82" width="218" height="92" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="133.0" y="124.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">실행 중인 데이터베이스</text>
+<text x="133.0" y="141.8" font-size="12.2" fill="#334155" text-anchor="middle">멈추지 않는다</text>
+<path d="M246,128 L326,128" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#a0f172a)"/>
+<text x="286" y="118" font-size="13" fill="#0f172a" text-anchor="middle" font-family="Consolas, D2Coding, monospace">pg_dump</text>
+<rect x="330" y="82" width="200" height="92" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="430.0" y="124.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">덤프</text>
+<text x="430.0" y="141.8" font-size="12.2" fill="#334155" text-anchor="middle">표의 정의와 행</text>
+<path d="M534,116 L578,116 L578,103 L614,103" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#a0f172a)"/>
+<path d="M534,140 L578,140 L578,153 L614,153" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#a0f172a)"/>
+<rect x="618" y="82" width="226" height="42" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<circle cx="644" cy="103" r="6.5" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+<text x="664" y="108" font-size="13.4" fill="#0f172a" font-weight="600">같은 주 버전</text>
+<rect x="618" y="132" width="226" height="42" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<circle cx="644" cy="153" r="6.5" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+<text x="664" y="158" font-size="13.4" fill="#0f172a" font-weight="600">더 새로운 주 버전</text>
+<rect x="24" y="202" width="218" height="92" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="133.0" y="244.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">볼륨</text>
+<text x="133.0" y="261.8" font-size="12.2" fill="#334155" text-anchor="middle">데이터베이스를 멈춘다</text>
+<path d="M246,248 L326,248" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#a0f172a)"/>
+<text x="286" y="238" font-size="13" fill="#0f172a" text-anchor="middle" font-family="Consolas, D2Coding, monospace">tar</text>
+<rect x="330" y="202" width="200" height="92" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="430.0" y="244.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">볼륨 사본</text>
+<text x="430.0" y="261.8" font-size="12.2" fill="#334155" text-anchor="middle">폴더 안의 파일 전부</text>
+<path d="M534,236 L578,236 L578,223 L614,223" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#a0f172a)"/>
+<path d="M534,260 L578,260 L578,273 L614,273" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#adc2626)"/>
+<rect x="618" y="202" width="226" height="42" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<circle cx="644" cy="223" r="6.5" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+<text x="664" y="219" font-size="13.4" fill="#0f172a" font-weight="600">같은 주 버전</text>
+<text x="664" y="236" font-size="12.2" fill="#334155">CPU 와 이미지 계열도 같은 곳</text>
+<rect x="618" y="252" width="226" height="42" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+<path d="M638,267 L650,279 M650,267 L638,279" stroke="#dc2626" stroke-width="2.6" fill="none"/>
+<text x="664" y="278" font-size="13.4" fill="#0f172a" font-weight="600">더 새로운 주 버전</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg width="2580" height="1338" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 446" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a7c3aed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="444.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">가상 머신 안에서 도는 컨테이너</text>
+<text x="214" y="70" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">클라우드</text>
+<rect x="20" y="376" width="388" height="38" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="214.0" y="399.8" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">업체의 물리 서버</text>
+<rect x="20" y="330" width="388" height="40" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="214.0" y="354.8" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">하이퍼바이저</text>
+<rect x="20" y="92" width="262" height="232" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="34" y="114" font-size="13.4" fill="#0f172a" font-weight="600">빌린 VM</text>
+<rect x="34" y="146" width="78" height="100" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="73.0" y="191.9" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">컨테이너</text>
+<text x="73.0" y="209.4" font-size="12.2" fill="#334155" text-anchor="middle">서비스</text>
+<rect x="118" y="146" width="78" height="100" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="157.0" y="191.9" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">컨테이너</text>
+<text x="157.0" y="209.4" font-size="12.2" fill="#334155" text-anchor="middle">서비스</text>
+<rect x="202" y="176" width="68" height="70" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="236.0" y="215.7" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">dockerd</text>
+<rect x="34" y="256" width="236" height="54" rx="8" fill="#475569"/>
+<text x="152.0" y="280.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">Linux 커널</text>
+<text x="152.0" y="297.0" font-size="12" fill="#e2e8f0" text-anchor="middle">컨테이너들이 함께 쓴다</text>
+<rect x="292" y="92" width="116" height="232" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="350" y="114" font-size="12.6" fill="#64748b" text-anchor="middle" font-weight="600">다른 고객의 VM</text>
+<rect x="304" y="146" width="92" height="100" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="350.0" y="200.7" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">서비스</text>
+<rect x="304" y="256" width="92" height="54" rx="8" fill="#475569"/>
+<text x="350.0" y="287.8" font-size="13.4" fill="#ffffff" text-anchor="middle" font-weight="600">커널</text>
+<text x="646" y="70" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">Docker Desktop</text>
+<rect x="452" y="376" width="388" height="38" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="646.0" y="399.8" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">내 PC</text>
+<rect x="452" y="330" width="388" height="40" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="646.0" y="354.8" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">Windows 나 macOS, 하이퍼바이저</text>
+<rect x="452" y="92" width="116" height="232" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="510" y="114" font-size="12.6" fill="#64748b" text-anchor="middle" font-weight="600">호스트의 앱</text>
+<rect x="464" y="146" width="92" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="510.0" y="178.7" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">브라우저</text>
+<rect x="464" y="214" width="92" height="56" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="510.0" y="237.9" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">docker</text>
+<text x="510.0" y="255.4" font-size="12.2" fill="#334155" text-anchor="middle">명령</text>
+<rect x="578" y="92" width="262" height="232" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="592" y="114" font-size="13.4" fill="#0f172a" font-weight="600">Docker Desktop 이 띄운 VM</text>
+<rect x="590" y="206" width="68" height="40" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="624.0" y="230.7" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">dockerd</text>
+<rect x="666" y="146" width="78" height="100" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="705.0" y="191.9" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">컨테이너</text>
+<text x="705.0" y="209.4" font-size="12.2" fill="#334155" text-anchor="middle">서비스</text>
+<rect x="750" y="146" width="78" height="100" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="789.0" y="191.9" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">컨테이너</text>
+<text x="789.0" y="209.4" font-size="12.2" fill="#334155" text-anchor="middle">서비스</text>
+<rect x="590" y="256" width="238" height="54" rx="8" fill="#475569"/>
+<text x="709.0" y="280.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">Linux 커널</text>
+<text x="709.0" y="297.0" font-size="12" fill="#e2e8f0" text-anchor="middle">Windows, macOS 와 별개다</text>
+<path d="M558,226 L586,226" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#a7c3aed)"/>
+</svg>

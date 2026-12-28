@@ -1,0 +1,36 @@
+<svg width="2580" height="1002" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 334" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a16a34a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="332.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">앱 컨테이너를 새로 만들어 주소가 바뀌었을 때</text>
+<rect x="16" y="56" width="404" height="260" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="218" y="83" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">이름을 시작할 때 한 번만 찾는 설정</text>
+<rect x="36" y="148" width="112" height="64" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="92.0" y="176.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">web</text>
+<text x="92.0" y="193.8" font-size="12.2" fill="#334155" text-anchor="middle">Nginx</text>
+<rect x="272" y="104" width="130" height="60" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="337" y="130" font-size="14" fill="#64748b" text-anchor="middle" font-weight="600">app</text>
+<text x="337" y="149" font-size="12.2" fill="#64748b" text-anchor="middle">지운 컨테이너</text>
+<rect x="272" y="200" width="130" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="337.0" y="226.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">app</text>
+<text x="337.0" y="243.8" font-size="12.2" fill="#334155" text-anchor="middle">새 컨테이너</text>
+<rect x="440" y="56" width="404" height="260" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="642" y="83" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">이름을 다시 찾는 설정</text>
+<rect x="460" y="148" width="112" height="64" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="516.0" y="176.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">web</text>
+<text x="516.0" y="193.8" font-size="12.2" fill="#334155" text-anchor="middle">Nginx</text>
+<rect x="696" y="104" width="130" height="60" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="761" y="130" font-size="14" fill="#64748b" text-anchor="middle" font-weight="600">app</text>
+<text x="761" y="149" font-size="12.2" fill="#64748b" text-anchor="middle">지운 컨테이너</text>
+<rect x="696" y="200" width="130" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="761.0" y="226.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">app</text>
+<text x="761.0" y="243.8" font-size="12.2" fill="#334155" text-anchor="middle">새 컨테이너</text>
+<path d="M150,180 L204,180 L204,134 L268,134" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#adc2626)"/>
+<text x="236" y="125" font-size="12.6" fill="#dc2626" text-anchor="middle" font-weight="600">옛 주소</text>
+<text x="92" y="238" font-size="12.8" fill="#dc2626" text-anchor="middle" font-weight="600">요청이 502 로 실패한다</text>
+<path d="M574,180 L628,180 L628,230 L692,230" fill="none" stroke="#16a34a" stroke-width="2.2" marker-end="url(#a16a34a)"/>
+<text x="660" y="221" font-size="12.6" fill="#16a34a" text-anchor="middle" font-weight="600">새 주소</text>
+<rect x="454" y="254" width="160" height="46" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="534.0" y="281.8" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">Docker 의 내장 DNS</text>
+<path d="M516,216 L516,250" fill="none" stroke="#7c3aed" stroke-width="1.8" marker-start="url(#a7c3aed)" marker-end="url(#a7c3aed)"/>
+<text x="626" y="282" font-size="12.4" fill="#64748b">app 의 주소를 주기적으로 묻는다</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg width="2580" height="1320" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a0f172a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="438.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">시스템 콜이 지나는 길</text>
+<text x="214" y="72" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">컨테이너</text>
+<rect x="40" y="90" width="112" height="92" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="96" y="111" font-size="12.8" fill="#2563eb" text-anchor="middle" font-weight="600">컨테이너 A</text>
+<rect x="50" y="120" width="92" height="46" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="96.0" y="147.9" font-size="13.6" fill="#0f172a" text-anchor="middle" font-weight="600">프로세스</text>
+<path d="M96,168 L96,258" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#a0f172a)"/>
+<rect x="160" y="90" width="112" height="92" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="216" y="111" font-size="12.8" fill="#2563eb" text-anchor="middle" font-weight="600">컨테이너 B</text>
+<rect x="170" y="120" width="92" height="46" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="216.0" y="147.9" font-size="13.6" fill="#0f172a" text-anchor="middle" font-weight="600">프로세스</text>
+<path d="M216,168 L216,258" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#a0f172a)"/>
+<rect x="290" y="116" width="100" height="60" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="340.0" y="142.1" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">dockerd</text>
+<text x="340.0" y="159.6" font-size="12" fill="#334155" text-anchor="middle">만들고 관리</text>
+<text x="156" y="207" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">시스템 콜</text>
+<line x1="24" y1="224" x2="404" y2="224" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="402" y="215" font-size="13" fill="#dc2626" text-anchor="end" font-weight="600">경계</text>
+<text x="402" y="244" font-size="12.6" fill="#334155" text-anchor="end">호스트 커널이 지킨다</text>
+<rect x="40" y="262" width="350" height="62" rx="8" fill="#475569"/>
+<text x="215.0" y="290.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">호스트 커널</text>
+<text x="215.0" y="307.0" font-size="12" fill="#e2e8f0" text-anchor="middle">모든 컨테이너가 함께 쓴다</text>
+<path d="M215,326 L215,364" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="40" y="368" width="350" height="42" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="215.0" y="394.0" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">하드웨어</text>
+<text x="646" y="72" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">가상 머신</text>
+<rect x="470" y="90" width="170" height="152" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="555" y="110" font-size="12.8" fill="#64748b" text-anchor="middle" font-weight="600">VM A</text>
+<rect x="482" y="117" width="146" height="38" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="555.0" y="140.9" font-size="13.6" fill="#0f172a" text-anchor="middle" font-weight="600">프로세스</text>
+<path d="M510,157 L510,184" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#a0f172a)"/>
+<text x="522" y="175" font-size="12.6" fill="#0f172a" font-weight="600">시스템 콜</text>
+<rect x="482" y="188" width="146" height="48" rx="8" fill="#475569"/>
+<text x="555.0" y="209.0" font-size="13.4" fill="#ffffff" text-anchor="middle" font-weight="600">게스트 커널</text>
+<text x="555.0" y="226.0" font-size="12" fill="#e2e8f0" text-anchor="middle">이 VM 만 쓴다</text>
+<path d="M510,238 L510,300" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#a0f172a)"/>
+<rect x="650" y="90" width="170" height="152" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="735" y="110" font-size="12.8" fill="#64748b" text-anchor="middle" font-weight="600">VM B</text>
+<rect x="662" y="117" width="146" height="38" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="735.0" y="140.9" font-size="13.6" fill="#0f172a" text-anchor="middle" font-weight="600">프로세스</text>
+<path d="M690,157 L690,184" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#a0f172a)"/>
+<text x="702" y="175" font-size="12.6" fill="#0f172a" font-weight="600">시스템 콜</text>
+<rect x="662" y="188" width="146" height="48" rx="8" fill="#475569"/>
+<text x="735.0" y="209.0" font-size="13.4" fill="#ffffff" text-anchor="middle" font-weight="600">게스트 커널</text>
+<text x="735.0" y="226.0" font-size="12" fill="#e2e8f0" text-anchor="middle">이 VM 만 쓴다</text>
+<path d="M690,238 L690,300" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#a0f172a)"/>
+<line x1="456" y1="270" x2="836" y2="270" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="834" y="262" font-size="13" fill="#dc2626" text-anchor="end" font-weight="600">경계</text>
+<text x="600" y="262" font-size="12.6" fill="#334155" text-anchor="middle">하드웨어가 필요할 때</text>
+<text x="834" y="290" font-size="12.6" fill="#334155" text-anchor="end">하이퍼바이저가 지킨다</text>
+<rect x="470" y="304" width="350" height="42" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="645.0" y="330.0" font-size="13.8" fill="#0f172a" text-anchor="middle" font-weight="600">하이퍼바이저</text>
+<path d="M645,348 L645,364" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#a64748b)"/>
+<rect x="470" y="368" width="350" height="42" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="645.0" y="394.0" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">하드웨어</text>
+</svg>

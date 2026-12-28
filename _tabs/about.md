@@ -36,7 +36,8 @@ Outside of work, I enjoy learning new things and staying active through exercise
 - [OpenCV C++ course](/posts/opencv0/) - 20 posts from setup to filtering, thresholding, and shape detection
 - [WPF project series](/posts/wpf-project-01-getting-started/) - 12 posts building up to the MVVM pattern step by step
 - [PyTorch CNN basics](/posts/cnn-00-kaggle-kernel-gpu-setup/) - 11 posts on tensor manipulation for deep learning
-- [Docker practical guide](/posts/docker-guide-01-installation-setup/) - 8 posts from installation to image internals
+- [Docker concepts](/posts/docker-guide-03-server-virtualization/) - 7 posts on virtualization, isolation, images, storage, and networking
+- [Docker practical guide](/posts/docker-guide-01-installation-setup/) - 8 posts from installation to Compose, backup, and cleanup
 
 ---
 

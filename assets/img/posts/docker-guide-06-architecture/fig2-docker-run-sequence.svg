@@ -1,0 +1,58 @@
+<svg width="2580" height="2148" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 716" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="714.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">docker run --rm alpine:3.25 echo hi</text>
+<rect x="40" y="214" width="606" height="192" rx="12" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4" stroke-dasharray="7 5"/>
+<line x1="120" y1="98" x2="120" y2="696" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 4"/>
+<rect x="42" y="56" width="156" height="40" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="120" y="81" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">docker CLI</text>
+<line x1="340" y1="98" x2="340" y2="696" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 4"/>
+<rect x="262" y="56" width="156" height="40" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="340" y="81" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">dockerd</text>
+<line x1="560" y1="98" x2="560" y2="392" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 4"/>
+<rect x="482" y="56" width="156" height="40" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="560" y="81" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">레지스트리</text>
+<line x1="750" y1="98" x2="750" y2="696" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 4"/>
+<rect x="672" y="56" width="156" height="40" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="750" y="81" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">containerd, shim</text>
+<path d="M125,132 L335,132" fill="none" stroke="#7c3aed" stroke-width="1.9" marker-end="url(#a7c3aed)"/>
+<text x="230.0" y="125" font-size="12.4" fill="#0f172a" text-anchor="middle">HEAD /_ping</text>
+<path d="M335,162 L125,162" fill="none" stroke="#64748b" stroke-width="1.9" stroke-dasharray="5 4" marker-end="url(#a64748b)"/>
+<text x="230.0" y="155" font-size="12.4" fill="#64748b" text-anchor="middle">지원하는 API 버전</text>
+<path d="M125,200 L335,200" fill="none" stroke="#7c3aed" stroke-width="1.9" marker-end="url(#a7c3aed)"/>
+<text x="230.0" y="193" font-size="12.4" fill="#0f172a" text-anchor="middle">POST containers/create</text>
+<text x="450" y="238" font-size="12.8" fill="#ea580c" text-anchor="middle" font-weight="600">이미지가 호스트에 없을 때만 거친다</text>
+<path d="M335,262 L125,262" fill="none" stroke="#64748b" stroke-width="1.9" stroke-dasharray="5 4" marker-end="url(#a64748b)"/>
+<text x="230.0" y="255" font-size="12.4" fill="#64748b" text-anchor="middle">이미지가 없다는 오류</text>
+<path d="M125,296 L335,296" fill="none" stroke="#7c3aed" stroke-width="1.9" marker-end="url(#a7c3aed)"/>
+<text x="230.0" y="289" font-size="12.4" fill="#0f172a" text-anchor="middle">POST images/create</text>
+<path d="M345,322 L555,322" fill="none" stroke="#7c3aed" stroke-width="1.9" marker-end="url(#a7c3aed)"/>
+<text x="450.0" y="315" font-size="12.4" fill="#0f172a" text-anchor="middle">manifest 와 레이어 요청</text>
+<path d="M555,352 L345,352" fill="none" stroke="#64748b" stroke-width="1.9" stroke-dasharray="5 4" marker-end="url(#a64748b)"/>
+<text x="450.0" y="345" font-size="12.4" fill="#64748b" text-anchor="middle">이미지 조각</text>
+<path d="M125,390 L335,390" fill="none" stroke="#7c3aed" stroke-width="1.9" marker-end="url(#a7c3aed)"/>
+<text x="230.0" y="383" font-size="12.4" fill="#0f172a" text-anchor="middle">POST containers/create</text>
+<path d="M335,436 L125,436" fill="none" stroke="#64748b" stroke-width="1.9" stroke-dasharray="5 4" marker-end="url(#a64748b)"/>
+<text x="230.0" y="429" font-size="12.4" fill="#64748b" text-anchor="middle">컨테이너 ID</text>
+<path d="M125,472 L335,472" fill="none" stroke="#7c3aed" stroke-width="1.9" marker-end="url(#a7c3aed)"/>
+<text x="230.0" y="465" font-size="12.4" fill="#0f172a" text-anchor="middle">POST containers/&lt;ID&gt;/attach</text>
+<text x="354" y="476" font-size="12.6" fill="#334155">출력을 받을 연결을 연다</text>
+<path d="M125,508 L335,508" fill="none" stroke="#7c3aed" stroke-width="1.9" marker-end="url(#a7c3aed)"/>
+<text x="230.0" y="501" font-size="12.4" fill="#0f172a" text-anchor="middle">POST containers/&lt;ID&gt;/wait</text>
+<text x="354" y="512" font-size="12.6" fill="#334155">끝날 때까지 응답을 미룬다</text>
+<path d="M125,544 L335,544" fill="none" stroke="#7c3aed" stroke-width="1.9" marker-end="url(#a7c3aed)"/>
+<text x="230.0" y="537" font-size="12.4" fill="#0f172a" text-anchor="middle">POST containers/&lt;ID&gt;/start</text>
+<path d="M345,566 L745,566" fill="none" stroke="#7c3aed" stroke-width="1.9" marker-end="url(#a7c3aed)"/>
+<text x="545.0" y="559" font-size="12.4" fill="#0f172a" text-anchor="middle">실행을 맡긴다</text>
+<rect x="660" y="580" width="180" height="50" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="750.0" y="601.3" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">프로그램 실행</text>
+<text x="750.0" y="618.3" font-size="12.2" fill="#334155" text-anchor="middle">shim 이 runc 를 부른다</text>
+<path d="M745,652 L345,652" fill="none" stroke="#64748b" stroke-width="1.9" stroke-dasharray="5 4" marker-end="url(#a64748b)"/>
+<text x="545.0" y="645" font-size="12.4" fill="#64748b" text-anchor="middle">출력</text>
+<path d="M335,652 L125,652" fill="none" stroke="#64748b" stroke-width="1.9" stroke-dasharray="5 4" marker-end="url(#a64748b)"/>
+<text x="230.0" y="645" font-size="12.4" fill="#64748b" text-anchor="middle">출력</text>
+<path d="M745,684 L345,684" fill="none" stroke="#64748b" stroke-width="1.9" stroke-dasharray="5 4" marker-end="url(#a64748b)"/>
+<text x="545.0" y="677" font-size="12.4" fill="#64748b" text-anchor="middle">종료 코드</text>
+<path d="M335,684 L125,684" fill="none" stroke="#64748b" stroke-width="1.9" stroke-dasharray="5 4" marker-end="url(#a64748b)"/>
+<text x="230.0" y="677" font-size="12.4" fill="#64748b" text-anchor="middle">종료 코드 (wait 의 응답)</text>
+</svg>

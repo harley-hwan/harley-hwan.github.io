@@ -1,0 +1,35 @@
+<svg width="2580" height="1038" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 346" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs></defs>
+<rect x="0.75" y="0.75" width="858.5" height="344.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">데이터베이스가 처음 뜰 때 헬스체크가 받는 답</text>
+<text x="192" y="108" font-size="13.4" fill="#0f172a" text-anchor="end" font-weight="600">db 컨테이너</text>
+<rect x="206" y="62" width="126" height="80" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="269.0" y="98.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">초기화</text>
+<text x="269.0" y="115.8" font-size="12.2" fill="#334155" text-anchor="middle">데이터 폴더 생성</text>
+<rect x="336" y="62" width="216" height="80" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="444.0" y="89.5" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">임시 서버</text>
+<text x="444.0" y="107.0" font-size="12.2" fill="#334155" text-anchor="middle">사용자와 표를 만든다</text>
+<text x="444.0" y="124.5" font-size="12.2" fill="#334155" text-anchor="middle">소켓 접속만 받는다</text>
+<rect x="556" y="62" width="52" height="80" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="582.0" y="106.7" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">끔</text>
+<rect x="612" y="62" width="226" height="80" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="725.0" y="98.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">진짜 서버</text>
+<text x="725.0" y="115.8" font-size="12.2" fill="#334155" text-anchor="middle">소켓과 TCP 를 모두 받는다</text>
+<text x="192" y="192" font-size="13" fill="#0f172a" text-anchor="end" font-family="Consolas, D2Coding, monospace">pg_isready</text>
+<text x="192" y="252" font-size="12.6" fill="#0f172a" text-anchor="end">-h 127.0.0.1 을 붙이면</text>
+<rect x="206" y="166" width="126" height="42" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+<text x="269.0" y="192" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">응답 없음</text>
+<rect x="336" y="166" width="216" height="42" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<text x="444.0" y="192" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">정상</text>
+<rect x="556" y="166" width="52" height="42" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+<rect x="612" y="166" width="226" height="42" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<text x="725.0" y="192" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">정상</text>
+<rect x="206" y="226" width="402" height="42" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+<text x="407.0" y="252" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">응답 없음</text>
+<rect x="612" y="226" width="226" height="42" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+<text x="725.0" y="252" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">정상</text>
+<line x1="336" y1="148" x2="336" y2="292" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="612" y1="148" x2="612" y2="292" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="336" y="314" font-size="13.2" fill="#ea580c" text-anchor="middle" font-weight="600">여기서 앱을 시작하면 접속이 실패한다</text>
+<text x="616" y="314" font-size="13.2" fill="#2563eb" font-weight="600">여기서 시작해야 한다</text>
+</svg>

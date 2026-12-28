@@ -1,0 +1,46 @@
+<svg width="2580" height="1272" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 424" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a7c3aed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="422.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">데이터가 저장되는 두 폴더와 위치를 정하는 설정</text>
+<text x="354.0" y="76" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600" font-family="Consolas, D2Coding, monospace">/var/lib/docker</text>
+<text x="680.0" y="76" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600" font-family="Consolas, D2Coding, monospace">/var/lib/containerd</text>
+<text x="24" y="136" font-size="13.4" fill="#0f172a" font-weight="600">새로 설치한 서버</text>
+<text x="24" y="156" font-size="12.6" fill="#64748b" font-family="Consolas, D2Coding, monospace">overlayfs</text>
+<rect x="196" y="90" width="316" height="100" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="524" y="90" width="312" height="100" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="24" y="252" font-size="13.4" fill="#0f172a" font-weight="600">예전 버전에서 올린 서버</text>
+<text x="24" y="272" font-size="12.6" fill="#64748b" font-family="Consolas, D2Coding, monospace">overlay2</text>
+<rect x="196" y="206" width="316" height="100" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="524" y="206" width="312" height="100" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="210" y="125" width="82" height="30" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+<text x="251.0" y="145" font-size="12.8" fill="#0f172a" text-anchor="middle">볼륨</text>
+<rect x="300" y="125" width="114" height="30" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="357.0" y="145" font-size="12.8" fill="#0f172a" text-anchor="middle">컨테이너 설정</text>
+<rect x="422" y="125" width="76" height="30" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="460.0" y="145" font-size="12.8" fill="#0f172a" text-anchor="middle">로그</text>
+<rect x="566" y="125" width="98" height="30" rx="7" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="615.0" y="145" font-size="12.8" fill="#0f172a" text-anchor="middle">이미지</text>
+<rect x="676" y="125" width="118" height="30" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<text x="735.0" y="145" font-size="12.8" fill="#0f172a" text-anchor="middle">쓰기 레이어</text>
+<rect x="210" y="222" width="98" height="30" rx="7" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="259.0" y="242" font-size="12.8" fill="#0f172a" text-anchor="middle">이미지</text>
+<rect x="316" y="222" width="118" height="30" rx="7" fill="#ffedd5" stroke="#ea580c" stroke-width="1.3"/>
+<text x="375.0" y="242" font-size="12.8" fill="#0f172a" text-anchor="middle">쓰기 레이어</text>
+<rect x="210" y="260" width="82" height="30" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+<text x="251.0" y="280" font-size="12.8" fill="#0f172a" text-anchor="middle">볼륨</text>
+<rect x="300" y="260" width="114" height="30" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="357.0" y="280" font-size="12.8" fill="#0f172a" text-anchor="middle">컨테이너 설정</text>
+<rect x="422" y="260" width="76" height="30" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="460.0" y="280" font-size="12.8" fill="#0f172a" text-anchor="middle">로그</text>
+<text x="680" y="261" font-size="12.8" fill="#64748b" text-anchor="middle">옮길 것이 거의 없다</text>
+<path d="M354.0,344 L354.0,312" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#a7c3aed)"/>
+<rect x="196" y="348" width="316" height="54" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="354.0" y="371.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">data-root</text>
+<text x="354.0" y="388.8" font-size="12.2" fill="#334155" text-anchor="middle">/etc/docker/daemon.json</text>
+<path d="M680.0,344 L680.0,312" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#a7c3aed)"/>
+<rect x="524" y="348" width="312" height="54" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="680.0" y="371.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">root</text>
+<text x="680.0" y="388.8" font-size="12.2" fill="#334155" text-anchor="middle">/etc/containerd/config.toml</text>
+<text x="24" y="372" font-size="13.4" fill="#0f172a" font-weight="600">위치를 정하는</text>
+<text x="24" y="391" font-size="13.4" fill="#0f172a" font-weight="600">설정</text>
+</svg>

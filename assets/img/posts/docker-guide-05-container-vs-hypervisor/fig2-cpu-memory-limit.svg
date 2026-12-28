@@ -1,0 +1,44 @@
+<svg width="2580" height="990" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs></defs>
+<rect x="0.75" y="0.75" width="858.5" height="328.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">한도에 닿았을 때 일어나는 일</text>
+<text x="40" y="72" font-size="14.5" fill="#0f172a" font-weight="600">CPU 한도</text>
+<text x="40" y="121" font-size="13" fill="#334155">한도 없음</text>
+<rect x="122" y="100" width="288" height="32" rx="4" fill="#2563eb"/>
+<text x="266.0" y="121" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">계속 실행</text>
+<text x="40" y="175" font-size="13" fill="#334155">한도 있음</text>
+<rect x="122" y="154" width="47" height="32" rx="4" fill="#2563eb"/>
+<text x="146.0" y="175" font-size="12.6" fill="#ffffff" text-anchor="middle" font-weight="600">실행</text>
+<rect x="171.0" y="154.7" width="45" height="30.6" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="194.0" y="175" font-size="12.6" fill="#64748b" text-anchor="middle">대기</text>
+<rect x="218" y="154" width="47" height="32" rx="4" fill="#2563eb"/>
+<text x="242.0" y="175" font-size="12.6" fill="#ffffff" text-anchor="middle" font-weight="600">실행</text>
+<rect x="267.0" y="154.7" width="45" height="30.6" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="290.0" y="175" font-size="12.6" fill="#64748b" text-anchor="middle">대기</text>
+<rect x="314" y="154" width="47" height="32" rx="4" fill="#2563eb"/>
+<text x="338.0" y="175" font-size="12.6" fill="#ffffff" text-anchor="middle" font-weight="600">실행</text>
+<rect x="363.0" y="154.7" width="45" height="30.6" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="386.0" y="175" font-size="12.6" fill="#64748b" text-anchor="middle">대기</text>
+<line x1="122" y1="192" x2="122" y2="206" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="218" y1="192" x2="218" y2="206" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="314" y1="192" x2="314" y2="206" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="410" y1="192" x2="410" y2="206" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="122" y1="206" x2="410" y2="206" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="170.0" y="224" font-size="12.4" fill="#64748b" text-anchor="middle">한 주기</text>
+<text x="40" y="268" font-size="13.2" fill="#0f172a" font-weight="600">할당량을 다 쓰면 다음 주기까지 기다린다</text>
+<text x="40" y="290" font-size="12.8" fill="#334155">느려질 뿐 종료되지 않는다</text>
+<line x1="442" y1="62" x2="442" y2="300" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="474" y="72" font-size="14.5" fill="#0f172a" font-weight="600">메모리 한도</text>
+<line x1="474" y1="206" x2="818" y2="206" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="474" y1="116" x2="818" y2="116" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="818" y="108" font-size="13" fill="#334155" text-anchor="end" font-weight="600">한도</text>
+<polygon points="474,206 474,192 706,116 706,206" fill="#dbeafe"/>
+<path d="M474,192 L706,116" stroke="#2563eb" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<line x1="706" y1="116" x2="706" y2="206" stroke="#dc2626" stroke-width="2"/>
+<path d="M698,108 l16,16 m0,-16 l-16,16" stroke="#dc2626" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="720" y="160" font-size="13" fill="#dc2626" font-weight="600">강제 종료</text>
+<text x="570" y="194" font-size="12.8" fill="#334155">쓰는 메모리</text>
+<text x="646.0" y="224" font-size="12.4" fill="#64748b" text-anchor="middle">시간</text>
+<text x="474" y="268" font-size="13.2" fill="#0f172a" font-weight="600">더 받을 메모리가 없으면 커널이 프로세스를 종료한다</text>
+<text x="474" y="290" font-size="12.8" fill="#334155">그 프로세스가 PID 1 이면 컨테이너도 함께 끝난다</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg width="2580" height="1224" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 408" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="a2563eb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="406.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">컨테이너의 상태와 상태를 바꾸는 명령</text>
+<rect x="24" y="132" width="116" height="62" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="82.0" y="168.0" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">이미지</text>
+<rect x="256" y="132" width="116" height="62" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="314.0" y="159.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">만들어짐</text>
+<text x="314.0" y="176.8" font-size="12.2" fill="#334155" text-anchor="middle">created</text>
+<rect x="488" y="132" width="116" height="62" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="546.0" y="159.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">실행 중</text>
+<text x="546.0" y="176.8" font-size="12.2" fill="#334155" text-anchor="middle">running</text>
+<rect x="720" y="132" width="116" height="62" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="778.0" y="159.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">종료됨</text>
+<text x="778.0" y="176.8" font-size="12.2" fill="#334155" text-anchor="middle">exited</text>
+<path d="M144,163.0 L252,163.0" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<text x="198.0" y="153.0" font-size="12.6" fill="#0f172a" text-anchor="middle" font-weight="600">docker create</text>
+<path d="M376,163.0 L484,163.0" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<text x="430.0" y="153.0" font-size="12.6" fill="#0f172a" text-anchor="middle" font-weight="600">docker start</text>
+<path d="M608,163.0 L716,163.0" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<text x="662.0" y="153.0" font-size="12.6" fill="#0f172a" text-anchor="middle" font-weight="600">docker stop</text>
+<text x="662.0" y="183.0" font-size="12" fill="#64748b" text-anchor="middle">또는 스스로 끝남</text>
+<path d="M82,128 L82,88 L546,88 L546,128" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<text x="314" y="78" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">docker run 은 만들기와 시작을 이어서 한다</text>
+<path d="M760,198 L760,234 L566,234 L566,198" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<text x="663" y="254" font-size="12.6" fill="#0f172a" text-anchor="middle" font-weight="600">docker start, 재시작 정책</text>
+<path d="M810,198 L810,308" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#adc2626)"/>
+<text x="800" y="294" font-size="12.6" fill="#0f172a" text-anchor="end" font-weight="600">docker rm</text>
+<path d="M514,198 L514,308" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#adc2626)"/>
+<text x="526" y="294" font-size="12.6" fill="#0f172a" font-weight="600">docker rm -f</text>
+<rect x="488" y="312" width="348" height="70" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="662.0" y="343.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">지워짐</text>
+<text x="662.0" y="360.8" font-size="12.2" fill="#334155" text-anchor="middle">고친 파일과 로그가 함께 없어진다</text>
+<rect x="24" y="312" width="348" height="70" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="198.0" y="343.3" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">지운 뒤에도 남는 것</text>
+<text x="198.0" y="360.8" font-size="12.2" fill="#334155" text-anchor="middle">이미지, 볼륨, 마운트한 호스트의 폴더</text>
+</svg>

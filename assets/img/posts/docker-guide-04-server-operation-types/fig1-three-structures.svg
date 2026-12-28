@@ -1,0 +1,71 @@
+<svg width="2580" height="1320" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<defs></defs>
+<rect x="0.75" y="0.75" width="858.5" height="438.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="34" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="600">세 방식의 구조와 커널의 수</text>
+<text x="100.0" y="70" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">베어메탈</text>
+<rect x="18" y="340" width="164" height="40" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="100.0" y="364.8" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">하드웨어</text>
+<text x="295.0" y="70" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">가상 머신 (Type 1)</text>
+<rect x="194" y="340" width="202" height="40" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="295.0" y="364.8" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">하드웨어</text>
+<text x="513.0" y="70" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">가상 머신 (Type 2)</text>
+<rect x="408" y="340" width="210" height="40" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="513.0" y="364.8" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">하드웨어</text>
+<text x="736.0" y="70" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="600">컨테이너</text>
+<rect x="630" y="340" width="212" height="40" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="736.0" y="364.8" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">하드웨어</text>
+<rect x="18" y="232" width="79" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="57.5" y="263.8" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">서비스</text>
+<rect x="103" y="232" width="79" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="142.5" y="263.8" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">서비스</text>
+<rect x="18" y="292" width="164" height="42" rx="8" fill="#475569"/>
+<text x="100.0" y="318.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">커널</text>
+<rect x="194" y="292" width="202" height="42" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="295.0" y="317.8" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">하이퍼바이저</text>
+<rect x="194" y="164" width="98" height="122" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="243" y="181" font-size="12.4" fill="#64748b" text-anchor="middle" font-weight="600">VM</text>
+<rect x="201" y="188" width="84" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="243.0" y="214.8" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">서비스</text>
+<rect x="201" y="238" width="84" height="42" rx="8" fill="#475569"/>
+<text x="243.0" y="263.6" font-size="12.8" fill="#ffffff" text-anchor="middle" font-weight="600">게스트 커널</text>
+<rect x="298" y="164" width="98" height="122" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="347" y="181" font-size="12.4" fill="#64748b" text-anchor="middle" font-weight="600">VM</text>
+<rect x="305" y="188" width="84" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="347.0" y="214.8" font-size="13.2" fill="#0f172a" text-anchor="middle" font-weight="600">서비스</text>
+<rect x="305" y="238" width="84" height="42" rx="8" fill="#475569"/>
+<text x="347.0" y="263.6" font-size="12.8" fill="#ffffff" text-anchor="middle" font-weight="600">게스트 커널</text>
+<rect x="408" y="292" width="210" height="42" rx="8" fill="#475569"/>
+<text x="513.0" y="318.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">호스트 커널</text>
+<rect x="408" y="244" width="140" height="42" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="478.0" y="269.8" font-size="13.4" fill="#0f172a" text-anchor="middle" font-weight="600">하이퍼바이저</text>
+<rect x="554" y="244" width="64" height="42" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="586.0" y="269.5" font-size="12.6" fill="#0f172a" text-anchor="middle" font-weight="600">다른 앱</text>
+<rect x="408" y="114" width="67" height="124" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="441.5" y="131" font-size="12.4" fill="#64748b" text-anchor="middle" font-weight="600">VM</text>
+<rect x="413" y="138" width="57" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="441.5" y="164.5" font-size="12.6" fill="#0f172a" text-anchor="middle" font-weight="600">서비스</text>
+<rect x="413" y="188" width="57" height="44" rx="8" fill="#475569"/>
+<text x="441.5" y="214.6" font-size="12.8" fill="#ffffff" text-anchor="middle" font-weight="600">커널</text>
+<rect x="481" y="114" width="67" height="124" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="514.5" y="131" font-size="12.4" fill="#64748b" text-anchor="middle" font-weight="600">VM</text>
+<rect x="486" y="138" width="57" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="514.5" y="164.5" font-size="12.6" fill="#0f172a" text-anchor="middle" font-weight="600">서비스</text>
+<rect x="486" y="188" width="57" height="44" rx="8" fill="#475569"/>
+<text x="514.5" y="214.6" font-size="12.8" fill="#ffffff" text-anchor="middle" font-weight="600">커널</text>
+<rect x="630" y="292" width="212" height="42" rx="8" fill="#475569"/>
+<text x="736.0" y="318.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">호스트 커널</text>
+<rect x="630" y="200" width="67" height="86" rx="9" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="663.5" y="219" font-size="12.2" fill="#2563eb" text-anchor="middle" font-weight="600">컨테이너</text>
+<rect x="635" y="228" width="57" height="52" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="663.5" y="258.5" font-size="12.6" fill="#0f172a" text-anchor="middle" font-weight="600">서비스</text>
+<rect x="703" y="200" width="67" height="86" rx="9" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="736.5" y="219" font-size="12.2" fill="#2563eb" text-anchor="middle" font-weight="600">컨테이너</text>
+<rect x="708" y="228" width="57" height="52" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="736.5" y="258.5" font-size="12.6" fill="#0f172a" text-anchor="middle" font-weight="600">서비스</text>
+<rect x="778" y="228" width="64" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="810.0" y="261.7" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">dockerd</text>
+<text x="100.0" y="408" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">커널 하나</text>
+<text x="295.0" y="408" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">VM 마다 커널 하나</text>
+<text x="513.0" y="408" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">VM 마다 하나, 호스트에 하나</text>
+<text x="736.0" y="408" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">커널 하나</text>
+</svg>
