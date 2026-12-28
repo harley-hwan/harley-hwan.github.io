@@ -1,11 +1,11 @@
 ---
-title: "(Radar 실습) 3. 표적 궤적 모의 — 초기값과 기동 지시에서 시각별 참값 궤적을 만들기"
+title: "(Radar 실습) 1. 표적 궤적 모의 — 초기값과 기동 지시에서 시각별 참값 궤적을 만들기"
 description: "추적 필터를 시험하려면 표적이 실제로 어디에 있었는지 참값이 먼저 있어야 한다 — 표적과 기동을 어떤 값으로 받아 어떤 구조체에 담는지, G 값 하나를 선회 각속도로 바꾸는 식과 그 가정, 기수 방향 속력을 동체·NED·ECEF 로 두 번 돌려 속도 벡터로 만드는 법, 반 스텝 중점법으로 0.1 초씩 전진하는 이유, 수평을 어느 자리에서 잡아야 고도가 지켜지는지, 그리고 60 초 기본 시나리오와 지그재그 응용 시나리오를 C 로 돌려 숫자와 그림으로 확인하기까지."
 date: 2026-09-22 10:00:00 +0900
 slug: 'radar-target-trajectory'
 categories: [Dev, Radar]
 series: radar-practice
-series_order: 3
+series_order: 1
 tags: [radar, radar-practice, target-simulation, trajectory, constant-turn-rate, midpoint-method, ecef, ned, radar-sensor]
 math: true
 ---

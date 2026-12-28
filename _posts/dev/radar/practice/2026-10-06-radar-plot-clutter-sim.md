@@ -1,11 +1,11 @@
 ---
-title: "(Radar 실습) 4. 플롯과 클러터 모의 — 참값 궤적에 측정 잡음을 더하고 가짜 탐지를 뿌리기"
+title: "(Radar 실습) 2. 플롯과 클러터 모의 — 참값 궤적에 측정 잡음을 더하고 가짜 탐지를 뿌리기"
 description: "추적 필터에 넣을 입력을 만드는 과정 — 드웰·히트·플롯이 무엇이고 실제 신호처리를 왜 건너뛸 수 있는지, 측정 표준편차가 분해능과 빔폭을 √(2·SNR) 로 나눈 꼴로 나오는 이유와 SNR 이 거리에 따라 변하면 표준편차도 플롯마다 달라지는 이유, 균등난수 열두 개를 더해 정규난수를 만드는 생성기와 그것이 분포를 따르는지 확인하는 법, 참값을 안테나 기준 거리·방위각·고각으로 바꿔 성분마다 잡음을 더하는 순서, FOV 안에서 균등 난수로 클러터를 뽑는 법, 그리고 표적 다섯 개를 60 초 동안 재서 플롯 3 000 개와 클러터 3 000 개를 지도에 겹쳐 확인하기까지."
 date: 2026-10-06 10:00:00 +0900
 slug: 'radar-plot-clutter-sim'
 categories: [Dev, Radar]
 series: radar-practice
-series_order: 4
+series_order: 2
 tags: [radar, radar-practice, plot-simulation, clutter, measurement-noise, random-number, gaussian, snr, radar-sensor]
 math: true
 ---
